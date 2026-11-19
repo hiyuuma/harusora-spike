@@ -1,0 +1,260 @@
+{
+  "version": 1,
+  "settings": [
+    {
+      "id": "ui.text_speed",
+      "category": "UI",
+      "type": "number",
+      "default": 55,
+      "min": 15,
+      "max": 160,
+      "step": 5,
+      "decimals": 0,
+      "unit_key": "unit.cps",
+      "apply_mode": "LIVE",
+      "integrity": "COSMETIC",
+      "label_key": "tuning.ui.text_speed",
+      "description_key": "tuning.ui.text_speed.description",
+      "tags": [
+        "text",
+        "speed",
+        "dialogue"
+      ]
+    },
+    {
+      "id": "ui.reduced_motion",
+      "category": "UI",
+      "type": "boolean",
+      "default": false,
+      "unit_key": "unit.none",
+      "apply_mode": "LIVE",
+      "integrity": "COSMETIC",
+      "label_key": "tuning.ui.reduced_motion",
+      "description_key": "tuning.ui.reduced_motion.description",
+      "tags": [
+        "motion",
+        "accessibility"
+      ]
+    },
+    {
+      "id": "gameplay.training.gain_multiplier",
+      "category": "Gameplay",
+      "type": "number",
+      "default": 1,
+      "min": 0.5,
+      "max": 2,
+      "step": 0.1,
+      "decimals": 1,
+      "unit_key": "unit.multiplier",
+      "apply_mode": "NEXT_ACTION",
+      "integrity": "GAMEPLAY",
+      "label_key": "tuning.gameplay.training_gain",
+      "description_key": "tuning.gameplay.training_gain.description",
+      "tags": [
+        "training",
+        "growth"
+      ]
+    },
+    {
+      "id": "gameplay.training.fatigue_multiplier",
+      "category": "Gameplay",
+      "type": "number",
+      "default": 1,
+      "min": 0.3,
+      "max": 2,
+      "step": 0.1,
+      "decimals": 1,
+      "unit_key": "unit.multiplier",
+      "apply_mode": "NEXT_ACTION",
+      "integrity": "GAMEPLAY",
+      "label_key": "tuning.gameplay.training_fatigue",
+      "description_key": "tuning.gameplay.training_fatigue.description",
+      "tags": [
+        "training",
+        "fatigue"
+      ]
+    },
+    {
+      "id": "gameplay.bond.gain_multiplier",
+      "category": "Player",
+      "type": "number",
+      "default": 1,
+      "min": 0.5,
+      "max": 2,
+      "step": 0.1,
+      "decimals": 1,
+      "unit_key": "unit.multiplier",
+      "apply_mode": "NEXT_ACTION",
+      "integrity": "GAMEPLAY",
+      "label_key": "tuning.gameplay.bond_gain",
+      "description_key": "tuning.gameplay.bond_gain.description",
+      "tags": [
+        "bond",
+        "friendship"
+      ]
+    },
+    {
+      "id": "gameplay.match.opponent_offset",
+      "category": "Enemies",
+      "type": "number",
+      "default": 0,
+      "min": -15,
+      "max": 15,
+      "step": 1,
+      "decimals": 0,
+      "unit_key": "unit.points",
+      "apply_mode": "NEXT_ACTION",
+      "integrity": "GAMEPLAY",
+      "label_key": "tuning.gameplay.opponent_offset",
+      "description_key": "tuning.gameplay.opponent_offset.description",
+      "tags": [
+        "match",
+        "difficulty"
+      ]
+    },
+    {
+      "id": "gameplay.match.rally_speed",
+      "category": "Gameplay",
+      "type": "number",
+      "default": 1,
+      "min": 0.5,
+      "max": 3,
+      "step": 0.1,
+      "decimals": 1,
+      "unit_key": "unit.multiplier",
+      "apply_mode": "LIVE",
+      "integrity": "COSMETIC",
+      "label_key": "tuning.gameplay.rally_speed",
+      "description_key": "tuning.gameplay.rally_speed.description",
+      "tags": [
+        "match",
+        "speed"
+      ]
+    },
+    {
+      "id": "audio.master.volume_db",
+      "category": "Audio",
+      "type": "number",
+      "default": 0,
+      "min": -30,
+      "max": 6,
+      "step": 1,
+      "decimals": 0,
+      "unit_key": "unit.db",
+      "apply_mode": "LIVE",
+      "integrity": "COSMETIC",
+      "label_key": "tuning.audio.master",
+      "description_key": "tuning.audio.master.description",
+      "tags": [
+        "volume"
+      ]
+    },
+    {
+      "id": "audio.master.muted",
+      "category": "Audio",
+      "type": "boolean",
+      "default": false,
+      "unit_key": "unit.none",
+      "apply_mode": "LIVE",
+      "integrity": "COSMETIC",
+      "label_key": "tuning.audio.mute",
+      "description_key": "tuning.audio.mute.description",
+      "tags": [
+        "mute"
+      ]
+    },
+    {
+      "id": "audio.music.volume_db",
+      "category": "Audio",
+      "type": "number",
+      "default": -8,
+      "min": -40,
+      "max": 6,
+      "step": 1,
+      "decimals": 0,
+      "unit_key": "unit.db",
+      "apply_mode": "LIVE",
+      "integrity": "COSMETIC",
+      "label_key": "tuning.audio.music",
+      "description_key": "tuning.audio.music.description",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "id": "audio.sfx.volume_db",
+      "category": "Audio",
+      "type": "number",
+      "default": -4,
+      "min": -40,
+      "max": 6,
+      "step": 1,
+      "decimals": 0,
+      "unit_key": "unit.db",
+      "apply_mode": "LIVE",
+      "integrity": "COSMETIC",
+      "label_key": "tuning.audio.sfx",
+      "description_key": "tuning.audio.sfx.description",
+      "tags": [
+        "sfx"
+      ]
+    },
+    {
+      "id": "audio.ui.volume_db",
+      "category": "Audio",
+      "type": "number",
+      "default": -6,
+      "min": -40,
+      "max": 6,
+      "step": 1,
+      "decimals": 0,
+      "unit_key": "unit.db",
+      "apply_mode": "LIVE",
+      "integrity": "COSMETIC",
+      "label_key": "tuning.audio.ui",
+      "description_key": "tuning.audio.ui.description",
+      "tags": [
+        "ui",
+        "sound"
+      ]
+    },
+    {
+      "id": "player.recovery.multiplier",
+      "category": "Player",
+      "type": "number",
+      "default": 1,
+      "min": 0.5,
+      "max": 2,
+      "step": 0.1,
+      "decimals": 1,
+      "unit_key": "unit.multiplier",
+      "apply_mode": "NEXT_ACTION",
+      "integrity": "GAMEPLAY",
+      "label_key": "tuning.player.recovery",
+      "description_key": "tuning.player.recovery.description",
+      "tags": [
+        "fatigue",
+        "recovery"
+      ]
+    },
+    {
+      "id": "environment.background.dim",
+      "category": "Environment",
+      "type": "number",
+      "default": 0.0,
+      "min": 0,
+      "max": 0.6,
+      "step": 0.05,
+      "decimals": 2,
+      "unit_key": "unit.none",
+      "apply_mode": "LIVE",
+      "integrity": "COSMETIC",
+      "label_key": "tuning.environment.dim",
+      "description_key": "tuning.environment.dim.description",
+      "tags": [
+        "background",
+        "readability"
+      ]
+    }
+  ]
+}

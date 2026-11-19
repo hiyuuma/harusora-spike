@@ -1,0 +1,694 @@
+@event tsubasa_1
+title: 4月下旬　余白のあるトス帳
+bg gym_evening
+show tsubasa normal center
+narr: 開け放した窓から、桜の最後の花びらが入る。
+narr: 白石つばさが、ボール籠と一冊の帳面を並べる。
+you: 白石さん。新しい顧問にも、片付けを教えてください。
+tsubasa(smile): では、その空気入れからお願いします。
+tsubasa: 針のキャップが逃げ足の速い子なんですよ。
+you: 着任早々、追いかける相手ができました。
+narr: あなたが屈むと、帳面の青い印が目に入る。
+you: コートの図ですね。ここだけ、ずいぶん濃い。
+tsubasa: 去年の県予選です。私のトスが短くて。
+tsubasa(normal): 直す場所を忘れないようにしています。
+you: 今日の練習も書いているんですね。
+tsubasa: はい。少し、一本だけ見ていただけますか。
+narr: つばさは床の目印へ、ひとりで球を投げ上げる。
+tsubasa(determined): レフトへ。もう半歩、ボールの下に。
+narr: 球は目印に落ちる。つばさの鉛筆が動く。
+you: 今の球にも、ばつ印ですか。
+tsubasa(worried): 打つ人がいれば、まだ窮屈だと思うんです。
+you: 打つ人にも、聞いてみませんか。
+show aoi smile right
+aoi: 呼ばれた気がした。まだシューズ脱いでないよ。
+tsubasa: 柊さん、片付けの途中なのにすみません。
+aoi: 籠を戻す途中。ボールも戻していい？
+narr: あおいは助走の歩幅を確かめ、レフトに立つ。
+tsubasa: いつもの速さで上げますね。
+narr: トスが左へ伸びる。あおいの指先が球を押し出す。
+aoi(normal): 今の高さ、私は打ちやすいよ。
+tsubasa: でも、少しネットから離れました。
+aoi: だからブロックが見えたんだよね。
+expr tsubasa worried
+narr: 鉛筆の先が、紙の上で止まる。
+choice
+> 「打ち手の感想も、隣に書きませんか」 => bond tsubasa +7; goto VOICE
+> 「今の高さを、もう一度確かめましょう」 => bond tsubasa +4; goto AGAIN
+> 「記録は後で、先に片付けましょう」 => bond tsubasa +1; goto CLEAN
+:VOICE
+tsubasa: 隣に……私の採点とは、別の欄ですね。
+tsubasa(smile): 柊さん、今の言葉をもう一度お願いします。
+goto JOIN
+:AGAIN
+tsubasa: はい。同じトスを再現できるか、試します。
+aoi: じゃあ、私も同じ入り方をするね。
+goto JOIN
+:CLEAN
+tsubasa(normal): 分かりました。帳面は、しまっておきます。
+aoi: その前に、私の感想を一行だけ書いていい？
+:JOIN
+narr: あおいが差し出した指に、青い鉛筆の粉がつく。
+aoi(smile): あ。私まで反省の色になっちゃった。
+tsubasa(smile): 水で落ちます。たぶん、私のより簡単に。
+narr: 少し笑って、つばさは新しい頁を開く。
+tsubasa: 「柊さん。離れた分、前が見えた」……と。
+you: 同じ一本でも、見えるものが違いますね。
+tsubasa(normal): 私は落ちた場所ばかり見ていました。
+tsubasa: 打った人の顔も、記録しないと。
+aoi: 似顔絵は難しくない？
+tsubasa(smile): では、言葉だけにします。苦情は受け付けますよ。
+narr: つばさはばつ印の隣に、細い線で欄を足す。
+you: その鉛筆、ずいぶん短いですね。
+tsubasa: 去年から同じ一本です。まだ使えますから。
+tsubasa: でも、書く場所は増やしてみます。
+narr: あなたは見つけたキャップを、空気入れに戻す。
+you: こちらは無事、定位置に戻せました。
+tsubasa(smile): ありがとうございます。次は球出しもお願いします。
+aoi: 新顧問、片付け係から昇格だね。
+narr: 三人で運ぶ籠が、床の継ぎ目を軽く越える。
+tsubasa: 先生。これから、よろしくお願いします。
+you: はい。まずは、皆さんの打ちたい球を知りたいです。
+stat tsubasa SET +2
+hideall
+end
+
+@event tsubasa_2
+title: 7月下旬　ばつ印の向こうの声
+bg gym_evening
+show tsubasa normal left
+show maya smile right
+narr: 蝉の声が途切れても、体育館の床はまだ熱い。
+narr: まやのレシーブが、アンテナの外へ大きく逸れる。
+tsubasa(determined): 私が取ります。もう一本、お願いします。
+narr: つばさの返した球は低い。まやが籠で受ける。
+maya(normal): つばさ先輩、今のは高く戻すだけでいいよ。
+tsubasa: でも、私が二本目で整えれば攻撃にできます。
+maya: 十本とも、先輩がそう言うのだ。
+you: 白石さん。一度、給水にしましょう。
+tsubasa: はい。あと一本……いえ、休みます。
+narr: ベンチの帳面には、新しいばつ印が並ぶ。
+you: 四月に作った、打ち手の欄は？
+tsubasa(worried): 普通のトスなら、聞けるようになりました。
+tsubasa: 乱れた球は、私が戻さないと。
+maya: 私が飛ばした一本にも、先輩がばつをつけるの？
+narr: まやの声が、回る扇風機の音に混じる。
+tsubasa: ……去年、最後のトスを短くしたんです。
+tsubasa: あの時、私がちゃんと上げていれば。
+you: 去年の映像は、今も見られますか。
+tsubasa: 帳面に、保存した場所を挟んであります。
+narr: あなたが端末を置く。小さな画面で笛が鳴る。
+maya(worried): この球、私の返球から始まってる。
+tsubasa: そこは、私が追いついていますから。
+you: 音も、聞いてみましょう。
+wait 0.5
+narr: 球を打つ音のあと、短い沈黙が続く。
+maya: ……私、拾ってから何も言ってない。
+tsubasa(normal): 私も、誰に上げるか言っていません。
+you: 二本目に触れる前に、何が欲しかったですか。
+choice
+> 「あの時、聞きたかった声を教えて」 => bond tsubasa +7; goto CALL
+> 「追う足の運びを一緒に見ましょう」 => bond tsubasa +4; goto STEP
+> 「去年の頁は、閉じておきましょう」 => bond tsubasa +1; goto CLOSE
+:CALL
+tsubasa(worried): 「高くていい」……それだけで、違ったかも。
+maya: 言うよ。今度は、私が間に合う声で。
+goto JOIN
+:STEP
+tsubasa: 最後の一歩が長くて、体が流れています。
+you: 足を整える間、周りに任せられることも探しましょう。
+goto JOIN
+:CLOSE
+tsubasa(worried): 閉じても、あの一本は覚えているんです。
+maya: じゃあ、今日はその隣に一本、増やそうよ。
+:JOIN
+tsubasa(normal): 去年の点は戻りませんね。
+tsubasa: でも、次の二本目には間に合います。
+narr: つばさが自分から端末を止め、立ち上がる。
+you: 私が球出しをします。小鳥遊さんは、次の準備を。
+maya(determined): 高く戻して！　次、下に入るよ！
+narr: 横へ逸れる球に、つばさが短い歩幅で追いつく。
+tsubasa(determined): 高く、中央へ戻します！
+narr: 山なりの球の下へ、まやがすっと滑り込む。
+maya(smile): 三本目、向こうの奥へ返すのだ！
+narr: 球は相手コートの端で、一度跳ねる。
+tsubasa: ……攻撃の形にはできませんでした。
+maya: でも、まだラリーしてるよ。
+tsubasa(smile): はい。終わらせずに、渡せました。
+you: 今の一本は、どう記録しましょう。
+narr: 短い青鉛筆が、ばつ印の横で動く。
+tsubasa: 「まやさんの声。高く戻して、次へ」ですね。
+maya: 私の名前、ばつ印より大きく書いてね。
+tsubasa(smile): 注文が多いですね。余白を広くします。
+narr: つばさは白いタオルで汗を拭き、給水へ向かう。
+tsubasa: 先生、次は五本で区切りましょう。
+tsubasa: 声を聞けているか、一本ずつ確かめたいです。
+stat tsubasa SET +3
+stat tsubasa MEN +3
+hideall
+end
+
+@event tsubasa_3
+title: 10月下旬　主将のいない作戦盤
+bg clubroom
+show tsubasa normal left
+show hinata worried right
+narr: 窓辺の銀杏が黄色い。机の上で磁石が転がる。
+hinata: 先輩、この丸いの、全部同じ顔してる！
+tsubasa(smile): 顔は描いていませんからね。
+you: 白石さん。今日は朝霧さんが配置を？
+tsubasa: はい。練習の一本目を組んでもらっています。
+narr: つばさの指が、ずれた磁石の手前で止まる。
+hinata(normal): 今、直そうとしたでしょ。
+tsubasa(worried): ……少しだけ。癖ですね。
+you: 夏は、球を渡す練習をしましたね。
+tsubasa: 今度は、考える時間も渡したいんです。
+tsubasa: 私の大会が終わったあとも、部は続きますから。
+hinata(worried): そういうの、まだ早くない？
+tsubasa: 私も、そう言って後回しにしていました。
+narr: 帳面の間から、去年のコート図がのぞく。
+tsubasa: 先に気づいた人が全部直すと、間違いは減ります。
+tsubasa: でも、私がいない時に何を見ればいいか、残りません。
+hinata: 先輩は、黙って見てるつもり？
+tsubasa: それが……思ったより難しくて。
+choice
+> 「口を出す合図を二人で決めませんか」 => bond tsubasa +7; goto SIGN
+> 「まず一本だけ、最後まで見ましょう」 => bond tsubasa +4; goto WATCH
+> 「大事な所は白石さんが決めては」 => bond tsubasa +1; goto DECIDE
+:SIGN
+tsubasa: 頼まれたら話す。危ない時はすぐ止める。
+hinata: うん。分からなくなったら、ちゃんと呼ぶ！
+goto JOIN
+:WATCH
+tsubasa(determined): はい。一本の終わりまでは、この鉛筆を持っています。
+hinata: それ、指示したくなると回すやつだ。
+goto JOIN
+:DECIDE
+tsubasa(worried): それだと、大事な所ほど残せなくなりますね。
+tsubasa: 一度、朝霧さんの考えを最後まで聞きます。
+:JOIN
+hideall
+bg gym_day
+show tsubasa normal left
+show hinata determined right
+narr: 西日の細い帯が、作戦盤の青い磁石を照らす。
+hinata: レフトに寄せてから、真ん中を使いたい。
+tsubasa: ……。
+narr: つばさは鉛筆を握り直す。磁石には触れない。
+you: 白石さんには、何が見えていますか。
+tsubasa: 真ん中への返球が短い時、つなぐ人が必要です。
+hinata(worried): あ。私、そのまま次の助走に行ってた。
+hinata: 先輩、どの位置なら両方に間に合う？
+expr tsubasa smile
+tsubasa: 今なら、半歩内側で待つとどうでしょう。
+narr: あなたが球を送る。ひなたの返球が短く落ちる。
+hinata(determined): 前、取る！　先輩は次、お願い！
+narr: つばさは下がって構え、三本目を奥へ送る。
+wait 0.5
+tsubasa: ……私が二本目じゃなくても、続きましたね。
+hinata(smile): でも三本目の先輩、すごく頼れた。
+tsubasa(smile): 私も、頼っていい場所が増えました。
+you: 主将の仕事が、ひとつ減りましたか。
+tsubasa: いえ。待つ仕事が増えました。これ、難しいです。
+hinata: 指が磁石に吸われそうだったもんね。
+tsubasa: 磁力のせいにしてもらえると助かります。
+narr: つばさは帳面の新しい頁に「次の人の考え」と書く。
+tsubasa(normal): 私が使う正解だけ、残すのはやめます。
+tsubasa: 分からない所を、一緒に開けておきたいです。
+hinata: じゃあ、私の図も貼っていい？
+tsubasa(smile): もちろんです。顔も描きますか？
+narr: ひなたが笑い、つばさの鉛筆に新しい線が増える。
+stat tsubasa MEN +4
+stat tsubasa SET +4
+hideall
+flag deep_tsubasa
+end
+
+@event tsubasa_4
+title: 11月上旬　いちばん近い、遠いトス
+bg gym_evening
+show tsubasa determined left
+show hinata normal right
+show maya normal center
+narr: 春高県予選まで、あと少し。窓に白い息が映る。
+narr: 最後の連係練習で、まやの返球が右へ流れる。
+maya(determined): 外！　でも、次は拾うよ！
+hinata(determined): レフト、入れる！　高くても打つ！
+narr: つばさが球の落下点へ走り、最後の歩幅を刻む。
+tsubasa(determined): 朝霧さん、お願いします！
+narr: 体が止まる。指先から出た球が、長い弧を描く。
+narr: ひなたは十分に踏み込み、ブロック役の指を狙う。
+maya(smile): ワンタッチ、つなぐ！
+narr: 弾かれた球をまやが拾う。つばさはもう次の下にいる。
+you: はい、そこで区切りましょう。
+hinata(smile): 先輩、打つ前から次の場所にいた！
+tsubasa(smile): まやさんが拾うと言ってくれましたから。
+narr: ベンチの帳面が風にめくれ、去年の頁を開く。
+maya: また、あの濃いばつ印。
+tsubasa(normal): 消そうと思ったこともあります。
+tsubasa: でも、今日の一本は、この隣がいいです。
+choice
+> 「今の声を、三人で書きませんか」 => bond tsubasa +8; goto THREE
+> 「今の足運びを残しておきましょう」 => bond tsubasa +4; goto FEET
+> 「今日の成功だけを見てはどうでしょう」 => bond tsubasa +2; goto TODAY
+:THREE
+tsubasa(smile): はい。一人分の欄では、足りませんね。
+maya: 私、字が大きいけど入る？
+goto JOIN
+:FEET
+tsubasa: 最後を小さく。触る前に、上げる場所を決める。
+tsubasa: その場所を教えてくれた声も、残します。
+goto JOIN
+:TODAY
+tsubasa(normal): 成功だけにすると、途中を忘れそうです。
+tsubasa: 今日も乱れました。そのあとを、三人で変えました。
+:JOIN
+narr: ひなたが鉛筆を受け取り、短さに目を丸くする。
+hinata: うわ、キャップの方が長い。
+tsubasa(smile): つないで使えば、まだ書けます。
+maya: それ、今日のトスみたいなのだ。
+tsubasa: 私、ボールに触ってから迷わなかったんです。
+tsubasa: 二人の声で、行き先がもう決まっていて。
+you: 球との距離だけでは、ないんですね。
+tsubasa(determined): はい。指先と、任せたい場所との距離です。
+hinata(smile): 迷う距離、ゼロ。ゼロ距離トス！
+maya: 飛んだ距離は、すごく長いのだ！
+narr: 笑い声のあと、つばさが作戦盤を持ってくる。
+tsubasa(normal): 朝霧さん。春の大会が終わったら。
+tsubasa: 次の主将を、お願いしたいです。
+hinata(worried): 私で、いいの？　先輩みたいにはできないよ。
+tsubasa: 私も、朝霧さんの声にはなれません。
+tsubasa(smile): 間違えた時に、仲間を呼べる主将がいいんです。
+narr: つばさが、短い青鉛筆を作戦盤の溝に置く。
+tsubasa: この帳面も渡します。続きを、皆さんで。
+hinata(determined): ……うん。先輩のばつ印の先まで書く。
+maya: 紙、買い足さないとね。
+tsubasa(worried): まだ、少し怖いです。最後の大会ですから。
+you: その言葉を、今ここで聞けてよかったです。
+hinata: 私たちも怖いよ。でも、トスは呼ぶから。
+maya: 落としそうなら、私も呼ぶ！
+narr: つばさは帳面を閉じる。目元を拭いて、顔を上げる。
+tsubasa(determined): では、もう一本だけ。一緒に準備しましょう。
+tsubasa: 全国へ行きたいです。この声のまま、全員で。
+you: はい、白石さん。次の一本を始めましょう。
+narr: 三つの返事が重なる。つばさは、声の中心へ走る。
+stat tsubasa SET +5
+stat tsubasa MEN +5
+hideall
+flag awaken_tsubasa
+end
+
+@event hinata_1
+title: 4月下旬　星印はコートの外にも
+bg gym_day
+show hinata determined left
+show rei normal right
+narr: 窓を抜ける潮風に、ネットの白帯がかすかに揺れる。
+hinata: 先生！　今の見た？　次、もう一本！
+narr: 朝霧ひなたが、左側の助走線へ駆け戻る。
+you: 朝霧さん。その前に、今の球を教えてください。
+hinata(smile): 思いっきり、真っすぐ！
+rei: ブロックも、真っすぐ。
+narr: 鷹宮レイがネット際で両手を上げる。
+hinata(normal): 今のは、ちょっと合わせただけ。
+rei: ……そう。
+you: 私の球出しで、コースを二つ試しませんか。
+hinata(determined): いいよ。どっちも抜く！
+narr: 一本目。レイの指に当たった球が、足元へ落ちる。
+hinata(worried): くぅ〜悔しい！　今の、なし！
+rei: 入る。
+hinata: 練習の点まで厳しい！
+you: 点は入りますね。でも、何が見えましたか。
+hinata(normal): えっと……銀色の髪。
+rei: そこを見る競技じゃない。
+narr: ひなたの星のヘアピンが、こつんと跳ねる。
+you: 指先か、その横か。次は一か所だけ見ましょう。
+hinata: 見る所、先生が決めていいよ。
+choice
+> 「どこが空いて見えるか教えてください」 => bond hinata +7; goto FIND
+> 「まず、手の外側を狙ってみましょう」 => bond hinata +4; goto OUTSIDE
+> 「一度、強さを抑えて打ちましょう」 => bond hinata +1; goto SOFT
+:FIND
+hinata(normal): 私が見つけるの？　じゃあ、右の指の横。
+hinata(determined): 次の一本で、そこが残るか見てくる！
+goto JOIN
+:OUTSIDE
+hinata: 指の外。うん、さっきより狙いが小さいね。
+rei: 当たったら、外へ出すつもりで。
+goto JOIN
+:SOFT
+hinata(worried): 強くない球でも、エースの練習になる？
+you: 狙った場所へ届くか、今日はそこを確かめます。
+:JOIN
+narr: あなたが上げた球へ、ひなたが三歩で入る。
+narr: レイの手が出る。球は小指の横をかすめ、外へ落ちる。
+hinata(smile): あ、外！　今の、私の点？
+rei: ワンタッチ。一本。
+hinata: よしっ！　先生、ここ！　今の場所に星つけて！
+you: コートの外に、ですか。
+hinata: うん。外なのに、こっちの点になる場所。
+rei: テープは剥がして帰って。
+hinata: 分かってる。星まで居残りさせないって。
+narr: ひなたがテープの端を折り、印を置く。
+you: どうやって空いている所を見つけましたか。
+hinata(normal): 打つ直前、レイの手が内側へ寄ったから。
+hinata: ……でも、ずっと見てるの、ちょっと怖いね。
+narr: ひなたはすぐ、ボールを指で回す。
+hinata(smile): 次は真っすぐでも抜くから！
+rei: 今の一本を、もう一度でもいい。
+hinata: それ、覚えたら止めるつもりでしょ。
+rei: 試してみれば。
+you: では、今日はあと三本。終わったら印を回収しましょう。
+hinata(determined): 三本とも、違う空き方を見つける！
+narr: 助走へ戻る途中、ひなたが星印をちらりと見る。
+hinata(normal): 先生。次、見えたものも聞いてね。
+you: はい。朝霧さんの目で見えたものを。
+narr: 返事の代わりに、ひなたが高く手を上げる。
+stat hinata ATK +2
+hideall
+end
+
+@event hinata_2
+title: 7月下旬　目を開ける一球
+bg gym_day
+show hinata determined left
+show suzu normal right
+narr: 扇風機の風が、床に並ぶ青いテープをめくる。
+hinata: 次こそ抜く！　もう一球！
+narr: あなたが上げる。ひなたの打球が、ネットへ沈む。
+suzu: 今は六本目ですね。一度、映像を見ませんか。
+hinata(smile): 暑いから、指が滑っただけ！
+you: 朝霧さん。ボールは一度、籠に戻しましょう。
+narr: ひなたは球を抱えたまま、床の印を足で隠す。
+hinata(normal): 四月の星、増やすつもりだったんだけどな。
+suzu: 今日は狙いを書き込んでいませんね。
+hinata: 途中で手が出ると……どこ狙ったか、消えるんだ。
+narr: 端末の画面で、ひなたの顔が一瞬横を向く。
+suzu(worried): 手に当たる前に、目をそらしています。
+hinata(worried): ……ばれてたか。
+hinata: 止められると、あの音がするじゃん。
+hinata: 真下に、ばしんって。次も鳴るって思っちゃう。
+you: 最近、ブロックをつけると助走が速くなりますね。
+hinata: 先に打っちゃえば、見なくて済むから。
+narr: ひなたは膝の上の球を、ゆっくり回す。
+hinata: レイなら、こんなの平気で抜くのに。
+hinata(worried): 私、エースって言うのだけ、うまくなった？
+choice
+> 「見る練習だけの一本を作りましょう」 => bond hinata +7; goto LOOK
+> 「止まる直前の映像を一緒に見ましょう」 => bond hinata +4; goto MOVIE
+> 「ブロックなしで感覚を戻しましょう」 => bond hinata +1; goto RESTORE
+:LOOK
+hinata(normal): 決めなくても、一本に数えていいの？
+you: はい。相手の手を見たか、教えてください。
+goto JOIN
+:MOVIE
+hinata(worried): ……そこで止めて。右の手、少し内側だね。
+suzu: 見える時間は短いですが、空いた場所はあります。
+goto JOIN
+:RESTORE
+hinata(normal): うん。……でも、戻したあとが怖いままだ。
+hinata: 次は手もつけて。見る所、一個でいいから。
+:JOIN
+suzu: 私は跳びません。ネットの向こうで手だけ出します。
+hinata: すずの膝に負担なしの、強敵ってことね。
+suzu(smile): 強敵かどうかは、これからの数字次第ですね。
+narr: ひなたは青いテープを二枚、左右の奥へ置く。
+you: 一度、踏み切らずに。私が低い球を送ります。
+narr: すずの両手が右へ寄る。ひなたが左の印を指す。
+hinata(normal): あっち。手がいない。
+suzu: 見えています。次は同じ高さのまま、逆へ出します。
+hinata: 先に言っちゃっていいの？
+suzu: 右か左かは、まだ言っていません。
+hinata(smile): うわ、すずまで駆け引きする！
+narr: 次の球。ひなたは手を見て、空いた床へ軽く打つ。
+hinata: ……目、閉じなかった。
+you: 何が見えましたか。
+hinata(normal): 指と、その横。あと、青いテープ。
+hinata: 怖い音のこと、今の一本は後から思い出した。
+suzu: 記録は「手を見た」。得点欄は、今日は空けます。
+narr: ひなたが抱えていたボールを、籠へ戻す。
+hinata(worried): 先生。次の練習でも、怖くなると思う。
+you: その時は、見る所を一つに戻しましょう。
+hinata(determined): うん。強がって、速く走るのはやめる。
+hinata: 見てから決める方の練習、予約していい？
+suzu(smile): 三本ずつ、休憩を挟んで予約済みです。
+hinata(smile): 仕事が早い！　じゃあ、まず三本！
+narr: ひなたがテープを踏み直す。星印の先端が床に戻る。
+stat hinata ATK +3
+stat hinata MEN +3
+hideall
+end
+
+@event hinata_3
+title: 10月中旬　右にも空がある
+bg gym_evening
+show hinata normal left
+show rei normal right
+show tsubasa normal center
+narr: 文化祭の片付けを告げる放送が、遠くで終わる。
+narr: 体育館の隅には、外した飾りの紙袋が並ぶ。
+hinata: 模擬店で焼きそば待ってる間も、手を見ちゃった。
+rei: 店員の？
+hinata(smile): 右が詰まってたから、左の列に移動した。
+tsubasa(smile): 日常でも、空いた所が見えるんですね。
+you: では今日は、左右の攻撃を続けて試しましょう。
+narr: ひなたがレフト、レイがライトの助走位置へ入る。
+tsubasa(determined): 二人とも、いつもの高さで呼んでください。
+hinata(determined): レフト！
+rei: ライト。
+narr: あなたがブロック役に立ち、ひなた側へ手を寄せる。
+narr: トスは反対へ上がる。レイの左腕が、空いた床を打つ。
+hinata(normal): ……今、私の方に二枚いた想定だよね。
+you: はい。朝霧さんが先に入っていたので。
+hinata: なら、レイが決めたのって、私も半分……。
+rei: 半分かは知らない。でも、助かった。
+expr hinata worried
+narr: ひなたは返しかけた言葉を、一度のみ込む。
+hinata: 前だったら、私に上げてよって言ってた。
+hinata: 今もちょっと、言いたい。
+tsubasa: 呼んでくれたから、両方を選べましたよ。
+hinata(normal): 二人とも呼んだら、片方は来ない球で跳ぶんだよね。
+choice
+> 「来ない時も、何を変えたか見ませんか」 => bond hinata +7; goto CHANGE
+> 「今度は右を使ってから左へ」 => bond hinata +4; goto TURN
+> 「今日は交互に上げると決めましょう」 => bond hinata +1; goto ORDER
+:CHANGE
+hinata(determined): 相手の手の向き、だよね。私が動かせるか試す。
+rei: じゃあ、次は私も先に入る。
+goto JOIN
+:TURN
+hinata(normal): うん。右を見せた時、左に何が残るか見てくる。
+tsubasa: 私は、二人が入ったのを見て選びます。
+goto JOIN
+:ORDER
+hinata(worried): 順番が分かったら、相手も迷わないか。
+hinata: やっぱり先輩、来るか分からないままでお願い。
+:JOIN
+narr: レイが半歩下がり、静かに助走の幅を取る。
+rei: 朝霧。そっちが一枚なら、自分で決めて。
+hinata(determined): そっちが空いたら、任せる。手抜いたら怒るよ。
+rei: そっちも。
+narr: あなたの両手がライトへ向く。ひなたが左から入る。
+hinata: レフト、打てる！
+narr: つばさのトスが来る。ひなたは腕を早く振り出さない。
+narr: 正面の手、その外側。見てから、奥へ打ち抜く。
+hinata(smile): 入った！　今、右も見えた！
+tsubasa(smile): 手が来るかを、待てていましたね。
+rei: 次は、私が二枚を引く。
+hinata: それ、言ったからね。
+narr: 次の一本はレイへ。ひなたは着地してすぐ内側へ寄る。
+hinata(determined): ブロックフォロー、私が下！
+narr: レイの打球が手に当たり、ひなたの腕で跳ね上がる。
+tsubasa: つながります。もう一度！
+narr: 二度目のトスを、レイが今度こそ奥へ落とす。
+wait 0.5
+rei: ……ありがとう、朝霧。
+hinata(normal): 私に来なかった球、拾えた。
+hinata(smile): エース二人って、点の取り分けじゃないんだね。
+you: 今日の印は、どこにつけますか。
+narr: ひなたが紙袋から青い紙の星を一枚、拾い上げる。
+hinata: これは作戦盤の真ん中。左右、どっちも見える所。
+rei: コートには貼らないで。
+hinata: 分かってる！　秋まで星を居残りさせない！
+narr: ひなたの声に、レイの口元が少しだけ緩む。
+hinata(determined): 先生。次は、レイを空ける入り方も見てて。
+stat hinata ATK +4
+stat hinata MEN +4
+hideall
+flag deep_hinata
+end
+
+@event hinata_4
+title: 11月上旬　手の向こう、一球ぶんの空
+bg gym_evening
+show hinata worried left
+show rei normal right
+show tsubasa normal center
+narr: 春高県予選の組み合わせ表が、出入口に貼られる。
+narr: ひなたは表の前を通り、助走線のテープを押さえる。
+hinata: 先生、今日の最後。ブロック、ちゃんとつけて。
+you: 試合を想定した一本ですね。
+hinata(normal): うん。逃げないように、じゃなくて。
+hinata: 見たまま、いちばん高い所で打ちたい。
+rei: 私がつく。
+tsubasa: 私が上げます。高さの注文はありますか。
+hinata: いつもの高さ。助走も、速くしすぎない。
+narr: 一球目。レイの手が正面を塞ぎ、打球が床へ落ちる。
+hinata(worried): ……あの音、まだ嫌いだ。
+narr: ひなたは球を追い、息を吐いてから拾う。
+you: 今、見えたものを聞かせてください。
+hinata(normal): レイの指。外を狙ったら、先に出てきた。
+rei: 四月のコースだったから。
+hinata: 覚えすぎ。星の場所、引っ越さなきゃ。
+narr: 笑いかけて、ひなたがあなたへ向き直る。
+hinata(worried): 先生、本番でまた止められても。
+hinata: 私が呼んだら、次も上げていいって言ってくれる？
+choice
+> 「次に何を狙うか、聞かせてください」 => bond hinata +8; goto NEXT
+> 「一緒に、今の手の位置を見ましょう」 => bond hinata +4; goto CHECK
+> 「次は鷹宮さんを使う手もあります」 => bond hinata +2; goto RIGHT
+:NEXT
+hinata(determined): 手が低くなる瞬間。私の一番上で、打つ。
+you: その狙いを持って、もう一度呼んでください。
+goto JOIN
+:CHECK
+hinata(normal): 押しに来る前、指が白帯の方へ動いてた。
+hinata(determined): 分かった。追いかけて急いだの、私の方だ。
+goto JOIN
+:RIGHT
+hinata(normal): うん。それも、私が本気で呼ばないと空かないね。
+hinata(determined): だから、もう一球は私も全力で入る。
+:JOIN
+tsubasa: 朝霧さん。私にも、同じ注文をお願いします。
+hinata: ……先輩。次も呼ぶ。見えたら、自分で決める。
+tsubasa(smile): はい。待っています。
+rei: 私も、同じ所には出さない。
+hinata(smile): いいよ。こっちも、さっきとは違う！
+narr: ひなたが助走位置へ戻る。星のピンを留め直す。
+you: 疲れて踏み切りが崩れる前に、これで最後です。
+hinata(determined): 一本、お願い！
+narr: つばさが上げる。ひなたは球を追い越さず、歩幅を作る。
+narr: 最後の二歩。床を押し、体が真上へ伸びる。
+narr: レイの両手が見える。ひなたは先に腕を縮めない。
+hinata: ……見えた！
+narr: 指先の上の隙間へ、伸び切った腕が球をたたく。
+narr: 球はレイのブロックを越え、奥の床で鋭く跳ねる。
+wait 0.5
+hinata(normal): 入った……？
+rei: 入った。上、抜かれた。
+tsubasa(smile): 今、いちばん高い所で会えましたね。
+hinata(worried): 怖かった。跳んでからも、ちょっと。
+hinata: でも、手が見えたまま、上に空いてた。
+you: 朝霧さんが、見て選んだ一本ですね。
+hinata(smile): うん。止められた球と、同じ球じゃなかった。
+rei: 次は上も止める。
+hinata(determined): そしたら横。二枚来たら、右もある！
+tsubasa: その時は、二人とも呼んでくださいね。
+narr: ひなたは目元を手首で拭き、作戦盤の星を見上げる。
+hinata: 春高で打ちたい。今の、天駆けスパイク。
+hinata: 一本で終わらせない。フォローにも、次の助走にも行く。
+rei: 右は、任せて。
+hinata(smile): 左も任せて。先生、私たち二人とも見ててね！
+you: はい。まずは県予選、皆さんと一本ずつです。
+narr: ひなたはボールを籠へ戻す。指先がもう震えていない。
+stat hinata ATK +5
+stat hinata MEN +5
+hideall
+flag awaken_hinata
+end
+
+@event chat_tsubasa_1
+title: 白い靴下の行方
+bg clubroom
+show tsubasa worried center
+narr: つばさが片方だけの白い靴下を広げる。
+tsubasa: 洗濯籠に迷子です。名札が「ひだり」だけで。
+you: 持ち主の名前では、ないんですね。
+tsubasa(smile): 右も迷ったら、本人より先に再会できますね。
+you: 迷子用の袋を作っておきましょうか。
+tsubasa: 助かります。私は名前を書くペンを用意します。
+narr: つばさは袋に「お迎え待ち」と丁寧に書く。
+tsubasa(smile): 先生の物も、預かれますよ。迷った時だけ。
+bond tsubasa +3
+hideall
+end
+
+@event chat_tsubasa_2
+title: 笛より小さな音
+bg gym_day
+show tsubasa normal center
+narr: つばさが緩んだネットの留め具を見上げる。
+tsubasa: 今日は、ここが小さく鳴っています。
+you: ボールの音の中でも、聞こえたんですか。
+tsubasa: はい。片付けの時だけ、鈴みたいなんです。
+you: 高い所は私が。下で張り具合を見てください。
+tsubasa(smile): お願いします。一人だと、行ったり来たりなので。
+narr: あなたが締めると、つばさが親指を立てる。
+tsubasa: 静かになりました。これでサーブの音がよく聞けます。
+bond tsubasa +3
+hideall
+end
+
+@event chat_tsubasa_3
+title: 鉛筆の延長戦
+bg clubroom
+show tsubasa normal center
+narr: 短い青鉛筆の先に、金属の補助軸がついている。
+you: 白石さん。ずいぶん持ちやすくなりましたね。
+tsubasa(smile): 文具店で見つけました。選手交代ではなく、助っ人です。
+you: その一本は、まだ現役ですね。
+tsubasa: はい。書きたいことが、まだ増えていますから。
+narr: つばさは作戦盤の横に、鉛筆をそっと並べる。
+tsubasa(smile): 先生の意見の欄もありますよ。広めにしました。
+you: では、まず今日のいいトスから書かせてください。
+bond tsubasa +3
+hideall
+end
+
+@event chat_hinata_1
+title: 星の向きにも作戦
+bg school_gate
+show hinata worried center
+narr: 桜の木の下で、ひなたが星のヘアピンを留め直す。
+hinata: 先生、星が逆。今日ずっと逆だった？
+you: 上から見ると、どの先も上を向けそうですね。
+hinata(normal): それ、すごく便利な励まし方だ。
+you: 朝霧さんがしっくりくる向きで、いいと思います。
+hinata(smile): じゃ、一本だけ高く向ける。今日の打点の目標！
+narr: ひなたが窓に映して確かめ、校門へ走り出す。
+hinata: ピンより高く跳ぶ方！　そこは間違えないでね！
+bond hinata +3
+hideall
+end
+
+@event chat_hinata_2
+title: 最後の一個は助走つき
+bg camp
+show hinata normal center
+narr: 合宿の宿で、ひなたが夕食の空の皿を重ねる。
+hinata: 先生、最後の唐揚げ、残ってたよ。
+you: 朝霧さんは、食べましたか。
+hinata(smile): 食べた。でも、最後の一個って守備固くない？
+you: 誰かが食べるか、見てしまいますね。
+hinata: じゃあ、私が聞く。食べたい人ー！
+narr: 廊下の向こうで手が上がる。ひなたが皿を持つ。
+hinata(smile): よし、つながった！　運ぶ時は走らないけどね。
+bond hinata +3
+hideall
+end
+
+@event chat_hinata_3
+title: シューズの小さな作戦盤
+bg gym_evening
+show hinata determined center
+narr: ひなたが靴紐を結び、左右の結び目を見比べる。
+hinata: 先生。こっちだけ長いと、助走で気になるんだよね。
+you: 足に合う締め具合も、左右で違いますからね。
+hinata(normal): そっか。形を揃えればいいってもんじゃないか。
+narr: ひなたは左の紐を少し緩め、二歩だけ踏み込む。
+hinata(smile): よし、止まれる。今日は目より先に足の準備！
+you: 結び目もほどけていませんね。
+hinata: うん。ほどけたら止まる。その一本は欲張らない！
+bond hinata +3
+hideall
+end

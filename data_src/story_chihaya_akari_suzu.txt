@@ -1,0 +1,995 @@
+@event chihaya_1
+title: 5月中旬　拾い主のいないノート
+bg gym_evening
+show chihaya normal center
+narr: 開いた窓から潮風が入り、床のノートをめくる。
+narr: あなたはボール籠の下で、その角を押さえる。
+you: 氷室さんのですか。コートの図が見えたので。
+chihaya: 違うって言ったら、落とし物箱へ入れる？
+you: そうですね。職員室で預かります。
+chihaya: じゃあ私の。人質交渉、終わり。
+narr: 表紙には小さく「観察」とだけある。
+you: 読んでもいいページはありますか。
+chihaya: 青い付箋のところだけ。赤は機密。
+narr: 青い付箋の下に、同じ足跡が三組並ぶ。
+chihaya: 練習試合の相手。速攻の前だけ、最後の歩幅が狭い。
+you: ボールではなく、助走を見ていたんですね。
+chihaya: ボールはみんな見てるからね。
+show suzu normal right
+suzu: その選手の打数、私も記録しています。
+chihaya: 夏目まで。落とし物にしては見物人が多い。
+suzu: 見物料は、動画三本で払えますね。
+chihaya(smile): 現物支給か。悪くないけど。
+suzu: 五本中三本が速攻です。ただ、まだ少ないですね。
+chihaya: 残り二本は囮。断言して外すと、格好悪いし。
+you: 次の練習試合で、どう確かめましょう。
+choice
+> 「足跡を一緒に追わせてください」 => bond chihaya +7; goto TRACE
+> 「夏目さんの打数表と合わせましょう」 => bond chihaya +4; goto TABLE
+> 「当たりそうなので全員に配りましょう」 => bond chihaya +1; goto PRINT
+:TRACE
+chihaya(normal): 泥棒じゃなくて共同捜査ね。
+chihaya: 外れた場面も数えるなら、付き合ってあげる。
+goto JOIN
+:TABLE
+chihaya: 数と足跡。片方だけよりはましか。
+suzu(smile): 日付の欄から、そろえてみます。
+goto JOIN
+:PRINT
+chihaya(worried): まだ五本。配るなら注意書きも同じ大きさで。
+you: 確かめる前でしたね。まず仮説として扱いましょう。
+:JOIN
+narr: すずが体育館の端に、タブレットを置く。
+suzu: ここなら、ボールも飛んできませんね。
+chihaya: そう言った場所ほど飛んでくるんだけど。
+narr: 遠くでボールが跳ねる。三人は同時に画面をかばう。
+chihaya(smile): 今の連係、県大会級。
+you: では、最初の一本を。
+narr: 画面の相手が踏み切る。ちはやの指が止まる。
+chihaya(determined): ここ。足幅が戻ってる。これは囮。
+suzu: 打数だけでは、同じ一回に見えますね。
+narr: 次の映像では、小さな歩幅から速攻が上がる。
+you: ブロックの入り方にも使えそうです。
+chihaya: 気づいたら言うよ。聞こえる距離にいて。
+suzu: 私は本数を数えます。外れた分も含めて。
+narr: ちはやはノートの隅に、小さな四角を足す。
+you: 新しい欄ですか。
+chihaya: 検証待ち。感想と事実を混ぜないため。
+you: 私のメモも、そこに置かせてください。
+chihaya(normal): 字、読めるやつにしてね。古文書は専門外。
+narr: 青い付箋に、三人分の文字が収まる。
+chihaya: これ、明日のブロック練習に持ってくる。
+you: 氷室さん自身の動きも、見せてください。
+chihaya: 私の？　……まあ、紙よりは動くけど。
+narr: ノートを閉じる手が、少しだけゆっくりになる。
+stat chihaya BLK +2
+end
+
+@event chihaya_2
+title: 7月下旬　自分の欄だけ白い
+bg camp
+show chihaya normal left
+show suzu normal right
+narr: 合宿所の扇風機が、紙の端を持ち上げる。
+suzu: 相手の助走、二十四本を分類しました。
+chihaya: 私は三十本。蚊に刺された回数なら負ける。
+suzu: そちらは集計していませんね。
+narr: 笑いながら、すずは冷やした飲み物を取りに出る。
+hide suzu
+narr: ノートの最後に、春空の選手名が並ぶ。
+you: 氷室さんの欄だけ、何も書いていませんね。
+chihaya: 観察者って、自分は見えないでしょ。
+you: 昨日の速攻、最後の二本は入りませんでしたね。
+chihaya: ことねに替わったら決まった。そっちは書いたよ。
+narr: 挟まった古い紙が落ちる。「退部」の二文字が見える。
+chihaya(worried): ……春に書きかけたやつ。提出はしてない。
+you: 拾ってもいいですか。
+chihaya: うん。中身までは読まなくていい。
+narr: あなたは紙を伏せ、ノートの脇へ戻す。
+chihaya: 相手の穴は見える。自分が跳ぶ場所は見えない。
+chihaya: なら、夏目の隣で書いてる方が役に立つかなって。
+you: 書く役を選ぶことと、跳ぶのを諦めること。
+you: 今は、どちらに近いですか。
+chihaya: ……後者。ばれたか。
+choice
+> 「空欄を埋める映像を一緒に見ませんか」 => bond chihaya +7; goto SELF
+> 「書く時間と跳ぶ時間を分けましょう」 => bond chihaya +4; goto TIME
+> 「ノートに専念する方が楽では」 => bond chihaya +1; goto DESK
+:SELF
+chihaya: 自分の映像か。一番面倒な対戦相手だね。
+chihaya: でも、二本とも外した理由は知りたい。
+goto JOIN
+:TIME
+chihaya: 居残りの分析を減らすってことね。
+chihaya: ……今日は跳ぶ方を先にする。
+goto JOIN
+:DESK
+chihaya(worried): 楽かどうかじゃなくて、まだ跳びたいんだけど。
+you: すみません。その気持ちから聞くべきでした。
+:JOIN
+bg gym_day
+show chihaya determined left
+show suzu normal right
+show tsubasa normal center
+narr: 翌朝。窓の向こうで蝉が鳴く。
+suzu: 昨日の二本です。踏み切りがトスより早いですね。
+tsubasa: 私も、氷室さんを見ずに上げていました。
+chihaya: じゃあ、共犯。罪状は思い込み。
+tsubasa: 再犯防止の相談をしましょう。
+you: 白石さんの手に入る瞬間まで、助走を待てますか。
+chihaya: 一本、試す。記録係は夏目に任せて。
+suzu: はい。まずは三本ですね。
+narr: 一歩待つ。トスが上がり、ちはやの腕が振れる。
+narr: ボールはテープを越え、床の目印へ落ちる。
+tsubasa(smile): 今の間です。覚えておきます。
+chihaya(normal): ……自分の足跡、こんな感じか。
+suzu: 三本中二本。外した一本も残しておきます。
+chihaya: 消さなくていい。修正用だから。
+hide tsubasa
+hide suzu
+bg camp
+show chihaya normal center
+narr: 夜。ちはやが、自分の名前の横に二重丸を描く。
+you: 成功の印ですか。
+chihaya: 明日も試す、の印。成功はまだ二本だし。
+narr: 退部の紙は、文字を内側にして封筒へ入る。
+chihaya: これは家に置いてくる。練習の荷物が増えるから。
+you: ノートは、持ってきてくださいね。
+chihaya(smile): 当然。選手が持ってちゃ駄目な決まり、ないでしょ。
+stat chihaya ATK +3
+stat chihaya MEN +3
+end
+
+@event chihaya_3
+title: 10月下旬　外れる予測、残る声
+bg gym_evening
+show chihaya worried left
+show suzu normal right
+narr: 文化祭の飾りを外した窓に、秋の夕日が差す。
+chihaya: また逆。今日、私の読みは大安売りだね。
+suzu: 練習相手が、前回と違う配球をしています。
+narr: 休憩中のノートに、赤い斜線が増える。
+chihaya: 左足が内向きなら速攻。夏までは合ってたのに。
+you: 氷室さんは、今もその足を見ていますか。
+chihaya: 見てる。……つもりだった。
+suzu: 相手のセッター、交代していますね。
+chihaya: 古いノートを見て、今の相手を見てなかった。
+narr: ちはやがページを閉じかける。
+suzu: 待ってください。外れ方にも偏りがあります。
+chihaya: 慰めにまで集計表つき？
+suzu: 慰めではありません。もう一度見てほしいです。
+choice
+> 「今の一本だけ、何が見えましたか」 => bond chihaya +8; goto NOW
+> 「夏目さんと記録を分けてみましょう」 => bond chihaya +4; goto SHARE
+> 「一度、読むのをやめてみては」 => bond chihaya +2; goto STOP
+:NOW
+chihaya(normal): ……返球がネットから離れてた。
+chihaya: 足より先に、そこを見るべきだった。
+goto JOIN
+:SHARE
+chihaya: 夏目は返球の位置。私は踏み込みを見る？
+suzu(smile): はい。あとで同じ一本を照合しましょう。
+goto JOIN
+:STOP
+chihaya(worried): 考えないで跳ぶ方が、私には難しいよ。
+you: では、見るものを一つに絞りましょう。
+:JOIN
+narr: すずがノートの余白に「返球位置」と書く。
+suzu: ネットから離れた球では、速攻は一本もありません。
+chihaya: 相手の足だけじゃなくて、使える選択肢を見る。
+you: 次はそれを、コートで声にできますか。
+chihaya: 外れたら、また斜線が増えるけど。
+suzu: 赤ペンは予備がありますね。
+chihaya(smile): そこは励ましてくれないんだ。
+show kotone worried center
+kotone: あ、あの……次のブロック、隣です。
+chihaya: よろしく。私のノートが外れたら、目を信じて。
+kotone: ひ、氷室先輩の声も、聞きたいです。
+narr: 再開の笛が鳴る。相手の返球が後ろへそれる。
+chihaya(determined): ネットから離れた。速攻、薄い！
+narr: ことねがサイドへ寄り、ちはやが隣を閉じる。
+kotone(determined): ワンタッチ！
+narr: 指先をかすめたボールが、味方の腕へ収まる。
+you: つながりました。今度は攻撃です。
+narr: ちはやは着地し、すぐに助走の場所へ戻る。
+chihaya: 次、私も入る！
+narr: 攻撃は拾われる。それでもラリーは続く。
+chihaya: ……一本で終わらないの、忙しいね。
+kotone(smile): は、はい。でも、隣が空かなくて安心です。
+hide kotone
+narr: 練習後。赤い斜線の横に、青い矢印が伸びる。
+suzu: 予測と結果の間に、修正を書く欄ができましたね。
+chihaya: 未来予知の本は廃業。これは更新する本。
+you: 誰が更新しますか。
+chihaya(normal): 私。あと夏目。……コートの全員からも聞く。
+narr: ちはやはページの上に、自分の名前を足す。
+chihaya: 観察者兼ミドル。順番は、そのうち逆にする。
+stat chihaya BLK +4
+stat chihaya MEN +4
+flag deep_chihaya
+end
+
+@event chihaya_4
+title: 12月下旬　私のいないページは、もうない
+bg gym_evening
+show chihaya normal left
+show suzu normal right
+show tsubasa normal center
+narr: 年末の体育館。白い息が、ネットの向こうへほどける。
+suzu: 今日の最後は、競り合いを想定した六対六ですね。
+chihaya: ノートの閉じ納めくらい、楽をさせてほしいけど。
+tsubasa: 氷室さんの名前、最後の攻撃にも書いてありますよ。
+chihaya: 部長の字だ。勝手に予約制にしないで。
+narr: その欄を、ちはやは消さずに指でなぞる。
+you: 最後の一本で、何を見ますか。
+chihaya(determined): 相手の真ん中。私を見てるか、見失うか。
+suzu: ひなたさんへ視線が寄ると、戻りが遅れます。
+chihaya: だから私が黙って消える。気配だけね。
+tsubasa: 合図はいつもどおり。私には知らせてください。
+chihaya: 分かってる。味方までだましたら失職。
+narr: 再開前、すずが古いノートを差し出す。
+suzu: 表紙の裏。皆さんから、返してほしいそうです。
+narr: 余白に、部員たちの短い言葉が並ぶ。
+chihaya(worried): 「ここの一歩に助かった」。誰の字か、分かる。
+tsubasa(smile): 私のは「次も上げます」です。
+chihaya: ……退部の紙、ここに挟んでたんだよ。
+you: 今は、違う紙が入っていますね。
+choice
+> 「今日は、選手の氷室さんに託します」 => bond chihaya +8; goto PLAYER
+> 「夏目さんとの読みを使いましょう」 => bond chihaya +4; goto READ
+> 「いつもどおり記録をお願いします」 => bond chihaya +1; goto RECORD
+:PLAYER
+chihaya(determined): ……遅いよ。もう、助走の場所は決めてる。
+goto JOIN
+:READ
+chihaya: 読むだけで終わらせない。最後は私が触る。
+goto JOIN
+:RECORD
+chihaya(worried): 記録は夏目。私は今から、打ちに行く。
+you: そうでした。コートで、お願いします。
+:JOIN
+narr: すずがノートを閉じ、椅子の上に置く。
+suzu: 手元の記録は、私に任せてください。
+chihaya: 頼んだ。私が格好つけたところも、正確にね。
+narr: サーブが入り、味方のレシーブが高く上がる。
+tsubasa(determined): ちはや！
+narr: 相手の目がサイドへ流れる。その隙間へ、一歩。
+narr: 大きく呼び込まない助走が、トスと重なる。
+wait 0.5
+narr: 指先より先へ、短く振った腕がボールを運ぶ。
+narr: 床の一音だけが、冬の体育館に残る。
+suzu(smile): 決まりました。記録名は、静寂のクイックですね。
+chihaya(smile): 命名欄まで増やしたの？　管理費、取るよ。
+tsubasa(smile): 次も上げます。今、言葉どおりになりました。
+narr: ちはやは笑おうとして、一度だけ唇を結ぶ。
+chihaya: ……私がいなくても回ると思ってた。
+chihaya: 自分で、自分の欄を消してたんだね。
+you: その欄は、これから何で埋めますか。
+chihaya(determined): 打った本数。止めた本数。次に跳ぶ場所。
+if flag haru_pref_won goto NATIONAL
+chihaya: 一月の春高に、私たちは行けないけど。
+chihaya: 次にそこへ行くチームへ、私の足跡を残す。
+goto RESOLVE
+:NATIONAL
+chihaya: 一月の春高でも、この場所から消えてあげる。
+chihaya: 相手の視界からだけ。味方の前からじゃなくて。
+:RESOLVE
+narr: すずがノートを開く。空欄に、ちはやが丸をつける。
+chihaya: 先生。今日の一本、ちゃんと見てた？
+you: はい。氷室さんが決めるところを、最後まで。
+chihaya(smile): ならいい。……別に、確認しただけ。
+narr: 表紙の「観察」の下に、「私たちの」と書き足される。
+stat chihaya ATK +5
+stat chihaya BLK +5
+flag awaken_chihaya
+end
+
+@event akari_1
+title: 4月下旬　ネットの向こうに一球
+bg gym_day
+show akari determined center
+narr: 新しいシャツの袖を折り、あかりがボールを構える。
+akari: はいっ！　今度こそ、よろしくお願いします！
+narr: 下から振った腕が空を切る。ボールが足元へ落ちる。
+akari(worried): えっと、えっと……挨拶が先すぎました。
+you: ボールにまで、お辞儀しなくて大丈夫ですよ。
+akari: はいっ！　ネットにも……しなくていいですね。
+show maya smile right
+maya: あかりん、緊張すると全員に礼するのだ。
+akari: 中継だと、皆さん、あんなに軽く打つので……。
+you: 春高を見て、入ったんでしたね。
+akari(smile): はいっ。崩れたボールを、何回もつないでいて。
+akari: 私もあそこへ、一本だけでも混ざりたいんです。
+narr: まやの返した軽い球が、あかりの腕を横へ抜ける。
+akari(worried): ……まだ、一本も上がらないんですけど。
+maya(normal): ボール、初対面には人見知りだからね。
+you: 今日はサーブを、打ちやすい場所から試しましょう。
+akari: 近くからでも、いいんですか？
+choice
+> 「まず三メートル先へ運んでみましょう」 => bond akari +7; goto NEAR
+> 「私の腕の振りを横から見てください」 => bond akari +4; goto WATCH
+> 「最初から奥の線を越してみましょう」 => bond akari +1; goto FAR
+:NEAR
+akari(normal): 三メートル。そこなら、顔が見えます！
+akari: まや先輩の手へ、届けます！
+goto JOIN
+:WATCH
+akari(normal): あ、持っている手を動かさないんですね。
+akari: 振る方ばっかり、見てました。
+goto JOIN
+:FAR
+akari(worried): 奥の線……ボールが、その前で休憩します。
+you: 距離を急ぎすぎましたね。近くから始めましょう。
+:JOIN
+narr: あなたはサイドの空いた場所へ、二人を案内する。
+you: 足を前後に。持つ手は、腰より少し下です。
+maya: 的はこの両手！　移動式だけど、今は固定なのだ。
+akari: 固定、助かります！
+narr: あかりは息を吐き、ボールの下へ腕を通す。
+narr: 小さな弧が、まやの手に収まる。
+akari(smile): 届いた！　……すみません、先生、届きました！
+you: はい。今の当たる場所を、覚えてください。
+narr: 距離を少しずつ伸ばす。最後はエンドラインへ戻る。
+akari(worried): ここからだと、ネットが大きいです。
+maya: 背伸びしてるわけじゃないよ。いつものネット。
+you: 届ける相手を見てみましょう。
+narr: 向こう側のまやが、両手を高く掲げる。
+akari(determined): はいっ。あの手まで！
+narr: 打った球が白帯を越え、コートの奥へ落ちる。
+wait 0.5
+akari(normal): ……入り、ました？
+maya(smile): 入った！　人生一本目、目撃したのだ！
+akari(smile): はいっ！　目撃者、二人もいます！
+you: 一ノ瀬さん自身も、三人目です。
+akari: そうでした！　ちゃんと覚えておきます。
+narr: あかりは練習帳に、丸を一つだけ描く。
+you: 今日は、ここまでにしましょう。
+akari: 百本分くらい、うれしいです。でも書くのは一本！
+maya: 水増ししない記録係、合格なのだ。
+narr: あかりは丸の隣へ、「まや先輩の手」と添える。
+akari(determined): 次も、誰かに届ける球を打ちます。
+stat akari SRV +2
+end
+
+@event akari_2
+title: 8月中旬　丸ではない、三角の一球
+bg gym_day
+show akari worried left
+show maya normal right
+narr: 盆休み前の体育館で、扇風機が低くうなる。
+narr: あかりの練習帳には、サーブの丸が増えている。
+akari: 下からは入りました。上からのサーブも、練習中です！
+maya: 腕の振り、前よりまっすぐだよ。
+akari: でも……返ってくる球は、まだ苦手です。
+narr: ゆっくりしたサーブが、あかりの腕から後ろへ飛ぶ。
+akari(worried): 自分で入れた分、全部お返しできてません。
+you: 返却の帳尻は、合わせなくて大丈夫ですよ。
+maya(smile): 図書室じゃないからね。延滞料なし！
+narr: あかりは笑い、すぐ練習帳を伏せる。
+akari: ことねちゃんが、私の後ろまで走ってくれるんです。
+akari: 私のところで、みんなを疲れさせてる気がして。
+you: 一ノ瀬さんは、どんな返球を目指していますか。
+akari: セッターの手に、ぴったり！　中継みたいに！
+maya(normal): その前に、二人目が触れる球でもいいんだよ。
+akari: でも、それは丸じゃないですよね。
+choice
+> 「二人目が触れたら三角にしませんか」 => bond akari +7; goto TRIANGLE
+> 「今の足の位置を映像で見ましょう」 => bond akari +4; goto FEET
+> 「苦手な球は先輩に任せましょう」 => bond akari +1; goto LEAVE
+:TRIANGLE
+akari(normal): 三角……失敗のバツとは、別ですか。
+you: はい。次の人につながった印です。
+goto JOIN
+:FEET
+akari: あ、打たれてから足がそろってます。
+akari: 腕を出す前に、動ける形にしないと……。
+goto JOIN
+:LEAVE
+akari(worried): お願いはします。でも、全部は任せたくないです。
+you: では、助けを呼びながら、自分でも触りましょう。
+:JOIN
+narr: まやが床のテープを指す。
+maya: 最初の一歩だけ。腕を組むのは、移動してから。
+you: 当てる瞬間は、腕を大きく振らずに。
+akari(determined): 足で近づいて、面を作る……はいっ！
+narr: 低い球へ、一歩。ボールが今度は天井へ上がる。
+akari: ああっ、高すぎました！
+maya(determined): あたし、触れる！
+narr: まやが下へ入り、緩いトスを上げる。
+narr: あかりは慌てて助走し、片手で向こうへ返す。
+akari(normal): ……まだ、終わってない。
+you: ええ。一本目で、終わらせませんでした。
+maya(smile): しかも最後は自分で返したのだ！
+narr: あかりは練習帳を開き、鉛筆を浮かせる。
+akari: 今の、丸ですか？　バツですか？
+you: 一ノ瀬さんは、どう残したいですか。
+akari(smile): 三角です。まや先輩につながったので！
+maya: いい角度！　数学のことは聞かないでね。
+narr: 汗の落ちた紙に、大きな三角が一つできる。
+akari: 私、一回で完成した球にしようとしてました。
+akari: 誰かが触れる高さを、まず作ります。
+you: 次の人には、声でも渡せますね。
+akari(determined): はいっ。「お願いします」じゃなくて、場所も！
+narr: 次のサーブを、あかりは半歩前で受ける。
+akari: 短いです！　私、取ります！
+narr: 球はネットから離れる。それでも、まやは追いつく。
+maya(smile): はーい、三角おかわり！
+akari(smile): はいっ！　どんどん増やします！
+stat akari REC +3
+stat akari MEN +3
+end
+
+@event akari_3
+title: 10月中旬　呼ばれる前の六秒
+bg gym_evening
+show akari worried center
+narr: 文化祭の片づけを終えた体育館に、秋風が通る。
+narr: ベンチ脇で、あかりが指を六本目まで数えかける。
+akari: あれ。片手じゃ足りません……。
+you: 何を数えているんですか。
+akari: サーブ前の手順です。数えたら覚えられるかなって。
+narr: 練習試合の交代場面に、赤い付箋がついている。
+akari: 名前を呼ばれたら、手も足も同時に出て。
+akari: 練習なら入るのに、トスを後ろへ上げちゃいました。
+you: 上からのフローター、形はできてきましたね。
+akari: はい。でも、入る日と入らない日の差が大きくて。
+show suzu normal right
+suzu: 映像では、構えから打つまでが二秒でした。
+akari: 普段の半分……ボールより私が飛んでます。
+suzu: 主審の許可後、サーブは八秒以内ですね。
+suzu: 練習で、無理なく収まる手順を作れます。
+akari: 八秒、全部使ったら、皆さん待ちくたびれませんか。
+you: 一ノ瀬さんが落ち着くための時間も、必要です。
+choice
+> 「いつもの手順を三つに絞りましょう」 => bond akari +8; goto ROUTINE
+> 「呼ばれてからの動きを通しましょう」 => bond akari +4; goto CALL
+> 「次は緊張しないようにしましょう」 => bond akari +1; goto CALM
+:ROUTINE
+akari(normal): 三つなら、指が足ります！
+akari: えっと、的を見る。息を吐く。足を決める！
+goto JOIN
+:CALL
+akari: ベンチから、ですね。そこなら今すぐできます！
+suzu: 私が許可の笛を担当します。
+goto JOIN
+:CALM
+akari(worried): 緊張をやめる方法が、まだ分からなくて……。
+you: そうですね。緊張していてもできる手順にしましょう。
+:JOIN
+narr: あかりは、六本の指を数える代わりに靴先を見る。
+suzu: 見る、吐く、足。順番を固定しましょう。
+you: 構えたらトスを低めに、打点をそろえて。
+akari(determined): はいっ！　手のひらの真ん中で、押し出します！
+narr: あなたが交代を告げ、すずが笛を吹く。
+narr: あかりはコートの奥を見る。息を吐く。足を置く。
+narr: 短いトスから、回転の少ない球が飛ぶ。
+suzu(smile): 六秒ほど。線の内側に落ちました。
+akari(smile): 入りました！　六、好きな数字にします！
+you: 秒数ぴったりでなくても、その手順を使えれば十分です。
+narr: 次の一本はネットにかかる。あかりの肩が落ちる。
+akari(worried): あ……今のは、打つ手が早かったです。
+suzu: 最初の成功と、重ねて見てみましょう。
+narr: 画面の中のあかりが、二人並んで腕を振る。
+akari(normal): 左手が下がる前に、打ちにいってますね。
+you: 次は、一つだけ直してみますか。
+akari(determined): はいっ。トスの位置だけ、戻します。
+narr: 三本目。ボールは狙った奥の区画に収まる。
+akari: 外した後も、戻れました……！
+suzu: 今の修正も、記録しておきますね。
+narr: あかりは古い練習帳の、一番初めの丸を開く。
+akari: 最初は、入るだけで百本分うれしかったんです。
+akari: 今は、呼ばれたところへ一本持っていきたい。
+you: ピンチサーバーを、目指しますか。
+akari(determined): はいっ！　怖い時に出ていける選手になります！
+narr: 丸と三角の横に、小さく三つの手順が並ぶ。
+akari: 指が足りなくなったら、ここを見ます。
+suzu(smile): 本番では、頭の中に持っていきましょう。
+stat akari SRV +4
+stat akari MEN +4
+flag deep_akari
+end
+
+@event akari_4
+title: 1月上旬　一本の先に、みんながいる
+bg gym_day
+show akari determined center
+show tsubasa normal left
+show maya smile right
+narr: 正月明けの体育館。窓際に、まだ冷たい光がたまる。
+narr: 練習用の得点板は、二十三対二十四を示す。
+tsubasa: 次の交代、お願いします。
+akari: はいっ！　ピンチサーバー、行きます！
+narr: あかりは立ち上がる。その指先が、わずかに震える。
+maya: あかりん。手、冷えてる？
+akari(worried): 冷えが二割で、残りは、たぶん怖いです。
+you: 今、何が一番怖いですか。
+akari: 私が外したら、皆さんの球がなくなることです。
+akari: 一本目も拾えなかった私に、こんな場面を……。
+tsubasa: 今の一ノ瀬さんに、頼んでいますよ。
+maya(normal): 最初の日のあかりんには、交代できないしね。
+narr: あかりが吹き出し、握っていた指を開く。
+akari(normal): それは……ユニフォームも、もっとぶかぶかでした。
+choice
+> 「入った先の味方を見てください」 => bond akari +8; goto TEAM
+> 「三つの手順を確認しましょう」 => bond akari +4; goto THREE
+> 「ここは必ず決めてください」 => bond akari +1; goto MUST
+:TEAM
+akari: 私のサーブで、終わらなくても……。
+akari(determined): はいっ。次に触る人へ、渡します！
+goto JOIN
+:THREE
+akari: 的を見る。息を吐く。足を決める。
+akari(determined): 練習帳、今日は開かなくても言えました。
+goto JOIN
+:MUST
+akari(worried): 必ず、と思うと、腕が固まります……。
+you: すみません。一人で終わらせる必要はありません。
+:JOIN
+narr: あかりがエンドラインへ歩く。
+tsubasa: 狙うのは、二人の間。深さを大切にしましょう。
+akari: はいっ。無理に線ぎりぎりは、狙いません。
+narr: 許可の笛。あかりの視線が、向こうの奥へ定まる。
+narr: 息を吐く。足を置く。いつもの高さに、トス。
+wait 0.5
+narr: 乾いた音とともに、回転の少ない球がネットを越す。
+narr: 受け手が譲り合いかけ、返球がネットから離れる。
+akari(determined): 入りました！　私、守ります！
+narr: あかりはコートへ入り、相手の返球へ腰を落とす。
+maya(determined): 短い！　あかりん、前！
+narr: 伸ばした腕の面で、ボールが高く跳ねる。
+akari: 白石先輩、お願いします！
+tsubasa(determined): はい、つなぎます！
+narr: トスの先で味方が跳び、ブロックの指を弾く。
+narr: ボールが外へ落ち、得点板が二十四対二十四になる。
+akari(normal): ……サーブの後も、触れました。
+maya(smile): 三角！　でっかい三角！
+tsubasa(smile): サーブから、最後の攻撃までつながりましたね。
+akari(smile): はいっ。一本の中に、みんながいました！
+you: そのサーブに、名前をつけるなら？
+akari: 必殺、って呼ぶのは、まだ照れますけど……。
+akari(determined): ひたむきサーブ。練習の一本ずつで、できています！
+if flag haru_pref_won goto NATIONAL
+akari: 一月の春高中継、今度は練習帳を持って見ます。
+akari: 次にそこへ行くまで、丸と三角を増やしたいです！
+goto RESOLVE
+:NATIONAL
+akari: 一月の春高でも、名前を呼ばれたら出ていきます！
+akari: テレビの向こうじゃなくて、みんなの隣へ！
+:RESOLVE
+narr: ベンチの練習帳が、窓からの風で開く。
+narr: 最初の丸の横に、「まや先輩の手」とある。
+akari: 先生。あの一本、ちゃんと先があったんですね。
+you: はい。今の一本にも、まだ先があります。
+akari(determined): じゃあ、次もつなぎます。まだ同点ですから！
+narr: あかりはボールを受け取り、もう一度ラインへ向かう。
+stat akari SRV +5
+stat akari REC +5
+flag awaken_akari
+end
+
+@event suzu_1
+title: 5月下旬　クリップボードの余白
+bg gym_evening
+show suzu normal center
+narr: 雨上がりの風が、体育館の湿った床を乾かす。
+narr: すずのクリップボードに、色の違う印が並ぶ。
+suzu: 今日の返球、三十本中十八本が攻撃につながりました。
+you: 夏目さんの表、練習前より欄が増えましたね。
+suzu: はい。成功か失敗かだけでは、足りなかったので。
+narr: 足元の鞄から、古いシューズの袋がのぞく。
+you: その靴も、夏目さんのですか。
+suzu(normal): ……選手だった頃のものです。
+suzu: 一年の冬に、膝を痛めました。今は選手ではありません。
+you: そうでしたか。話してくれて、ありがとうございます。
+suzu: 袋だけ、練習用のままですね。数字は更新するのに。
+narr: すずは袋の紐を、鞄の中へ収める。
+show akari worried right
+akari: 夏目先輩。私の欄の「三」、三点ですか……？
+suzu: 返球が落ちた区域です。点数ではありませんよ。
+akari(normal): よかった！　百点満点かと思いました！
+suzu(worried): 説明のない数字は、怖いものなんですね。
+you: 表を使う相手には、どう渡しましょう。
+choice
+> 「一ノ瀬さんに見え方を聞きましょう」 => bond suzu +7; goto ASK
+> 「区域を図にして添えましょう」 => bond suzu +4; goto MAP
+> 「数字だけ覚えてもらいましょう」 => bond suzu +1; goto NUMBER
+:ASK
+suzu(normal): 一ノ瀬さん、この矢印は、どう見えますか。
+akari: えっと……ボールに逃げられた足跡です！
+goto JOIN
+:MAP
+suzu: そうですね。コートの形なら共有できます。
+suzu: 説明も、短く隣に書いておきます。
+goto JOIN
+:NUMBER
+suzu(worried): 私の手間は減りますが、練習中に迷いそうですね。
+you: 使う場面から、考え直しましょう。
+:JOIN
+narr: すずが表の横に、小さなコートを描く。
+suzu: この三は、右後ろです。悪い、の三ではありません。
+akari: あ、私、そこへ飛ばしてたんですね！
+suzu: はい。腕の面が、外を向いているかもしれません。
+you: 軽い球で、二本だけ確かめましょうか。
+akari(determined): はいっ！　逃げ道を、少し狭くします！
+narr: あかりが腕を構え、あなたの投げた球を受ける。
+narr: 一本目は右へ。二本目は、正面に高く跳ねる。
+akari(smile): 先生の顔が見えるところへ、上がりました！
+suzu(smile): 今の面、よかったですね。次も同じ向きで。
+akari: はいっ！　数字の三、もう怖くないです！
+hide akari
+narr: ボールを追う足音が、体育館の奥へ戻っていく。
+suzu: 十八本、という数字より、今の一球が伝わりましたね。
+you: 表には、どう残しますか。
+suzu: 修正した面の向きと、本人の言葉も書きます。
+narr: すずは小さな文字を詰め、余白を使い切る。
+you: 字が、少し窮屈そうです。
+suzu(smile): 次は、余白の多い用紙にします。
+you: まずは紙からですか。
+suzu: はい。紙の定員を超える前に、増築ですね。
+narr: 古い靴の袋は、鞄の中で静かに揺れる。
+suzu(normal): 先生。明日は、返球した人にも感想を聞きます。
+suzu: 私の見ている数字と、同じ景色か確かめたいです。
+you: その結果を、私にも教えてください。
+suzu(smile): はい。分かる形で、お渡しします。
+scout +5
+end
+
+@event suzu_2
+title: 7月下旬　笛の向こう側
+bg gym_day
+show suzu worried left
+show chihaya normal right
+narr: 夏合宿の午後。体育館に、短い笛の音が響く。
+narr: すずの鉛筆が止まり、左手が膝の上へ移る。
+chihaya: 夏目。次の記録、私が取る。
+suzu: すみません。記録はできます。痛みではなくて……。
+chihaya: そこ、聞く前から答えるんだ。
+narr: ちはやはノートを受け取り、静かに離れる。
+hide chihaya
+you: 少し、外の風に当たりますか。
+suzu: はい。水分の補充もありますので。
+bg camp
+show suzu normal center
+narr: 宿の軒先。氷の入ったボトルが、小さく鳴る。
+suzu: あの笛で、選手に戻りかけるんです。
+suzu: 足を出そうとしてから、もう違うと気づきます。
+you: 冬に膝を痛めた、その前の感覚ですか。
+suzu: はい。踏み切りの直前だけ、体が覚えています。
+suzu: 復帰を目指した時期もありました。
+suzu(worried): でも、診察と相談を重ねて、選手は続けないと決めました。
+you: 決めた後にも、残るものがあるんですね。
+suzu: 記録が増えれば、平気になると思っていました。
+suzu: 役に立った回数で、埋められるかと。
+choice
+> 「跳びたかった気持ちも聞かせてください」 => bond suzu +8; goto LISTEN
+> 「今の作業量を一緒に見直しましょう」 => bond suzu +4; goto WORK
+> 「分析で取り戻せばいいのでは」 => bond suzu +1; goto REPLACE
+:LISTEN
+suzu(worried): ……高いところから、ブロックの指が見えるんです。
+suzu: 空いた先へ打てた一本が、まだ好きなんです。
+goto JOIN
+:WORK
+suzu: 夜の動画確認を、四十分増やしていました。
+suzu: 時間まで増やせばいい、と考えていたんですね。
+goto JOIN
+:REPLACE
+suzu(worried): 分析も好きです。でも、同じものではなくて。
+you: 取り換えられるように言ってしまいましたね。
+:JOIN
+narr: すずはボトルの水滴を、タオルでぬぐう。
+suzu: 選手の話をすると、今の仕事が嫌いみたいですね。
+you: どちらの話も、聞きたいです。
+suzu(normal): ……今の仕事で、好きな瞬間もあります。
+suzu: 「そう見えていたんですね」と、選手が教えてくれる時。
+show chihaya normal right
+chihaya: じゃあ、好きな瞬間を一件。宿まで出前。
+narr: ちはやが、観察ノートをテーブルへ開く。
+chihaya: 私の足跡だけじゃ、相手の速攻が読めない。
+chihaya: 返球の位置、夏目の表で重ねたいんだけど。
+suzu: ……今から、ですか。
+chihaya: ご飯まで二十分。延長なし。私も食べたい。
+you: 補充を終えたら、三人で二十分にしましょう。
+suzu(normal): 分かりました。まずボトルを片づけます。
+narr: 三枚の紙の端をそろえる。別々の印が一つに重なる。
+suzu: ここ、返球が低い時だけ助走が遅れます。
+chihaya(determined): それだ。私の目にも、理由がついた。
+suzu(smile): 数字だけでは、踏み込む感じまで分かりませんから。
+chihaya: 元選手の解説つき。追加料金は？
+suzu: 夕食の時間厳守で、お願いします。
+narr: 遠くで、練習再開の笛が鳴る。
+narr: すずの指が一瞬止まり、それから紙の隅を押さえる。
+suzu(normal): まだ、寂しくなる日はあると思います。
+suzu: その日も、好きな仕事をしていていいんですね。
+you: はい。言いづらい日は、作業を一緒に整理しましょう。
+suzu(smile): ありがとうございます。今は、この一本を見たいです。
+scout +5
+end
+
+@event suzu_3
+title: 10月下旬　答えを渡さない練習
+bg clubroom
+show suzu worried center
+narr: 秋の風に、壁の練習予定表がかすかに揺れる。
+narr: すずの前に、三枚つづりの戦術メモが積まれている。
+suzu: 今日、説明に十一分かかりました。
+you: その後の練習では、どうでしたか。
+suzu: 最初の一本は皆さん迷って、足が止まりました。
+suzu: 情報を減らしたくなくて、注釈を九つ……。
+you: 受け取った人の言葉は、聞けましたか。
+suzu(worried): いいえ。説明を終えることに、精いっぱいでした。
+show chihaya normal right
+chihaya: 私の観察ノートまで引用。豪華な鈍器だね。
+suzu: 紙で殴るつもりは、なかったんですが。
+chihaya: 分かってる。で、どの一行から試す？
+suzu: 全部必要だと思います。けれど、順番が……。
+choice
+> 「選手に、最初の一行を選んでもらいましょう」 => bond suzu +8; goto PLAYER
+> 「一回の練習につき一項目にしましょう」 => bond suzu +4; goto ONE
+> 「覚えるまで説明を繰り返しましょう」 => bond suzu +1; goto REPEAT
+:PLAYER
+suzu(normal): どこで迷ったか、本人に聞くんですね。
+suzu: 私が重要だと思う順と、違うかもしれません。
+goto JOIN
+:ONE
+suzu: 情報を捨てずに、渡す時間を分ける。
+suzu: それなら、残りは次の練習に持ち越せますね。
+goto JOIN
+:REPEAT
+suzu(worried): 同じ十一分なら、また足が止まりそうです。
+you: まず、迷った瞬間を聞くところからにしましょう。
+:JOIN
+bg gym_evening
+show suzu normal left
+show chihaya normal right
+show kotone worried center
+narr: 体育館の窓が、日没の青に変わる。
+you: 今日は私が安全を見ます。夏目さん、進行をどうぞ。
+suzu: 七瀬さん。相手を見る時、何で迷いましたか。
+kotone: えっと……トスと、打つ人と、両方いっぺんに……。
+suzu: では、打つ人へ目を移す合図を探しましょう。
+chihaya: 私が打つ。最初の二本、同じ高さのトスで。
+narr: あなたのトスに、ちはやが助走を合わせる。
+narr: ことねは一度見送り、次の球で手を出す。
+kotone(normal): 肩が、こっちへ向く時……ですか。
+suzu: 今、そこは見えたんですね。次も同じか、確かめましょう。
+narr: 三本目。ことねの手がコースの前へ伸びる。
+kotone(determined): ワンタッチです！
+chihaya: 私の三本が、注釈九つに勝った。
+suzu(smile): 比較条件は違いますが、助かりました。
+you: 七瀬さん、今の見え方を言葉にできますか。
+kotone: は、はい。トスを追って、肩へ目を移す……。
+suzu: ありがとうございます。その言葉を、メモに残します。
+hide kotone
+narr: すずは三枚のメモを重ね、一枚目だけ裏返す。
+suzu: 私、答えを間違えずに渡すのが仕事だと思っていました。
+chihaya: さっきは質問ばっかりだったね。
+suzu: はい。見えているものが、私と違いました。
+you: その違いを、次はどう使いますか。
+suzu(determined): 本人の言葉から、練習を一つ組みたいです。
+suzu: 先生。指導の進め方も、勉強させていただけますか。
+you: もちろん。計画を一緒に見て、実施後にも振り返りましょう。
+chihaya(smile): じゃあ私は、口の悪い実演係。
+suzu(smile): 観察の詳しい実演係、で申請しておきます。
+narr: 裏返した紙に、最初の問いが大きく書かれる。
+suzu: 「何が見えましたか」。次は、ここから始めます。
+scout +5
+flag deep_suzu
+end
+
+@event suzu_4
+title: 12月下旬　余白に書く、次の夢
+bg office
+show suzu determined center
+narr: 冬休みの職員室。すずが十分間の練習案を差し出す。
+suzu: サーブレシーブの連係です。説明は最初に一分。
+suzu: 実施後は、私の指導についても意見をいただきたいです。
+you: 分かりました。練習の狙いを聞かせてください。
+suzu: 二人の間の球を、声で分担できるようにします。
+suzu: 取り損ねた本数だけでなく、声の出た時点も記録します。
+you: 中止の判断は、どうしますか。
+suzu: 疲れや痛みの訴えがあれば止めて、先生に相談します。
+you: はい。安全面と全体の進行は、私が見ますね。
+bg gym_day
+show suzu normal left
+show akari worried center
+show maya normal right
+narr: 年末の体育館に、ボールを弾ませる音が響く。
+akari: 夏目先輩。間に来たら、私が全部取れば……。
+suzu: 二人の間には、毎回同じ球が来るとは限りませんね。
+maya: あたしも取れる！　って、これだと衝突注意なのだ。
+suzu: まず、二本だけ試してみましょう。先生、お願いします。
+narr: 一本目は二人が譲り、二本目は同時に踏み出す。
+you: 止めます。今は、二人の判断が重なりましたね。
+suzu(worried): ……予定した説明だけでは、足りませんでした。
+choice
+> 「二人に、声が届いた時点を聞きましょう」 => bond suzu +8; goto HEAR
+> 「球をゆっくりにして確認しましょう」 => bond suzu +4; goto SLOW
+> 「私が代わりに説明しましょうか」 => bond suzu +1; goto TAKE
+:HEAR
+suzu(determined): はい。今の迷いを、先に聞きます。
+goto JOIN
+:SLOW
+suzu(normal): 動きを確かめる時間を、作るんですね。
+suzu: 速度を落としてから、二人の言葉も聞きます。
+goto JOIN
+:TAKE
+suzu(worried): 安全はお願いします。でも、もう一度、私から聞きたいです。
+you: 分かりました。必要な時は、声をかけてください。
+:JOIN
+suzu(normal): 一ノ瀬さん。声が聞こえた時、足はどこでしたか。
+akari: もう、右へ出てました。止まるのが遅れました。
+suzu: 小鳥遊さんは、いつ声を出しましたか。
+maya: あかりんを見てから。球より、顔を見てたかも。
+suzu: では次は、落ちる場所が見えた時点で呼んでみましょう。
+narr: ゆっくりした球が二人の間へ飛ぶ。
+akari(determined): 私、取ります！
+maya(determined): 任せた！　後ろ、支える！
+narr: あかりの返球へ、まやが余裕を持って入る。
+suzu(smile): 今、何が変わりましたか。
+akari(smile): 走り出す前に、まや先輩の声が聞こえました！
+maya(smile): あたしも、ぶつからない場所へ動けたのだ！
+narr: すずが時計を見る。約束の十分が近づく。
+suzu: 今日はここまでです。次の練習でも、声を試しましょう。
+hide akari
+hide maya
+bg office
+show suzu normal center
+narr: 職員室へ戻ると、すずは練習案の余白を開く。
+suzu: 二本目で止めていただいた時、焦りました。
+suzu: でも、予定に戻すより、二人に聞く方が必要でしたね。
+you: 次の案には、何を残しますか。
+suzu: 選手の言葉と、私が待つ時間です。
+if flag haru_pref_won goto NATIONAL
+suzu: 一月の春高中継でも、ベンチの伝え方を見ます。
+suzu: 次の挑戦に、選手が使える形で持ち帰りたいです。
+goto DREAM
+:NATIONAL
+suzu: 一月の春高でも、数字を並べるだけで終わらせません。
+suzu: 選手が動ける一言を、一緒に探します。
+:DREAM
+suzu(determined): 先生。私、指導者になりたいです。
+suzu: あなたのような先生になりたい。
+suzu: 答えを急がず、目の前の人に問い返せる先生に。
+you: それなら、今日の練習も大切な一回ですね。
+suzu: はい。進路のことも、調べて相談させてください。
+you: 一緒に調べましょう。授業や資格の道も含めて。
+suzu(smile): ありがとうございます。次の夢を、欄外にはしません。
+narr: 余白の先頭へ、「指導者」と大きく書かれる。
+scout +5
+flag awaken_suzu
+end
+
+@event chat_chihaya_1
+title: 雑談　赤い付箋の機密
+bg clubroom
+show chihaya normal center
+you: 赤い付箋は、機密でしたね。
+chihaya: うん。強豪校にも明かせない。
+narr: 付箋の下に、売店のパンの入荷時刻が並ぶ。
+you: こちらの分析も、精密ですね。
+chihaya(smile): 狙ったコースを塞がれるからね。昼休みの購買は。
+you: 次の調査は、いつですか。
+chihaya: 明日。先生の分も買うなら、先に代金。
+narr: ちはやが、注文数の欄を一つ増やす。
+bond chihaya +3
+end
+
+@event chat_chihaya_2
+title: 雑談　矢印の行き先
+bg gym_evening
+show chihaya normal center
+narr: ちはやが、濡れたページを下敷きであおぐ。
+you: 飲み物をこぼしましたか。
+chihaya: 結露。夏目のボトルに、ノートが奇襲された。
+you: 矢印が、少し伸びましたね。
+chihaya: 相手の助走が観客席まで行った。新戦術。
+you: 乾いたら、元に戻せそうですか。
+chihaya(smile): うん。今度は私が覚えてたから。
+narr: あなたが端を押さえ、ちはやが新しい矢印を引く。
+bond chihaya +3
+end
+
+@event chat_chihaya_3
+title: 雑談　付箋の定員
+bg clubroom
+show chihaya normal left
+show suzu normal right
+suzu: ノート、閉じなくなっていますね。
+chihaya: 皆が付箋を貼るから。建て増しにも限度がある。
+you: 別のノートへ移しますか。
+chihaya: ……これは、まだ一冊にしておく。
+suzu(smile): では、大きい留め具を持ってきます。
+chihaya(smile): 助かる。春空のブロックより分厚い。
+narr: はみ出した一枚を、ちはやが丁寧に内側へ戻す。
+bond chihaya +4
+end
+
+@event chat_akari_1
+title: 雑談　洗っても残る丸
+bg clubroom
+show akari worried center
+akari: 先生。腕に描いた、当てる場所の丸が消えました。
+you: 手を洗ったら、落ちたんですね。
+akari: はいっ。石けん、守備範囲が広いです！
+you: ボールを持って、面を作れますか。
+akari(determined): えっと、手を重ねて……ここです！
+you: 丸がなくても、覚えていましたね。
+akari(smile): はいっ！　今度は練習帳の方に描きます！
+narr: あかりは袖を戻し、丸のない腕をもう一度そろえる。
+bond akari +3
+end
+
+@event chat_akari_2
+title: 雑談　床と私の名前
+bg gym_day
+show akari normal center
+narr: あかりが、床の小さなテープをはがす。
+akari: サーブの的、お掃除前にお引っ越しです。
+you: 名前を書いてあるんですね。
+akari: はいっ。間違って踏まれても、私が回収します！
+you: 打つ時も、名前が見えますか。
+akari(smile): いいえ！　でも、私の字が待ってると思うと安心です。
+narr: テープの裏に、あかりが小さく次の狙いを書く。
+akari: 明日は、もう少し奥に住んでもらいます！
+bond akari +3
+end
+
+@event chat_akari_3
+title: 雑談　同じ速さで
+bg school_gate
+show akari normal center
+narr: 校門の前で、あかりがほどけた靴紐を結び直す。
+akari: 焦ると、二重に結んでもほどけるんですね。
+you: サーブ前の手順と、似ていますか。
+akari: はいっ。靴にも、いつもの順番がありました！
+you: 結び目は、今度は大丈夫そうですか。
+akari(smile): はいっ！　ひと息、左右を確認、ぎゅっと！
+narr: あかりが立ち上がり、両足で軽く床を確かめる。
+akari: 先生。今日の一本も、その速さで打ちます！
+bond akari +4
+end
+
+@event chat_suzu_1
+title: 雑談　消しゴムの減少率
+bg clubroom
+show suzu normal center
+narr: すずが、短くなった消しゴムを定規に当てる。
+you: 何を測っているんですか。
+suzu: 一週間で四ミリ減りました。表の修正が多いですね。
+you: 書き直すことが、増えたんですね。
+suzu(smile): はい。選手に聞くたび、注目する場所が変わるので。
+you: 次は、大きいものを買いましょうか。
+suzu: まず、予備を一個にします。測定対象も増やせますね。
+narr: すずは定規をしまい、新しい記録用紙を一枚取る。
+bond suzu +3
+end
+
+@event chat_suzu_2
+title: 雑談　平均にはない一杯
+bg clubroom
+show suzu normal center
+suzu: 皆さんの飲む量を集計したら、気づいたことがあります。
+you: 足りない人がいましたか。
+suzu: 私です。配り終えると、自分の分を忘れていました。
+you: では、この休憩で一緒に飲みましょう。
+suzu(smile): はい。私も人数に含めて、ボトルを用意します。
+narr: すずが自分の名前をラベルに書き、一口飲む。
+suzu: 名簿の作成者が、一名漏れていましたね。
+you: 次の確認でも、忘れないようにしましょう。
+bond suzu +3
+end
+
+@event chat_suzu_3
+title: 雑談　問いの栞
+bg office
+show suzu normal center
+narr: 戦術の本に、白い栞が何枚も挟まっている。
+you: 気になる答えがありましたか。
+suzu: 今回は、選手に聞きたいことを書いています。
+you: どんな問いですか。
+suzu: 「短いサーブの時、最初に何を見ていますか」です。
+suzu(smile): 先生なら、何を見ますか。
+you: 私にも聞くんですね。まず、打点の前後でしょうか。
+narr: すずは栞の裏に、あなたの答えも書き加える。
+bond suzu +4
+end

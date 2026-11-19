@@ -1,0 +1,984 @@
+@event pre_haru_nat
+title: 1月中旬　空色の朝
+bg arena
+show tsubasa determined left
+show hinata normal right
+narr: 入場口のガラスに、九人分の空色が映る。
+tsubasa: 点呼、全員いますね。忘れ物はありませんか？
+hinata: 緊張だけ、宿に忘れてきたかった！
+you: 持っていても大丈夫です。荷物と一緒に運びましょう。
+show sumire normal center
+sumire: おはようございます、春空の皆さん。
+tsubasa(smile): 神楽坂さん。今日は、よろしくお願いします。
+sumire: こちらこそ。足音で、皆さんだと分かりました。
+hinata: 足音？　うるさかったですか？
+sumire: いいえ。誰かが速くなると、誰かが待つ。
+sumire: コートの外でも、つなぐチームなんですね。
+if flag ih_champion goto SUMMER_CROWN
+sumire(determined): ここまで勝ち上がった春空と、向き合いたい。
+sumire: 前の映像だけでは、もう追いつけませんね。
+tsubasa(determined): 私たちも、今の鳳翔を見てきました。
+goto RIVAL_JOIN
+:SUMMER_CROWN
+sumire(determined): 夏の全国王者を、追いかけてきました。
+sumire: 今日は、その冠ごと越えるつもりです。
+tsubasa(determined): 夏の結果では、今日の一点は取れません。
+tsubasa: また一球ずつ、全員で取りにいきます。
+:RIVAL_JOIN
+sumire: その返事を聞けて、よかった。
+sumire: 私たちも、自分たちの山を勝ち上がります。
+sumire: 決勝のネット越しに、会いましょう。
+hinata(determined): はい！　こっちも、たどり着きます！
+hide sumire
+tsubasa(worried): ……言いましたね、決勝って。
+hinata(smile): 先輩だって、うなずいてた！
+tsubasa(smile): ええ。もう、下は向けませんね。
+hide hinata
+show rei determined right
+rei: 下を見るなら、床の滑りを確認する時だけ。
+tsubasa: 鷹宮さんは、落ち着いていますね。
+rei: いえ。結び目、三回確かめました。
+you: 四回目の前に、みんなの顔も見ておきましょう。
+rei(smile): ……はい。頼る相手は、確認できました。
+hide tsubasa
+show kotone worried left
+show maya smile center
+maya: ことねっち、肩に会場が乗っかってるよ！
+kotone: あ、あの……天井まで、高くて。
+rei: 大丈夫。……私も、見上げてしまったけど。
+kotone(smile): ふふ。一緒なら、少し安心します。
+expr kotone determined
+kotone: 私は、ネットの向こうを見ます。
+kotone: 高いところから、みんなに知らせます。
+maya(determined): じゃあ低いところは、まやが担当なのだ！
+maya: 最初の一本、声まで拾ってくるよ！
+hide rei
+hide kotone
+hide maya
+show aoi normal left
+show chihaya normal center
+show suzu normal right
+aoi: テーピング、余りはこっちの袋だよ。
+chihaya: おやつの袋と別。重要な戦術情報だけど。
+suzu(smile): ラベルも分けました。取り違え、ゼロを目指します。
+aoi(determined): 私は、必要な時に打てるようにしておく。
+aoi: ベンチでもコートでも、準備は同じだね。
+chihaya(determined): 見るところは、もう決めてある。
+chihaya: 気づいたら言う。飲み込むほうが面倒だから。
+suzu(determined): 気づきは私が整理します。
+suzu: 数字に出る前の変化も、見落としたくありません。
+you: 氷室さんと夏目さん、二人の目を頼りにしています。
+hide aoi
+hide chihaya
+show akari worried left
+akari: はいっ！　私は……声が裏返らないように！
+suzu: 裏返っても、ちゃんと聞こえますよ。
+akari(smile): じゃあ、ためらわずに呼びます！
+akari(determined): ボールが来たら、練習の一本目みたいに。
+akari: 足を動かして、前を向きます！
+hide akari
+hide suzu
+show tsubasa determined center
+show hinata determined right
+tsubasa: 去年は、私のトスだけで変えようとしていました。
+tsubasa: 今日は、乱れた一本にも、みんなの声があります。
+hinata: 止められても、次のコースを探すよ。
+hinata: レイにも、ちゃんと頼る。負けないくらい頼る！
+tsubasa(smile): では先生。最後に、一言いただけますか？
+choice
+> 「いつもの一本を、全員でつなぎましょう」 => bond tsubasa +7; goto EVERYDAY
+> 「最初の声を、聞かせてください」 => bond tsubasa +4; goto FIRST_VOICE
+> 「緊張も、ここへ持ってきていいですよ」 => bond tsubasa +2; goto NERVOUS
+:EVERYDAY
+tsubasa(smile): はい。特別な場所でも、私たちの一本を。
+goto HUDDLE
+:FIRST_VOICE
+tsubasa(determined): 私から呼びます。返事を、お願いします。
+goto HUDDLE
+:NERVOUS
+tsubasa(smile): では、緊張ごと。輪に入ってください。
+:HUDDLE
+hide tsubasa
+hide hinata
+narr: あなたの靴先まで、九人の輪が広がる。
+cg cg_huddle
+tsubasa: 春空、準備はいいですか！
+all: はい！
+you: さあ、行ってきてください。
+all: つなげ、ハルソラ！
+cgoff
+narr: 呼ばれたチーム名に、全員が顔を上げる。
+team +3
+bond hinata +1
+bond rei +1
+bond kotone +1
+bond maya +1
+bond aoi +1
+bond chihaya +1
+bond akari +1
+bond suzu +1
+end
+
+@event post_haru_nat_out
+title: 1月中旬　まだ熱い手のひら
+bg arena
+show tsubasa worried center
+narr: 廊下の向こうで、別の試合の笛が鳴る。
+tsubasa: 整列は……もう、しなくていいんですね。
+you: はい。今は、ここで休みましょう。
+tsubasa: はい。……はい。
+hide tsubasa
+cg cg_defeat
+narr: 空いたボトルを、誰もすぐには片づけない。
+hinata: くぅ……まだ、打ちたかった。
+rei: ……私も。
+hinata: 次ならって、もう考えてるのに。
+rei: 次の一本は、今日は来ない。……悔しいね。
+wait 0.8
+cgoff
+show hinata worried left
+show rei worried right
+show tsubasa worried center
+tsubasa: ごめんなさい。最後まで――
+hinata: 先輩。それ、私も言いたくなるから。
+rei: 謝る人を決めるために、集まったんじゃないです。
+tsubasa: ……そう、ですね。
+you: 白石さん。今、いちばん伝えたいことは何ですか。
+choice
+> 「言葉になるまで、一緒に待ちます」 => bond tsubasa +7; goto WAIT_WORD
+> 「今日つながった一本を、聞かせてください」 => bond tsubasa +4; goto ONE_BALL
+> 「片づけは、あとでも大丈夫です」 => bond tsubasa +2; goto TAKE_TIME
+:WAIT_WORD
+tsubasa: ありがとう、です。……まず、それでした。
+goto THANKS
+:ONE_BALL
+tsubasa: 崩れた時、三人が同時に呼んでくれました。
+tsubasa: 一人で上げているんじゃないと、分かりました。
+goto THANKS
+:TAKE_TIME
+tsubasa: では、もう少しだけ。このままで。
+:THANKS
+tsubasa(smile): ここまで連れてきてくれて、ありがとう。
+hinata: 一緒に来たんです。先輩が、上げてくれたから。
+rei: ええ。最後まで、打つ先を選ばせてくれました。
+hide hinata
+hide rei
+show aoi worried left
+show chihaya normal right
+aoi: 全国の廊下って、案外、床が冷たいね。
+chihaya: 雲の上じゃなかった。足、ついてるし。
+tsubasa: 柊さんも氷室さんも……ありがとう。
+aoi(smile): こちらこそ。最後の大会まで、同じ鞄で来られた。
+chihaya(worried): ノートの最後、余っちゃったけど。
+chihaya: 次の人が書けばいい。捨てる理由はないし。
+hide tsubasa
+show suzu determined center
+suzu: 預かります。敗因の欄だけでは、足りませんね。
+suzu: つながった場面も、同じだけ残します。
+hide aoi
+hide chihaya
+show kotone worried left
+show maya worried right
+kotone: あ、あの……手、まだ熱いです。
+kotone: ここで触ったボールの感じ、忘れたくないです。
+maya: まやも。床まで、いつもより広く感じたよ。
+maya(smile): でも、ひなたんの声はちゃんと届いたのだ。
+hide kotone
+show akari worried left
+akari: 画面で見ていた場所に、私、立ったんですね。
+akari: 先輩たちが隣にいて……夢じゃ、なかったです。
+suzu(worried): 記録にも、全員の名前があります。
+you: 勝ち残れなかったことと、ここまで来たこと。
+you: どちらも、なかったことにはしません。
+hide akari
+hide maya
+hide suzu
+show tsubasa worried center
+narr: つばさが、床からボトルを一本拾う。
+tsubasa: みんな。帰る前に、もう一度だけ顔を見せて。
+all: はい。
+tsubasa(smile): 春空のキャプテンで、よかったです。
+narr: 返事の代わりに、空色の肩が小さく揺れる。
+team +2
+bond tsubasa +2
+bond aoi +2
+bond chihaya +2
+end
+
+@event post_haru_nat_final_lose
+title: 1月中旬　銀色は、まだまぶしい
+bg arena
+show hinata worried left
+show tsubasa worried center
+show rei worried right
+narr: 表彰の拍手が、廊下まで長く尾を引く。
+hinata: ……金色、すぐそこにあったのに。
+rei: 見えてた。だから、余計に遠い。
+tsubasa: 最後のラリー、私、まだ声が出せそうです。
+you: 身体が、続きの一本を探しているんですね。
+narr: ひなたの指が、ユニフォームの裾を握る。
+hinata: ブロックの指先も、空いたコースも覚えてる。
+hinata: なのに、もう一回がないなんて。
+rei(worried): 朝霧。悔しいのは、私も同じ。
+hinata: ……うん。分かってる。
+hide hinata
+hide rei
+show sumire determined right
+sumire: 白石さん。ご挨拶をしても、いいですか。
+tsubasa: はい。……優勝、おめでとうございます。
+sumire(normal): ありがとうございます。
+sumire: 正直、表彰台でも足の震えが止まりませんでした。
+tsubasa: 神楽坂さんも？
+sumire: ええ。ボールが落ちるまで、何も分からなかった。
+sumire: あなたのトスで、最後まで選択肢が消えなかった。
+tsubasa(worried): 私は……もう少し、つなぎたかったです。
+sumire(determined): 私も、同じ気持ちでネットを見ていました。
+sumire: 最高の決勝でした。簡単な試合じゃなかった。
+narr: 二人が向き合い、しっかりと握手を交わす。
+tsubasa(determined): 次は、後輩たちが取りに来ます。
+sumire: 私たちの後輩にも、そう伝えます。
+sumire(normal): 春空と戦えたことを、誇りに思います。
+hide sumire
+narr: つばさは返事をしてから、ゆっくり息を吐く。
+tsubasa(worried): ……ちゃんと笑えていましたか。
+you: 泣きそうな顔でも、まっすぐ伝わっていました。
+choice
+> 「悔しさも銀色も、持って帰りましょう」 => bond tsubasa +7; goto BOTH
+> 「準優勝を、みんなに報告しましょう」 => bond tsubasa +4; goto REPORT
+> 「今日は答えを急がなくていいですよ」 => bond tsubasa +2; goto NO_RUSH
+:BOTH
+tsubasa: 両方、ですね。……重い荷物になりました。
+tsubasa(smile): 一人で持たなくて、いいんでした。
+goto SILVER
+:REPORT
+tsubasa: はい。隠すような結果じゃ、ありませんから。
+goto SILVER
+:NO_RUSH
+tsubasa: ありがとうございます。今は、悔しいばかりで。
+:SILVER
+hide tsubasa
+show aoi worried left
+show chihaya worried center
+show suzu normal right
+aoi: 銀色、照明がよく映るね。
+chihaya: 見ると目が痛い。涙のせいも、あるけど。
+suzu(worried): 記録表の最終欄に、春空の名前があります。
+suzu: 決勝まで……一緒に来たんですね。
+aoi(smile): 最後の相手まで、調べられたんだね。
+chihaya: 調べたら、次は勝ちたくなった。厄介だよ。
+hide aoi
+hide chihaya
+hide suzu
+show kotone worried left
+show maya worried center
+show akari worried right
+kotone: あ、あの……私、悔しいって言ってもいいですか。
+maya: 言おうよ。まやも、もう十回くらい言いたい。
+akari: 私もです。すごい、だけじゃ足りなくなりました。
+kotone(determined): 次は、あのコースを閉めたいです。
+maya(determined): そこから抜けたら、まやが拾うのだ。
+akari(determined): 私も、次につなぐ準備をします！
+hide kotone
+hide maya
+hide akari
+show hinata determined left
+show tsubasa worried center
+show rei determined right
+hinata: 先輩。銀色は、私たちが持って帰る。
+hinata: 来年、違う色と並べたいから。
+rei: 簡単な約束には、しません。
+rei: 練習から、変えていきます。
+tsubasa(smile): はい。では、見えるところに置きましょう。
+you: 今日、全国で最後まで戦った二校の一つです。
+you: 胸を張るのは、涙が止まってからでも大丈夫です。
+narr: つばさが賞状の筒を、両手で抱え直す。
+tsubasa: みんな。ここまで、一緒に来てくれてありがとう。
+hinata(worried): 先輩、それ……今言ったら、また泣く。
+tsubasa(worried): 私もです。……困りましたね。
+narr: 銀色の光が、いくつもの涙に小さく分かれる。
+team +3
+bond tsubasa +2
+bond hinata +2
+bond rei +2
+end
+
+@event post_haru_nat_champion
+title: 1月中旬　この空の、いちばん上
+bg arena
+show tsubasa worried center
+show hinata normal left
+show rei normal right
+narr: 勝利を告げた笛の余韻に、歓声が重なる。
+hinata: ……終わった？　今の、終わったよね？
+rei: 終わった。私たちが、取った。
+tsubasa: 春空が……。
+announcer: 優勝、春空高校！
+flash
+hide tsubasa
+hide hinata
+hide rei
+cg cg_victory
+all: やったあああ！
+hinata: うおー！　全国いちばん！　ほんとに！
+maya: ひなたん、聞こえてる！　会場じゅう聞こえてる！
+rei: ……もう一回、言ってもいいと思う。
+hinata: やったー！
+narr: 空色と白の輪が、笑い声ごと大きく揺れる。
+tsubasa: ありがとう……みんな、ありがとう。
+you: おめでとうございます。……本当に。
+narr: あなたの声は、最後の二文字でかすれる。
+wait 1.0
+cgoff
+show tsubasa worried center
+show hinata smile left
+show rei smile right
+tsubasa: 先生。泣いていらっしゃるんですか？
+you: はい。タオルの準備だけ、遅れました。
+hinata: 先生の分まで、すずが持ってるよ！
+rei: そこは、私たちのほうが準備できていましたね。
+tsubasa(smile): 今日は先生も、頼ってください。
+you: ありがとうございます。白石さん。
+tsubasa: 最後、声を聞いてから上げられました。
+tsubasa: 一人で勝たせなくていいって、やっと身体で分かって。
+tsubasa(worried): そうしたら、みんなが、ここまで……。
+hinata(worried): 先輩！　こっちまで、つられちゃう！
+rei(worried): もう、つられてる。
+narr: レイは目元を拭い、左手首のバンドを直す。
+rei: 次に誰が触るか、分かっていました。
+rei: 一人で決めなくても、攻撃は終わらないんですね。
+hinata(determined): 私も。止められた先に、みんながいた。
+hinata: レイが呼んでくれたから、もう一度、顔を上げられた。
+rei(smile): 朝霧も、呼んだでしょ。
+hinata(smile): うん！　二人とも、声、からから！
+hide hinata
+hide rei
+show kotone worried left
+show maya smile right
+kotone: せ、先生……私、背筋、伸びてますか。
+you: はい。七瀬さんの顔が、よく見えます。
+kotone(smile): この高さで、みんなと喜べて……よかったです。
+kotone(determined): 隠さないで、ここに立っていて、よかった。
+maya(worried): まや、最後のあとも、床を見ちゃったんだ。
+maya: 次に拾うの、どこかなって。
+tsubasa(smile): 小鳥遊さんがいたから、何度でも跳べました。
+maya(smile): ……攻撃、まやのところから始まった？
+kotone: はい。私のブロックの後ろにも、いてくれました。
+maya: えへへ。じゃあ、全国いちばんの土台なのだ！
+hide kotone
+hide maya
+show aoi smile left
+show chihaya normal right
+aoi: みんな、よく跳んだね。着地したら深呼吸だよ。
+chihaya: 全国取って、最初に言うことが着地確認。
+aoi: 大事でしょ。明日の足だって、みんなのものだよ。
+you: 柊さんも、自分の足をいたわってください。
+aoi(worried): ……うん。最後まで、ここで使い切れた。
+aoi(smile): 派手な一本じゃなくても、私の一本があったね。
+tsubasa: 何本も、ですよ。助けてもらいました。
+chihaya(worried): ノート、優勝した時の欄は作ってないんだけど。
+you: 今から、作りませんか。
+chihaya: 何を書けばいいか、分からない。
+chihaya(smile): ……「全員、うるさい」。これでいい？
+aoi: その下に、小さく本音も書いておいてね。
+chihaya: ペン、滲みそうなんだけど。今は。
+hide aoi
+hide chihaya
+show akari worried left
+show suzu worried right
+akari: 中継の向こうにいた人たちと、同じところに……。
+akari: えっと、違う、今は私たちが、画面の中で！
+suzu(smile): はい。ご家族も、きっと見ていますね。
+akari: 最初、ボールを追う向きも分からなかったのに。
+akari(smile): 今日は、先輩の声のほうへ走れました！
+you: 一ノ瀬さんの積み重ねも、この優勝の中にあります。
+suzu(worried): 私の記録、最後の線が、曲がってしまいました。
+tsubasa: 夏目さんも、震えていたんですね。
+suzu: はい。計算では止められませんでした。
+suzu(determined): ベンチからでも、一緒に戦えるんですね。
+suzu: いつか教える側になっても、今日を忘れたくありません。
+you: 夏目さんが届けた言葉を、みんなが使いましたよ。
+suzu(smile): ……はい。では、この線も残します。
+hide akari
+hide suzu
+show sumire normal right
+sumire: 白石さん。春空の皆さん。
+tsubasa(determined): 神楽坂さん。ありがとうございました。
+sumire: 優勝、おめでとうございます。
+sumire: 正直、今すぐそう言うには、悔しすぎます。
+sumire(determined): それでも、心から。あなたたちは強かった。
+tsubasa(worried): はい。私たちだけでは、この決勝になりませんでした。
+sumire(normal): 最後まで、ボールを落とさない顔をしていましたね。
+narr: つばさが差し出した手を、すみれが握り返す。
+sumire: 次の春空にも、鳳翔は挑みます。
+tsubasa(smile): はい。頼もしい後輩たちが、お待ちしています。
+hide sumire
+you: 白石さん。みんなを呼んでもらえますか。
+tsubasa: はい。集合です！　先生から、お話があります。
+choice
+> 「九人と一緒に戦えたことが、誇りです」 => bond tsubasa +7; goto NINE
+> 「帰ったら、一本ずつ聞かせてください」 => bond tsubasa +4; goto EACH_BALL
+:NINE
+tsubasa(worried): はい。先生も一緒の、春空です。
+goto PHOTO
+:EACH_BALL
+tsubasa(smile): 長くなりますよ。帰り道だけでは、足りません。
+:PHOTO
+narr: 記念撮影の呼び声に、全員が慌てて目元を拭う。
+tsubasa: 笑顔の準備は、いいですか？
+all: はい！
+you: ……おめでとう、春空。
+narr: レンズの向こうへ、九人の笑顔が並ぶ。
+team +4
+bond hinata +2
+bond rei +2
+bond kotone +2
+bond maya +2
+bond aoi +2
+bond chihaya +2
+bond akari +2
+bond suzu +2
+end
+
+@event ending_champion
+title: 2月　いちばん高い場所から、明日へ
+bg gym_day
+show tsubasa normal center
+show hinata worried left
+show suzu smile right
+narr: 全校生徒の拍手が、体育館の天井へ広がる。
+principal: 女子バレー部の皆さん、全国優勝おめでとう。
+tsubasa: 応援してくださった皆さん、ありがとうございます。
+tsubasa: 横断幕も、お手紙も、全部届いていました。
+hinata: 私、幕の「朝」の字、すごく大きく見えた。
+suzu: それは「春」です。朝霧さん。
+hinata(smile): ……うん！　春空の春！
+principal: ふふ。遠い会場から、学校も見てくれていたんだね。
+principal: 「空を見上げて」。本校の校訓です。
+principal: 君たちの試合を見て、私もつい腰を浮かせました。
+principal: 次の挑戦をする人にも、あの声が届くといいね。
+you: ありがとうございます。日々の一本に、戻っていきます。
+hide tsubasa
+hide hinata
+hide suzu
+bg clubroom
+show tsubasa smile left
+show hinata worried center
+show rei normal right
+narr: 放課後。優勝の賞状の隣に、練習表が貼られる。
+hinata: 賞状の横が、サーブレシーブの当番表……。
+rei: 必要でしょ。優勝しても、床は汚れる。
+tsubasa: その当番表をまとめる人も、決めなくてはいけません。
+hinata: あ。それは、すずに相談して――
+tsubasa(determined): 朝霧さん。次のキャプテンを、お願いします。
+wait 0.6
+hinata: ……私？
+rei: 全員で話した結果。知らなかったの、本人だけ。
+hinata(worried): エースの仕事だけでも、まだ、必死なのに。
+tsubasa: 主将の仕事まで、一人で増やさなくていいんです。
+tsubasa: 私がそれに気づくまで、少し長くかかりました。
+tsubasa(smile): 分からなかったら、呼んでください。みんなを。
+rei: 私も、いるから。
+hinata: レイ、今の、もう一回言って。
+rei: ……一回で聞いて。
+choice
+> 「朝霧さんの声で、みんなを呼んでください」 => bond hinata +7; goto CALL
+> 「まず、明日の練習を一緒に考えましょう」 => bond hinata +4; goto TOMORROW
+> 「急に完璧にならなくていいですよ」 => bond hinata +2; goto NOT_PERFECT
+:CALL
+hinata(determined): はい。困った時ほど、ちゃんと呼ぶ！
+goto HANDOVER
+:TOMORROW
+hinata(determined): はい。最初は、みんなに聞くところから。
+goto HANDOVER
+:NOT_PERFECT
+hinata: ……先生。それなら、返事できます。
+hinata(determined): やります。やらせてください！
+:HANDOVER
+tsubasa: では、この笛を。使う前に、息を吸ってくださいね。
+hinata(smile): はい！　……今、吹いても？
+rei: 部室では、やめて。
+hide tsubasa
+hide rei
+show aoi smile left
+show chihaya normal right
+aoi: 引き継ぎ第一号、耳を大事に、だね。
+chihaya: 観察ノートは夏目に渡す。返却期限は、なし。
+hinata: 先輩たち、ほんとに引退するんだ。
+aoi: 練習の真ん中は、もうあなたたちの場所だよ。
+chihaya: 困った時の連絡先くらいは、残すけど。
+hide aoi
+hide chihaya
+show kotone determined left
+show maya smile right
+kotone: あ、あの。ブロックの相談、私からも出します。
+maya: まやは守備の声！　あと、お腹がすいた時の声！
+hinata(smile): それは前から、大きい！
+hide kotone
+hide maya
+show akari determined left
+show suzu normal right
+akari: 新入生に、最初のレシーブを教えたいです！
+suzu: そのための練習案、今度一緒に作りましょう。
+suzu: 優勝したチームと、新しいチームは同じではありません。
+hinata(determined): うん。また、私たちで強くなろう。
+you: 賞状はここに。ボールは、体育館ですね。
+hide akari
+hide suzu
+hide hinata
+bg gym_evening
+show tsubasa smile left
+show hinata determined right
+narr: 窓の向こうに、二月の淡い夕空が広がる。
+tsubasa: 朝霧さん。最初の号令を、お願いします。
+hinata: 春空、集合！
+all: はい！
+narr: 返事の輪を、つばさが少し外から見守る。
+you: 新しい春空を、始めましょう。
+hinata(smile): よろしくお願いします、先生！
+team +3
+end
+
+@event ending_final
+title: 2月　銀色の隣の、白い紙
+bg clubroom
+show tsubasa normal left
+show hinata worried center
+show suzu normal right
+narr: 準優勝の賞状が、部室の壁に掛かる。
+hinata: まっすぐ？　右、下がってない？
+suzu: 水平です。三回確認しました。
+hinata: そっか。……ちゃんと見えるね。
+tsubasa: 隠さずに飾れて、よかったです。
+hinata: 見ると、まだ悔しい。
+tsubasa(worried): 私もです。朝は特に、もう一度行けそうで。
+you: その気持ちも、この部屋に置いておきましょう。
+suzu: 決勝の記録、綴じ直しました。
+suzu: 負けた原因と、そこまで届いた理由。両方です。
+choice
+> 「次に試したいことも、一緒に残しましょう」 => bond suzu +7; goto NEXT_PAGE
+> 「まずは、全員で読み返しましょう」 => bond suzu +4; goto READ
+> 「読むのがつらい日は、閉じても大丈夫です」 => bond suzu +2; goto CLOSE
+:NEXT_PAGE
+suzu(determined): はい。反省だけで、最後のページにしません。
+goto BATON
+:READ
+suzu: 数字と記憶を、照らし合わせたいですね。
+goto BATON
+:CLOSE
+suzu(smile): はい。開き直せる場所に、置いておきます。
+:BATON
+tsubasa(determined): 朝霧さん。次のキャプテンを、お願いします。
+hinata: ……私、あの決勝から、ずっと考えてた。
+hinata: 先輩たちがいないコートでも、声を止めたくない。
+hinata(determined): 引き受けます。みんなに、助けてもらうけど！
+tsubasa(smile): それができる人に、お願いしたかったんです。
+hide suzu
+show rei normal right
+rei: 手伝う。朝霧が、声を出しすぎた時も。
+hinata(smile): その時はレイが、倍出して！
+rei: ……分担って、知ってる？
+hide tsubasa
+show aoi smile left
+aoi: ふふ。新しい主将の声、もう聞こえるね。
+aoi: 最後までやったこと、私は後悔していないよ。
+hide rei
+show chihaya normal right
+chihaya: でも金色は欲しかった。そこは、嘘にしなくていい。
+hinata(determined): はい。欲しかったから、また目指す。
+hide aoi
+hide chihaya
+show kotone worried left
+show maya normal right
+kotone: 私、決勝で気づいたこと、ひとつあります。
+kotone(determined): ブロックの後ろも見て、声を出したいです。
+maya(smile): まやも、そこから動く。次は二人で、先回り！
+hide kotone
+hide maya
+show akari determined left
+show suzu smile right
+akari: 私は、新しい練習表の最初に名前を書きます！
+suzu: 全員分の欄があります。順番に、どうぞ。
+you: 賞状の隣、空いていますね。
+hinata: そこには、目標を貼りたい。
+hinata(determined): 「全国優勝」。小さく書くつもり、ないから！
+hide akari
+hide suzu
+show tsubasa smile left
+narr: 白い紙を、ひなたとつばさが並んで押さえる。
+tsubasa: では、曲がらないように。私の最後の仕事です。
+hinata(worried): 最後って言わないで。見に来てよ、何回でも。
+tsubasa(smile): はい。応援の声も、練習しておきます。
+you: ボールを持って、行きましょうか。
+hinata(determined): はい！　春空、集合！
+narr: 銀色の隣で、新しい目標が乾いていく。
+team +3
+end
+
+@event ending_nat
+title: 2月　会場の広さを、覚えている
+bg gym_day
+show kotone normal left
+show maya smile right
+show hinata normal center
+narr: 練習前のネットに、冬の光が細く走る。
+kotone: 体育館、こんなに……落ち着く場所でしたっけ。
+maya: 全国の会場から戻ると、床の線まで知り合いなのだ。
+hinata: でも、ネットの高さは同じなんだよね。
+kotone(determined): はい。ここで触れる高さを、もっと増やしたいです。
+hide kotone
+show suzu normal left
+suzu: 全国で崩された形を、練習用に整理しました。
+suzu: 再現しづらいのは、会場の音ですね。
+maya: まやが観客役！　わー！　春空ー！
+hinata(smile): 練習にならないくらい、こっちの応援だ！
+you: あの中で、味方の声を聞けたことも収穫ですね。
+hide maya
+show rei determined right
+rei: 次は、もっと早く呼びます。
+rei: あの場所に立つだけでは、足りないと分かったので。
+hinata(determined): うん。次は、もっと先まで行く。
+hide suzu
+hide rei
+show tsubasa smile left
+show aoi normal right
+tsubasa: では、そのチームをお願いします。朝霧さん。
+hinata(worried): ……ほんとに、私がキャプテンでいいですか。
+aoi: 頼りたい時に、振り返ってくれる人がいいな。
+tsubasa: 私も、みんなに助けてもらいました。
+tsubasa: 朝霧さんも、そうしてくれたらうれしいです。
+choice
+> 「一人で九人分、抱えなくていいですよ」 => bond hinata +7; goto TOGETHER
+> 「最初の相談相手を、決めてみましょう」 => bond hinata +4; goto ASK
+:TOGETHER
+hinata(determined): はい。エースも主将も、仲間がいてこそだね。
+goto START
+:ASK
+hinata: じゃあ、全員！　最初から、輪になって聞く！
+:START
+tsubasa(smile): ふふ。いい始め方ですね。
+hide aoi
+show chihaya normal right
+chihaya: 全国の映像、見直すとため息ばかり出るけど。
+chihaya: ため息の後に、気づくこともある。消さないでね。
+hinata: はい。先輩のメモも、一緒に読む。
+hide tsubasa
+hide chihaya
+show akari worried left
+show kotone normal right
+akari: 私、テレビで見たから、この部に入りました。
+akari(smile): 今度は、見ていた誰かが、来てくれるかも。
+kotone(smile): その子が来たら……最初、隣にいます。
+hinata(smile): 私たち、先輩になるんだね。ちゃんとしなきゃ！
+you: 一ノ瀬さんも七瀬さんも、教えられることがありますよ。
+hide akari
+hide kotone
+show tsubasa smile left
+narr: つばさがボールを一つ、ひなたに渡す。
+tsubasa: 全国の床まで、私のトスが届きました。
+tsubasa: そこから先は、みんなのボールです。
+hinata(determined): 預かります。止めないで、つないでいく！
+you: では、新チームの一本目を。
+hinata: 春空、集合！
+all: はい！
+narr: 覚えた会場の広さを胸に、足が動き始める。
+team +3
+end
+
+@event ending_pref
+title: 2月　行けなかった空の、その下で
+bg clubroom
+show akari worried left
+show maya normal right
+show tsubasa smile center
+narr: 長机に、紙コップと手作りの名札が並ぶ。
+akari: 三年生を送る会、始めます！　えっと、順番が！
+maya: あかりん、名札と台本が逆なのだ。
+akari: はいっ！　私の名札、長いと思いました！
+tsubasa: ふふ。準備してくれて、ありがとう。
+hide akari
+hide maya
+show aoi smile left
+show chihaya normal right
+aoi: 練習の後なのに、机まで磨いてくれたんだね。
+chihaya: 引退する人間に、雑巾を渡す案でもよかったけど。
+tsubasa(worried): ……春高、一緒に全国へ行きたかったですね。
+aoi(worried): うん。行きたかった。
+chihaya(worried): そこは、きれいに片づけられないね。
+you: この会は、悔しさを隠すための会ではありません。
+you: 一緒にいた時間を、渡し合う日にしませんか。
+choice
+> 「三人に、ありがとうを伝えたいです」 => bond tsubasa +7; goto THANK_YOU
+> 「忘れたくない場面を、一つずつ話しましょう」 => bond tsubasa +4; goto MEMORY
+:THANK_YOU
+tsubasa(worried): 私たちこそ。最後まで、向き合ってくださって。
+goto GIFTS
+:MEMORY
+tsubasa(smile): 練習の終わりに、誰かが必ず球数を数え直すこと。
+tsubasa: もう一球だけって、あの声が好きでした。
+:GIFTS
+hide aoi
+hide chihaya
+show hinata determined left
+show rei normal right
+hinata: 先輩。次の春高は、私たちが続きをやります。
+rei: 結果を、今日の慰めにはしません。
+rei: 明日の練習から、変えます。
+tsubasa(determined): では朝霧さん。次のキャプテンを、お願いします。
+hinata(worried): 私で、いいんですか。
+tsubasa(smile): 悔しい時にも、みんなの顔を見てくれましたから。
+hinata(determined): ……はい。ちゃんと、全員に声をかける！
+hide hinata
+hide rei
+show suzu normal left
+show kotone worried right
+suzu: 三年生に、練習ノートの写しを作りました。
+suzu: 数字の横に、全員から一言ずつあります。
+kotone: あ、あの。私、書き直して……紙、厚くなってます。
+tsubasa: 何度も考えてくれたんですね。読みます、全部。
+hide suzu
+hide kotone
+show aoi smile left
+show chihaya worried right
+aoi: 私のページ、テーピングの絵がある。
+akari: 先輩が教えてくださった巻き方です！
+aoi: 次は、あなたが誰かに教えてあげてね。
+chihaya: 私のところ、「意外と優しい」って三人も。
+maya: 「とても」に直してもいいよ、ちはや先輩！
+chihaya(smile): そこじゃないんだけど。……まあ、いいか。
+tsubasa(worried): 行けなかった場所は、残っています。
+tsubasa(smile): でも、ここにいたことまで、後悔にはしません。
+you: 三人が渡してくれたものを、新しい練習につなぎます。
+narr: 紙コップが、控えめな音を立てて並ぶ。
+all: 三年生の皆さん、ありがとうございました！
+team +3
+bond aoi +2
+bond chihaya +2
+end
+
+@event grad_tsubasa
+title: 3月　トスの先にある春
+bg school_gate
+show tsubasa normal center
+narr: 校門の桜に、卒業証書の筒がちらちらと見える。
+tsubasa: 先生。ここにいらしたんですね。
+you: 白石さん。ご卒業、おめでとうございます。
+tsubasa(smile): ありがとうございます。まだ、変な感じです。
+tsubasa: 点呼をしなくていい朝が、来るんですね。
+you: 今日は、呼ばれる側でしたね。
+tsubasa: はい。返事が大きすぎた気がします。
+narr: 胸の花飾りを見て、つばさが小さく笑う。
+tsubasa: 朝霧さんたち、集合写真の場所を探しています。
+tsubasa: 私は……先生に、お礼を言ってからと思って。
+if bond tsubasa>=60 goto DEEP
+expr tsubasa smile
+tsubasa: この一年、ご指導ありがとうございました。
+tsubasa: 先生が体育館にいると、相談できる場所が増えました。
+you: 白石さんも、私にたくさん教えてくれました。
+tsubasa: えっ。私が、ですか？
+you: 誰の返事が小さいか、いつも気にかけていましたね。
+tsubasa: 自分が呼ばれたら、うれしいですから。
+you: その声かけは、後輩たちにも残っています。
+tsubasa(smile): では、もう毎日見張らなくても、大丈夫ですね。
+you: はい。たまに、様子を見に来てください。
+tsubasa: 今度は、応援する側の声で呼びます。
+goto FAREWELL
+:DEEP
+expr tsubasa worried
+tsubasa: 先生。一つだけ、正直に言ってもいいですか。
+you: はい。聞かせてください。
+tsubasa: みんなを頼ることより、先生に頼るのが怖い時がありました。
+tsubasa: 頼れないキャプテンだと、思われたくなくて。
+you: 話してくれた時、同じコートが見えた気がしました。
+tsubasa: 作戦盤の前で、先生が隣を空けてくださるでしょう。
+tsubasa: あそこに立つと、間違いも一緒に考えてもらえるんだって。
+tsubasa(smile): 私、あの少しの隙間に、助けてもらいました。
+you: つばさ。私も、あなたの言葉に助けられました。
+wait 0.5
+tsubasa(worried): ……はい。今日は、そう呼んでいただけてうれしいです。
+tsubasa: 先生。朝霧さんにも、あの隣を空けておいてください。
+you: はい。次の主将の考えを、聞く場所にします。
+tsubasa(determined): 私も、困った時に誰かを呼べる人でいます。
+tsubasa: キャプテンじゃなくなっても。それは、やめません。
+goto FAREWELL
+:FAREWELL
+narr: 門の外から、ひなたの呼ぶ声が届く。
+hinata: 先輩ー！　写真、先生も一緒だよ！
+tsubasa(smile): はい！　今、行きます！
+choice
+> 「後輩たちへ、最後の一言をお願いします」 => bond tsubasa +6; goto LAST_CALL
+> 「今日は、私が集合の声をかけましょうか」 => bond tsubasa +3; goto TEACHER_CALL
+:LAST_CALL
+tsubasa: では……みんな、ちゃんと顔が見えるところへ！
+goto PICTURE
+:TEACHER_CALL
+tsubasa: お願いします。私も、輪の一人になってきます。
+:PICTURE
+hide tsubasa
+cg cg_graduation
+narr: 桜並木に、全員の顔が並ぶ。
+tsubasa: あ、先生。真ん中、少し空いています。
+you: はい。今、入ります。
+all: ハルソラ、スパイク！
+flash
+cgoff
+show tsubasa smile center
+tsubasa: ありがとうございました、先生。
+tsubasa: 行ってきます。今度は、自分の次の一本へ。
+you: いってらっしゃい。応援しています。
+narr: 筒を持つ手は、もう次の春へ向いている。
+end
+
+@event grad_aoi
+title: 3月　ほどかなくていい結び目
+bg gym_day
+show aoi normal center
+narr: 式を終えた体育館に、片づける椅子の音が残る。
+aoi: 先生。その列、私も手伝っていいかな。
+you: 柊さん。今日は卒業生ですよ。
+aoi(smile): うん。でも、この椅子の重さも覚えておきたいから。
+you: では、二脚だけ。ご卒業、おめでとうございます。
+aoi: ありがとうございます。……二脚だと、すぐ終わるね。
+narr: 椅子を置いたあおいが、床の線をたどる。
+aoi: ここから打つ時、窓の光がまぶしい日があったね。
+aoi: 後輩にも、そういう小さいことを伝えておきたくなる。
+if bond aoi>=60 goto DEEP
+expr aoi smile
+aoi: 先生には、最後まで見てもらったね。
+aoi: 練習の合間に進路の話もできて、助かりました。
+you: 柊さんが、時間を大切にしていたからです。
+aoi: 忙しいと、いつもの一本が雑になる日もあったけど。
+you: その時に確かめ直す姿を、後輩が見ていました。
+aoi: ふふ。地味なところまで、見つかっちゃった。
+you: 支えてくれた人がいることを、忘れません。
+aoi(determined): 私も。今度は、新しい勉強にちゃんと向き合うよ。
+aoi: 身体を支えること、もっと知りたいんだ。
+you: 柊さんらしい、次の挑戦ですね。
+goto FAREWELL
+:DEEP
+expr aoi worried
+aoi: 先生。最後だから、少しだけ弱音を言ってもいい？
+you: はい。もちろんです。
+aoi: 「大丈夫」って言うと、そこで話が終わるでしょう。
+aoi: それが楽で、自分でも確かめずに使っていたんだ。
+aoi: でも先生は、予定表を一緒に広げてくれた。
+aoi: 空いている時間じゃなくて、休む時間を探してくれたね。
+you: あおいが続けるには、それも必要だと思ったんです。
+aoi(smile): ……名前で呼ばれると、私の話なんだって思うね。
+aoi: 誰かの支え役じゃなくて、私自身の。
+you: はい。柊さん自身の希望を、聞きたかったんです。
+aoi(worried): ありがとう、先生。あの時、続けたいって言えてよかった。
+aoi: これからは、助ける側の勉強をしていきたい。
+aoi(determined): でも、助けてもらうことも、忘れないでいるよ。
+you: その両方を、応援します。
+goto FAREWELL
+:FAREWELL
+expr aoi smile
+aoi: 一ノ瀬さんに、テープの端を折っておく癖が移ってた。
+you: 次に使う人が、剥がしやすいように、ですね。
+aoi: うん。ああいうのが残ると、ちょっとうれしい。
+choice
+> 「今度は、新しい勉強の話を聞かせてください」 => bond aoi +6; goto STUDY
+> 「後輩たちの様子も、ときどき伝えますね」 => bond aoi +3; goto LETTER
+:STUDY
+aoi(determined): うん。分かったことから、自分の言葉で伝えるよ。
+goto GATE
+:LETTER
+aoi(smile): ありがとう。たぶん、何度も読み返しちゃうね。
+:GATE
+hide aoi
+bg school_gate
+show aoi smile center
+narr: 校門の向こうで、写真のための列ができている。
+aoi: 行こうか、先生。写真は何枚あっても、いいよね。
+hide aoi
+cg cg_graduation
+akari: あおい先輩、ここです！　もう一枚、お願いします！
+aoi: ありがとう。背中、丸めなくていいよ。
+maya: まやが前！　いつもの配置なのだ！
+narr: 笑い声が重なり、シャッターが鳴る。
+flash
+cgoff
+show aoi smile center
+aoi: じゃあ、先生。またね。
+aoi: 無理して「大丈夫」で済ませないで。先生も。
+you: はい。私も、誰かに相談します。
+narr: あおいが安心したように、門の外へ歩き出す。
+end
+
+@event grad_chihaya
+title: 3月　最後のページは、空けたまま
+bg gym_day
+show chihaya normal center
+narr: 壁際の長椅子に、卒業証書と厚いノートが並ぶ。
+chihaya: 先生。忘れ物、引き取ってもらえる？
+you: 氷室さん。それは、観察ノートですか。
+chihaya: 控えのほう。原本は夏目に渡したから。
+you: では、大切に預かります。ご卒業、おめでとうございます。
+chihaya: ありがとうございます。……丁寧だと調子が狂うね。
+you: 今日くらいは、言わせてください。
+chihaya(smile): 一回なら、許可する。
+narr: ノートの角は、何度も開かれて白くなっている。
+chihaya: 字、読めなかったら聞いて。たまに自分でも怪しいけど。
+if bond chihaya>=60 goto DEEP
+expr chihaya normal
+chihaya: この一年、見つけたことを話せる場所があった。
+chihaya: それは、助かったよ。独り言で終わらなかったから。
+you: 氷室さんの気づきで、練習の形が変わりました。
+chihaya: 全部当たったわけじゃないけどね。
+you: 確かめ直すところも含めて、頼りにしていました。
+chihaya(smile): なら、外れたページも取っておいて。
+chihaya: 正解ばかり残すと、後輩が困るから。
+you: はい。考えた跡ごと、残します。
+chihaya: ……よろしく。夏目だけに、背負わせないでね。
+goto FAREWELL
+:DEEP
+expr chihaya worried
+chihaya: 本当は、その控え、渡さずに持って帰るつもりだった。
+you: どうして、変えたんですか。
+chihaya: 渡す時に、言わないと済ませそうだったから。
+chihaya: ……辞めないでよかった。
+wait 0.7
+chihaya: 先生が、私の見たものを聞いてくれて、よかった。
+you: ちはや。話してくれて、ありがとうございました。
+expr chihaya normal
+chihaya: ……そこ、名前で来るの。反則だけど。
+you: 今日は、その言葉を本人に返したかったので。
+chihaya(worried): 自分は脇で見てればいいって、逃げ道にしてた。
+chihaya: でも、気づいたことを言うと、次の一本が変わる。
+chihaya(smile): その責任、案外、嫌いじゃなかったみたい。
+you: 氷室さん自身も、一緒に動いていましたね。
+chihaya: うん。だから先生も、観察する側だけに逃げないで。
+chihaya: 困ったら、後輩に聞いて。意外な返事が来るから。
+you: はい。同じ作戦盤の前で、聞き続けます。
+goto FAREWELL
+:FAREWELL
+narr: 最後の見開きには、日付も罫線も書き足されていない。
+you: ここは、空白なんですね。
+chihaya: 終了って書いたら、そこで閉じたくなるでしょ。
+choice
+> 「次の気づきを、後輩と書き足します」 => bond chihaya +6; goto NEXT_NOTE
+> 「氷室さんが読み返せる場所に置きますね」 => bond chihaya +3; goto KEEP_NOTE
+:NEXT_NOTE
+chihaya(smile): うん。私と違う読みになったら、なおいい。
+goto GATE
+:KEEP_NOTE
+chihaya: 赤ペン持って来たら、追い返していいから。
+:GATE
+hide chihaya
+bg school_gate
+show chihaya normal center
+narr: 校門で、すずが手を振っている。
+suzu: 先輩、写真です。まだ全員の記録が終わっていません。
+chihaya(smile): 最後まで、管理が厳しいんだけど。
+hide chihaya
+cg cg_graduation
+narr: すずの隣に、ちはやが並ぶ。
+chihaya: 先生。目、閉じてたら、撮り直してね。
+you: はい。記録は、確かめてからですね。
+all: ハルソラ、スパイク！
+flash
+cgoff
+show chihaya smile center
+chihaya: じゃあね、先生。続きを、楽しみにしてる。
+narr: 軽く掲げた証書の向こうへ、新しい風が抜ける。
+end

@@ -1,0 +1,849 @@
+@event autumn_3rd
+title: ９月中旬　まだ、同じ空の下で
+bg rooftop
+show tsubasa worried left
+show aoi normal center
+show chihaya normal right
+narr: フェンスの向こうで、雲が海へ流れる。
+narr: ベンチに並ぶのは、進路希望調査の封筒だ。
+tsubasa: 先生。今日は、三人からお話があります。
+you: はい。まずは一人ずつ聞かせてください。
+aoi: 私は、看護を学べる大学を受けたいんだ。
+aoi: 練習後のケアをしてると、もっと知りたくてね。
+chihaya: 私は情報系。志望校の資料、取り寄せた。
+chihaya: 数字の裏を読むの、案外嫌いじゃないし。
+tsubasa: 私は教育学部を志望しています。
+tsubasa: 誰かの「できた」を支える仕事がしたくて。
+you: 三人とも、考えている先があるんですね。
+aoi(worried): ただ、模試の日程が練習試合と重なるんだ。
+aoi: エースでもない私が、日程を変えてもらうのは。
+chihaya: そこ、役割と相談する権利は別だけど。
+tsubasa(worried): 私も、言い出せずにいました。
+tsubasa: 春高まで残りたい。でも、受験も大事です。
+tsubasa: 主将なのに迷って、みんなを待たせて。
+you: 迷いを話すのも、チームへの大事な連絡です。
+narr: あなたは手帳を開き、白いページを向ける。
+choice
+> 「三人の予定から練習を組み直しましょう」 => bond tsubasa +7; goto SCHEDULE
+> 「まず一週間の予定を見せてください」 => bond tsubasa +3; goto WEEK
+> 「今の練習量を保つ方法を考えましょう」 => bond tsubasa +1; goto VOLUME
+:SCHEDULE
+tsubasa(smile): 部活に合わせるだけじゃ、なくていいんですね。
+aoi(smile): それなら、模試の日もちゃんと書けるよ。
+goto PLAN
+:WEEK
+tsubasa: はい。勉強時間も、隠さず書いてみます。
+aoi: 一週間なら、無理な所が見えるね。
+goto PLAN
+:VOLUME
+tsubasa(worried): 今のままだと、睡眠を削ることになりそうです。
+you: それは避けましょう。練習量も見直します。
+aoi: うん。倒れるまで頑張る計画にはしないよ。
+:PLAN
+chihaya: 私の映像チェック、通学中にできる分もある。
+chihaya: ただし、全部を宿題にはしないでよね。
+you: 氷室さんの休む時間も、予定に入れます。
+aoi(determined): じゃあ、私は続ける。
+aoi: 受験勉強も、狙った所へ落とすサーブもね。
+aoi: 後ろで支えるだけじゃない。点を取りにいくよ。
+tsubasa(determined): 私も、春高の最後の一球まで挑戦します。
+tsubasa: 一人で穴を埋めず、みんなに助けを求めます。
+chihaya: 私、春に一度、辞めようかと思ってた。
+wait 0.5
+chihaya: でも、このノートの続きが見たいんだよね。
+narr: 角の丸い観察ノートに、青い付箋が揺れる。
+chihaya(determined): コートの中で確かめたい。だから残る。
+you: わかりました。学校とご家庭にも相談しましょう。
+hideall
+bg classroom
+show hinata worried left
+show akari worried center
+show kotone worried right
+narr: 教室では、後輩たちが机を寄せて待っている。
+hinata: あの、先輩たちの話って……。
+akari: ノート、返す準備とかした方がいいですか。
+kotone: あ、あの……私、まだ聞きたいことが。
+tsubasa: 三人とも、春高への挑戦を続けます。
+hinata(smile): ……やったー！　まだ一緒にできますね！
+akari(smile): はいっ！　サーブの続き、教えてください！
+kotone(smile): ブ、ブロックの手の出し方も……！
+you: ただし、先輩たちには受験の日程もあります。
+hinata(determined): じゃあ、先輩がいない日の練習は私が。
+hinata: あ、メニューは先生と相談して決めます！
+hideall
+show rei normal left
+show maya smile center
+show suzu normal right
+rei: 朝霧一人じゃ、説明が飛ぶ。私も確認する。
+maya: ひなたんの説明、勢いで三段跳びなのだ！
+suzu: 出欠表に模試と面談の日も入れますね。
+suzu: 練習時間だけでなく、休養も見える形にします。
+chihaya: 後輩に監視される受験生。新しいね。
+maya: 見守りだよ、ちはや先輩！
+if team>=50 goto EASY_PASS
+rei: 役割は、先に決めておきたいです。先生。
+you: ええ。頼む相手まで、一緒に決めましょう。
+goto RETURN
+:EASY_PASS
+rei(smile): ……これなら、任せ合えそうです。
+suzu(smile): 前より、頼む声が早く出ていますね。
+:RETURN
+hideall
+show tsubasa smile left
+show aoi smile center
+show chihaya normal right
+narr: 机の上を、三冊の手帳がゆっくり回る。
+tsubasa: 私がトスを上げられない日も、つないでください。
+aoi: 帰ってきたら、私たちも拾うよ。
+chihaya(smile): 最後の一球まで、全員に仕事あるから。
+you: では、来週の予定から作りましょう。
+narr: 青いペンが、空いていた欄を埋めていく。
+team +3
+bond tsubasa +2
+bond aoi +2
+bond chihaya +2
+end
+
+@event culture_fest
+title: １０月中旬　いらっしゃい、スパイク・カフェ
+bg festival
+show maya smile left
+show hinata smile center
+show suzu normal right
+narr: 廊下に、手描きの青い看板が揺れる。
+maya: ようこそ！　スパイク・カフェ、開店なのだ！
+hinata: 本日のおすすめ、ブロック・トースト！
+suzu: 厚切りという意味です。食べるときは小さく。
+you: 朝霧さん、入口をふさがない位置で案内を。
+hinata: はい！　お客さんの通るコース、空けます！
+maya: 本日の実況は、まやまやがお送りするよ！
+suzu: 実況ではなく、席へのご案内をお願いします。
+maya: おっと、着席が決まったー！
+suzu(worried): そこも実況しなくて大丈夫です。
+bg classroom
+narr: 教室には白いクロスと、紙のバレーボール。
+hideall
+show kotone worried left
+show akari determined center
+show aoi smile right
+kotone: い、いらっ……いらっ……。
+akari: はいっ！　いらっしゃいました！
+aoi: ふふ。お客さんに来てもらう方だね。
+akari(worried): えっと、えっと……私が先に到着しました！
+you: 一ノ瀬さん、深呼吸しましょう。
+kotone: わ、私も、一緒に……。
+narr: 二人が注文票の裏を見て、小さく息を吸う。
+akari: いらっしゃいませ！
+kotone: い、いらっしゃいませ。
+aoi: うん。二人とも、ちゃんと届いてるよ。
+akari(smile): 次は注文ですね！　お水を三名様！
+wait 0.3
+akari(worried): 違います！　三名様に、お水です！
+aoi: お水の団体さんじゃなくて、よかったね。
+kotone(smile): ……ふふ。
+narr: ことねの肩が、少しだけ下がる。
+hideall
+show rei normal left
+show hinata smile center
+show chihaya normal right
+narr: 調理台では、レイがココアの泡をならす。
+hinata: レイ、その丸いの何？　ボール？
+rei: 猫。
+chihaya: 朝霧の観察力、今日は休業中だね。
+hinata(worried): 耳がまだなかったんだって！
+narr: 左手の細い竹串が、泡にひげを引く。
+rei: ……これで完成。
+hinata(smile): うわ、かわいい！　こっちの猫もお願い！
+rei: 注文票は？
+hinata: 先に欲望が出ました！
+you: 鷹宮さん、練習したんですか。
+rei: 家で少し。飲む前に描くだけです。
+chihaya: その「少し」、私の一週間分ありそうだけど。
+narr: あかりが、砂糖の容器を持って駆けてくる。
+hide chihaya
+show akari worried right
+akari: 大変です！　お砂糖が、しょっぱいです！
+hinata(worried): 味見が先でよかったー！
+rei(determined): 出すのを止めて。ラベルを確認する。
+you: 一ノ瀬さん、容器をここへ。私も確認します。
+narr: 未使用の容器を下げ、あなたは配膳を止める。
+akari: すみません。補充のとき、袋を見間違えました。
+rei: まだ誰にも出してない。次は二人で確認。
+hinata(determined): 了解！　私、注文票と数を合わせる！
+akari(determined): はいっ。袋とラベル、指さし確認します！
+hideall
+show kotone worried left
+show maya smile center
+show suzu normal right
+maya: お待たせしましたー！　ただいま作戦会議中！
+suzu: まやさん、再開時間のご案内を。
+maya: 追加で五分、お待ちくださいなのだ！
+narr: 席を探す来客が、入口で立ち止まる。
+kotone: あ、あの……こちら、二つ空いてます。
+narr: にぎわいに、声がまぎれる。
+kotone(worried): す、すみ……。
+you: 七瀬さん、足元を確かめて。声を前へ。
+kotone(determined): こちらのお席へ、どうぞ！
+narr: ことねが背筋を伸ばす。来客が笑顔でうなずく。
+maya: ことねっち、ナイスご案内！
+suzu(smile): 案内板も、入口からよく見えますね。
+kotone(smile): は、はい。高く持つのは、得意です。
+hideall
+bg festival
+show maya smile left
+show tsubasa smile center
+show aoi normal right
+narr: 閉店の札を返すと、廊下が急に広くなる。
+maya: 本日の最終結果！　忘れ物、紙ナプキン一枚！
+aoi: まや、それは自分の台本だよ。
+maya(worried): 司会者、最後に痛恨のミスなのだ……。
+tsubasa: 売上と仕入れの確認も、終わりました。
+tsubasa: みんな、無事に片づけまでできましたね。
+hideall
+bg classroom
+show tsubasa normal left
+show chihaya normal center
+show akari worried right
+narr: 机を戻すと、床に日焼けした四角が現れる。
+akari: カフェ、もうなくなっちゃうんですね。
+chihaya: 次に来たら、ただの教室。変な感じ。
+tsubasa(worried): 私たちは、来年はお客さんですしね。
+wait 0.7
+akari: あの、看板だけ、取っておいてもいいですか。
+akari: 失敗したことも、忘れたくないので。
+tsubasa(smile): はい。次は私に、おすすめを教えてください。
+chihaya(smile): 塩味ココア以外で、よろしく。
+akari(smile): はいっ！　今度は確認もおすすめです！
+you: 看板の裏に、今日の担当を書いておきましょう。
+narr: 九人分の名前に、青いペンが走る。
+maya: 先生の名前も！　確認係、助かりました！
+you: では、小鳥遊さん。その隣を借りますね。
+narr: 笑い声の残る看板を、みんなで運び出す。
+team +4
+bond tsubasa +1
+bond hinata +1
+bond kotone +2
+bond rei +2
+bond maya +2
+bond aoi +1
+bond chihaya +1
+bond akari +2
+bond suzu +1
+end
+
+@event pre_haru_pref
+title: １１月中旬　明日につなぐ音
+bg gym_evening
+show tsubasa normal left
+show hinata normal center
+show suzu normal right
+narr: 最後のサーブが、床を一度だけ鳴らす。
+suzu: 調整練習、終了です。追加はしない予定ですね。
+you: はい。今日は体を休めることも準備です。
+hinata: もう一本……って、言うところでした。
+tsubasa(smile): 私もです。ボールをしまいましょう。
+narr: ボールかごの金具が、小さくきしむ。
+hinata: 四月、これ、ふたが閉まらなかったよね。
+suzu(smile): 空気入れを一緒に詰めたからですね。
+tsubasa: あのときから、ずいぶん声が増えました。
+hideall
+show akari normal left
+show kotone normal center
+show maya smile right
+akari: 私、最初は拾うだけで息が切れてました。
+akari: 今は、サーブを打つ前にコースを見られます。
+kotone: わ、私は……ネットの前で、下ばかり見てて。
+maya: 今はことねっちの手が、道しるべだよ！
+kotone(smile): 明日も、手の向きを声にします。
+akari(determined): 私も、打ったらすぐ守備に入ります！
+you: 一ノ瀬さん、その一歩までがサーブですね。
+maya: あたしは落ちる前に、もう一歩なのだ！
+hideall
+show aoi normal left
+show chihaya normal center
+show rei normal right
+narr: あおいが支柱の保護パッドを、指で確かめる。
+aoi: この留め具、春はうまく合わなかったね。
+chihaya: 合わなかったの、留め具だけじゃないけど。
+rei: ……そうですね。
+chihaya(smile): 今は、合わないって言えるからいいんだよ。
+aoi(smile): 明日も困ったら、声を出そうね。
+rei(determined): 二枚ついたら、打ち抜くだけにはしません。
+rei: ブロックを使う。次も、準備する。
+you: 鷹宮さん。次の一球を、みんなで作りましょう。
+hinata: レイ！　私も、空いたコース見てるから！
+rei(smile): 朝霧、見ただけで終わらないでよ。
+hideall
+show hinata worried left
+show tsubasa normal center
+show suzu normal right
+hinata: ……ねえ、先生。
+hinata: 自分のサーブから始まるって考えると。
+hinata: 右手だけ、変に冷たくなるんです。
+narr: ひなたが、手のひらをユニフォームで拭く。
+choice
+> 「最初の一球の手順を確かめましょう」 => bond hinata +7; team +1; goto ROUTINE
+> 「みんなの顔を見てから打ちましょう」 => bond hinata +3; goto FACES
+> 「緊張を気にせず打ってみましょう」 => bond hinata +1; team -1; goto IGNORE
+:ROUTINE
+hinata: 息を吐く。コースを見る。トスを上げる。
+hinata(determined): うん。明日も、この順番でいける！
+goto TOGETHER
+:FACES
+hinata: ……つばさ先輩、もううなずいてくれてる。
+hinata(smile): はい。ひとりで立ってるわけじゃないね！
+goto TOGETHER
+:IGNORE
+hinata(worried): 気にしないって思うほど、気になります……。
+you: 言い直します。冷たくても、いつもの手順で。
+hinata: ……はい。まず、息を吐きます。
+:TOGETHER
+suzu: 明日の集合時刻と持ち物、もう一度だけ確認を。
+tsubasa: シューズ、ユニフォーム、サポーター。
+hinata(smile): あと、全員の声！
+suzu(smile): それはチェック欄を大きくしておきますね。
+if team>=50 goto ONE_REPLY
+tsubasa: 返事、少しずつずれましたね。
+you: 明日は呼ぶ相手の顔を見て、届けましょう。
+goto CIRCLE
+:ONE_REPLY
+tsubasa(smile): 今の返事、一本のレシーブみたいでした。
+:CIRCLE
+cg cg_huddle
+narr: 円陣の中心に、九人分の靴先が向く。
+tsubasa(determined): 県予選、最初の一点から。つなぎましょう！
+all: はい！
+cgoff
+hideall
+narr: 消灯の前に、あなたはネットを振り返る。
+narr: 窓の残照が、白いテープに細く残る。
+bond tsubasa +1
+bond hinata +1
+bond suzu +1
+end
+
+@event post_haru_pref_win
+title: １１月中旬　全国への切符
+bg arena
+show tsubasa normal left
+show hinata normal center
+show akari normal right
+announcer: 春空高校、春の高校バレー全国大会出場決定！
+wait 0.5
+hinata: ……今、春空って言った？
+akari: は、はいっ。私にも聞こえました！
+tsubasa(worried): ありがとうございました……！
+narr: 礼を終えたつばさが、両手で顔を覆う。
+hinata(smile): やったー！　先輩、全国だよ、全国！
+akari(smile): テレビで見た大会に、私たちが……！
+cg cg_victory
+all: やったー！
+narr: スカイブルーの輪の中で、笑い声が弾ける。
+aoi: ふふ。最後のサーブ、腕が震えたよ。
+chihaya: 私、最後の得点、ノートの字が読めない。
+maya: すずちーも泣いてる！　あたしもだけど！
+suzu: 記録は……あとで、映像を見て補います。
+kotone: わ、私……最後、ちゃんと前を見られました。
+rei: 見えた。ブロックの外、ちゃんと。
+cgoff
+hideall
+show tsubasa worried left
+show aoi smile center
+show chihaya smile right
+tsubasa: 先生。私、みんなのトスを上げられましたか。
+you: はい、白石さん。何度も、次の攻撃へ。
+tsubasa(smile): ……よかった。まだ、一緒にできます。
+chihaya: 全国用に、ノート一冊追加だね。
+aoi: 模試の予定と一緒に、書き足そうか。
+you: まずは挨拶と体のケアを。喜ぶ時間も取りますよ。
+hinata: はい！　喜ぶ係なら、今すぐできます！
+narr: 会場の出口へ、九人の弾む声が続く。
+team +3
+bond tsubasa +2
+bond aoi +2
+bond chihaya +2
+end
+
+@event post_haru_pref_lose
+title: １１月中旬　拾えなかった一球のあと
+bg arena
+show tsubasa worried left
+show hinata worried center
+show kotone worried right
+narr: 整列の礼が終わっても、歓声が耳に残る。
+hinata: まだ……次のローテ、考えてた。
+kotone: わ、私の手……最後、少し遅くて。
+tsubasa: 私のトスが、もう少しネットから離れていたら。
+you: 相手への挨拶を終えたら、静かな所へ行きましょう。
+cg cg_defeat
+narr: 会場の廊下。靴ひもをほどく音だけがする。
+wait 1.0
+akari: ボール、もう返しちゃったんですね。
+maya: うん。次のチームが、使うからね。
+akari: はい……そう、ですよね。
+aoi: 私、最後のサーブで崩せたらって、まだ思うよ。
+chihaya: 読めてたのに、足が出なかった。悔しい。
+rei: 私も。一本、決めきれなかった。
+suzu: 最後の得点表……まだ、閉じられません。
+narr: 紙の端を押さえるすずの指が、止まる。
+you: 今年の全国への挑戦は、ここで終わりです。
+wait 0.7
+you: 今すぐ、この負けに意味をつけなくていいです。
+choice
+> 「悔しいまま、今日は一緒に帰りましょう」 => bond tsubasa +7; team +1; goto STAY
+> 「話せる気持ちだけ、聞かせてください」 => bond tsubasa +3; goto LISTEN
+> 「すぐに次の目標を決めましょう」 => bond tsubasa +1; team -1; goto HURRY
+:STAY
+tsubasa: ……はい。まだ、顔を上げられなくて。
+you: 待っています。荷物をまとめるのは、そのあとで。
+goto WORDS
+:LISTEN
+tsubasa: 楽しかった、だけには……まだ、できません。
+you: ええ。今の言葉のまま、受け取ります。
+goto WORDS
+:HURRY
+tsubasa: すみません。まだ、先を考えられません。
+you: 急がせてしまいました。今日は、ここにいましょう。
+:WORDS
+cgoff
+hideall
+bg arena
+show tsubasa worried left
+show aoi worried center
+show chihaya worried right
+tsubasa: みんなを全国に、連れていきたかったです。
+aoi: 私もだよ。つばさに連れてってほしいだけじゃなくて。
+chihaya: 私も、行くつもりだった。自分の足で。
+narr: つばさの膝の上で、握ったタオルがゆるむ。
+tsubasa: ……ありがとう。私だけの悔しさじゃないんですね。
+hideall
+show hinata worried left
+show akari worried center
+show maya worried right
+hinata: 先輩。お疲れさまって、言いたいのに。
+hinata: 言ったら、終わっちゃう気がする。
+maya: 明日も、同じ九人で試合の準備したくなるよね。
+akari: あの……教わったサーブ、私、続けます。
+akari(determined): 同じ所に打てるまで。何回でも。
+hinata(determined): 私も。次のチーム、ちゃんとつなぎます。
+you: 朝霧さん。引き継ぎは、落ち着いてから相談しましょう。
+aoi: うん。送り出す側にも、時間はいるからね。
+chihaya: ノートも渡すよ。読めない字は、聞きに来て。
+tsubasa: 競技の区切りは今日でも、急に離れなくていいです。
+maya: じゃあ、受験の差し入れ係は任せるのだ。
+narr: 小さな返事のあと、また誰かが鼻をすする。
+you: 帰りましょう。忘れ物は、一緒に確認します。
+narr: 九人の歩幅がそろうまで、あなたは出口で待つ。
+bond tsubasa +2
+bond hinata +2
+bond aoi +2
+bond chihaya +2
+end
+
+@event xmas
+title: １２月下旬　包み紙の向こうの声
+bg gym_day
+show hinata determined left
+show rei normal center
+show suzu normal right
+narr: 年末の校内合宿。窓の外を、雲が速く流れる。
+if flag haru_pref_won goto CAMP_NATIONAL
+hinata: 新チーム、最後の一本！　返球、声をつけて！
+rei: 朝霧、二段トス。高くていい。
+narr: 三年生の来訪を知らせ、すずが体育館の戸を開く。
+suzu: 受験勉強の合間に、手伝ってくださるそうです。
+you: 時間を決めて、無理のない範囲でお願いします。
+goto CAMP_END
+:CAMP_NATIONAL
+hinata: 全国までに、ここのつなぎを増やしたい！
+rei: 朝霧、二段トス。高くていい。
+suzu: 今日の調整分は、これで終わりですね。
+you: はい。休養時間まで守って、全国の準備です。
+:CAMP_END
+narr: 最後の返球を収めると、笛が短く鳴る。
+hideall
+bg clubroom
+show maya smile left
+show akari smile center
+show chihaya normal right
+narr: 合宿初日の夕食後。部室の机に紙の星が並ぶ。
+maya: お待ちかね！　クリスマス交換会なのだ！
+maya: では音楽に合わせて、右へ回すよ！
+narr: まやの手拍子で、色とりどりの包みが動く。
+akari: 右、右……あっ、私だけ左に！
+chihaya: ローテーションなら、いま笛が鳴るね。
+akari(worried): すみません！　包みが二段トスになりました！
+maya: 大丈夫、床には落ちてないのだ！
+narr: あなたが机の端の包みを止め、輪に戻す。
+maya: はい、ストップ！　今ある包みを開けてね！
+hideall
+show hinata smile left
+show aoi smile center
+show kotone worried right
+hinata: わっ、靴ひも！　青と白の、二組！
+aoi: 私からだよ。長さも調べておいたんだ。
+hinata: あおい先輩！　これで足元まで春空だ！
+kotone: あ、あの……この小さい袋は。
+aoi: 紙クリップだね。ボールの形になってる。
+kotone(smile): ノートの、ブロックのページに使います。
+hideall
+show rei normal left
+show maya smile center
+show tsubasa smile right
+rei: ……タオル。刺繍がある。
+maya: あたしから！　左下に、小さな星なのだ！
+rei: リストバンドに引っかからない位置。
+maya: 気づいた！　レイちゃん、大正解！
+rei(smile): ……使う。ありがとう。
+tsubasa: 私には、指先が出る手袋です。
+rei: 勉強するとき、ペンを持てるので。
+tsubasa(smile): ありがとう。夜の机でも、頑張れそうです。
+hideall
+show akari smile left
+show chihaya normal center
+show suzu worried right
+akari: 私、数字のシールでした！　何に使おう。
+chihaya: 私の。サーブの練習、狙う場所を貼る用。
+suzu: 私の包みは……白紙の小さなカードですね。
+akari: 私からです！　作戦用に、どうかなって。
+suzu: ありがとうございます。書く場所が、たくさん。
+narr: すずがカードの角をそろえ、眼鏡を直す。
+suzu: 私、皆さんを数字で急かしていないでしょうか。
+chihaya: それ、今日の失点数に入れる質問？
+suzu(worried): ……本音の方です。
+choice
+> 「夏目さんの記録で、休む判断もできました」 => bond suzu +7; goto RECORD
+> 「役立った記録を、みんなに聞きましょう」 => bond suzu +3; goto ASK
+> 「もっと数字を集めれば安心できますよ」 => bond suzu +1; goto MORE
+:RECORD
+suzu: 出すためだけじゃなく、止めるための数字も。
+suzu(smile): そこを見ていただけたなら、うれしいです。
+goto HONEST
+:ASK
+akari: 私、上がったレシーブの数、取ってあります！
+suzu(smile): あのメモ、まだ持っていてくれたんですね。
+goto HONEST
+:MORE
+suzu: 集めても……不安が消えるわけではなくて。
+you: そうですね。まず夏目さんの話を聞かせてください。
+:HONEST
+chihaya: 私は助かってる。集計が速いだけじゃなくて。
+chihaya: 「この子、疲れてる」って気づくのも早いから。
+akari: 私も！　記録に丸がつくと、またやれます！
+suzu(smile): ……では、これは相談を書けるカードにします。
+hideall
+show tsubasa normal left
+show aoi normal center
+show chihaya normal right
+narr: 三年生の前に、小さな紙袋が一つずつ置かれる。
+maya: 交換とは別！　後輩からの、受験応援セット！
+aoi(smile): 耳栓と、消しゴム。実用的だね。
+chihaya(smile): 消す方まで応援されるとは、手厚い。
+tsubasa(worried): みんなの字で、一言ずつ……。
+if flag haru_pref_won goto GIFT_NATIONAL
+tsubasa(smile): 応援しに来たのに、私たちが元気をもらいました。
+aoi: 次の練習も、時間が合えば球出しに来るよ。
+goto GIFT_END
+:GIFT_NATIONAL
+tsubasa(smile): 試験も全国も、一つずつ向き合いますね。
+aoi: うん。明日も、声を掛け合おう。
+:GIFT_END
+chihaya: この袋、捨てないで机に置いとく。
+you: 片づけのあとは、予定どおり休みましょう。
+maya: 包み紙の回収も、ナイス連係でいくよ！
+narr: 九人が持ち寄った色が、一枚の袋に収まる。
+team +4
+bond tsubasa +1
+bond aoi +1
+bond chihaya +1
+bond suzu +2
+bond maya +1
+bond akari +1
+end
+
+@event newyear
+title: １月上旬　空へ、もう一度
+bg shrine
+show hinata smile left
+show maya smile center
+show suzu normal right
+narr: 手水のしずくが、冬の光をはじく。
+hinata: あけましておめでとうございます、先生！
+you: おめでとうございます。今年もよろしくお願いします。
+maya: 全員そろった！　あかりん、寝坊回避なのだ！
+akari: はいっ！　目覚ましを三つかけました！
+suzu: 三つ同時だと、止める動作は一回かもしれません。
+hinata: 私、昨日それやった！
+hideall
+show tsubasa normal left
+show aoi normal center
+show chihaya normal right
+narr: 拝殿の前で、三年生が並んで会釈する。
+if flag haru_pref_won goto WISH_NATIONAL
+tsubasa: 後輩たちが、自分の一歩を選べますように。
+aoi: 私は、みんなを支えられる勉強ができますように。
+chihaya: 志望校と、後輩の試合。どっちの桜も見たいね。
+goto WISH_STUDY
+:WISH_NATIONAL
+tsubasa: 全国のコートで、みんなの力をつなげますように。
+aoi: 私は、大事な一本でもいつもの呼吸ができますように。
+chihaya: 相手のクイック、一本でも多く触れますように。
+:WISH_STUDY
+tsubasa: ……それと、志望校への準備も怠らないこと。
+aoi(smile): 欲張りかな。でも、どっちも自分の目標だよ。
+chihaya: 合格は、お賽銭だけじゃ買えないからね。
+you: 三人とも、体調を崩さない予定で進めましょう。
+hideall
+show kotone worried left
+show akari determined center
+show rei normal right
+akari: サーブを入れて、レシーブを上げて、それから。
+kotone: あ、あの……後ろ、並んでます。
+akari(worried): はっ！　お願いが、三セット目に！
+rei: 続きは、歩きながら。
+narr: 三人が脇へ移る。鈴の音が、後ろで響く。
+kotone: わ、私は……高い所を、怖がりませんように。
+kotone(determined): じゃなくて。怖くても、前を見ます。
+you: 七瀬さん、自分でできることの願いですね。
+rei: 私は、頼まれた一本を決める。それだけです。
+akari: 鷹宮先輩、自分に約束するみたいですね！
+rei(smile): ……そうかも。
+hideall
+show hinata determined left
+show maya smile center
+show suzu normal right
+hinata: 私は、ブロックを見て打つ！　声も出す！
+maya: あたしは、その前の一本を拾う！
+suzu: 私は、伝わる言葉を選べるようになりたいですね。
+you: 夏目さんは、どんなときの言葉ですか。
+suzu: 時間がなくて、一つしか伝えられないときです。
+maya: すずちーの一言なら、走りながらでも聞くよ！
+hinata(smile): 私も！　長かったら、あとで補習して！
+suzu(smile): 補習になる前に、短くまとめますね。
+maya: さあ、新春おみくじ選手権なのだ！
+hinata: 待ち人、来る！　これはトスが来るってこと？
+suzu: かなり競技に寄せた解釈ですね。
+maya: あたし「失せ物、低い所」！　レシーブ向き！
+hideall
+show aoi smile left
+show chihaya normal center
+show tsubasa smile right
+aoi: 私は「学問、怠るな」だって。
+chihaya: 的確すぎて、反論できない。
+tsubasa: 私もです。まず、今日の分からですね。
+narr: つばさが引いた紙を、手帳の表紙にはさむ。
+if flag haru_pref_won goto START_NATIONAL
+tsubasa: 私たちの全国への挑戦は、十一月で終わりました。
+tsubasa: でも、この願いは後輩に渡せます。
+hinata: はい。次の春高まで、一球ずつ積みます！
+akari: 私も、テレビを見るだけの人には戻りません！
+you: 次の代の準備も、焦らず続けましょう。
+goto NEW_START
+:START_NATIONAL
+tsubasa(determined): もうすぐ、全国のコートです。
+tsubasa: お願いだけにせず、最後の準備をしましょう。
+hinata: はい！　最初のサーブから、春空の声で！
+chihaya(determined): 私たちの一年、向こうで試そうか。
+you: まずは一試合ずつ。全員で臨みましょう。
+:NEW_START
+narr: 境内の端で、九人が空を見上げる。
+aoi(smile): 冬でも、ちゃんと春空の色だね。
+maya: 集合写真、目つぶった人は自己申告なのだ！
+all: あははっ！
+narr: 笑い声に、白い息が重なる。
+bond tsubasa +1
+bond hinata +1
+bond kotone +1
+bond rei +1
+bond maya +1
+bond aoi +1
+bond chihaya +1
+bond akari +1
+bond suzu +1
+end
+
+@event team_1
+bg clubroom
+show aoi smile left
+show kotone worried right
+narr: 雨音に合わせて、マットの端がゆっくり伸びる。
+kotone: す、すみません。私だけ、膝が曲がって……。
+aoi: 人と比べず、息を吐いて。反動はつけないよ。
+you: 七瀬さん、痛む手前で止めましょう。
+kotone: は、はい。少しなら、伸ばせます。
+aoi: その少しを覚えようね。明日と比べられるから。
+narr: あおいが時計を見て、静かに数を数える。
+kotone(smile): 雨の日も、練習になるんですね。
+aoi(smile): うん。急がない練習だよ。
+you: では、左右を替えましょう。
+team +2
+bond aoi +1
+bond kotone +1
+end
+
+@event team_2
+bg riverbank
+show hinata smile left
+show akari smile center
+show suzu normal right
+narr: 練習後のベンチに、包みのおにぎりが並ぶ。
+suzu: 補食は一人一つです。手を拭いてからどうぞ。
+hinata: あかり、その丸い印、梅だよ！
+akari: はいっ！　的みたいなので、選びました！
+you: 一ノ瀬さん、投げずに食べてくださいね。
+akari(worried): な、投げません！　大事な一点です！
+hinata(smile): 得点はお腹に入る方式！
+suzu(smile): では、水分も一緒に取ってください。
+narr: 包みを畳む音が、川風に混ざる。
+team +2
+bond hinata +1
+bond akari +1
+bond suzu +1
+end
+
+@event team_3
+bg classroom
+show maya worried left
+show chihaya normal right
+narr: 作戦図を前に、まやの鉛筆がぴたりと止まる。
+chihaya: 小鳥遊。そこ、夢の中だと守備位置どうなるの。
+maya: はっ！　今、まぶたのブロックが強くて！
+you: 小鳥遊さん、昨夜は眠れましたか。
+maya: 宿題が長引いたのだ……ごめんなさい。
+chihaya: じゃあ、三分休憩。私も目が滑ってきた。
+you: 立って少し体を動かしてから、再開しましょう。
+narr: 窓を開けると、ノートの端が軽く鳴る。
+maya(smile): 復帰！　今度は相手のフェイントを見るよ！
+chihaya(smile): まぶたじゃなくて、手元を頼むよ。
+team +2
+bond maya +1
+bond chihaya +1
+end
+
+@event team_4
+bg gym_day
+show hinata determined left
+show rei normal right
+narr: 床のボールを前に、ひなたが両手を構える。
+hinata: ボール拾い競争！　多くかごに入れた方の勝ち！
+rei: 朝霧、一人で四つ持ったら前が見えない。
+you: 走らず、一球ずつ。安全に終える方が勝ちです。
+hinata(worried): じゃあ、レイに渡す！　お願い！
+narr: ひなたが手渡し、レイが近いかごへ収める。
+rei: ……これ、協力した方が早い。
+hinata(smile): 勝負、途中からチーム戦になったね！
+you: 朝霧さん、鷹宮さん。最後の一球は足元です。
+rei(smile): 了解です。朝霧、後ろ。
+team +2
+bond hinata +1
+bond rei +1
+end
+
+@event team_5
+bg clubroom
+show tsubasa normal left
+show maya smile center
+show kotone normal right
+narr: 大掃除の棚から、空気の抜けたボールが出る。
+maya: つばさ先輩！　これは眠れる大先輩なのだ！
+tsubasa: 古い練習球ですね。まず、傷みを確認しましょう。
+kotone: あ、空気を入れたら……まだ、使えますか。
+you: 七瀬さん、表面が割れています。練習は難しいです。
+kotone(worried): そう、ですか……。
+tsubasa(smile): では、部室に飾りませんか。寄せ書きをして。
+maya: 賛成！　拾ってくれた分、今度はお見送り！
+narr: ことねが古いボールの埃を、丁寧に払う。
+kotone(smile): あ、あの。最初に「ありがとう」って書きます。
+team +2
+bond tsubasa +1
+bond maya +1
+bond kotone +1
+end
+
+@event team_6
+bg gym_evening
+show aoi normal left
+show akari worried center
+show rei normal right
+narr: コートの端で、あかりが床の小さな輪を見つめる。
+akari: ここにサーブを落とすって、狭いですね……。
+aoi: 今日は、輪の周り一歩分まででいいんだよ。
+rei: コースは同じ。狙う手順を変えないで。
+you: 一ノ瀬さん、二人に落下点を見てもらいましょう。
+narr: あかりのサーブが、輪の半歩手前で弾む。
+akari(smile): 近い！　今、近かったです！
+aoi(smile): うん。最後の腕の向き、覚えておこうね。
+rei(smile): 次も同じトス。急がなくていい。
+team +2
+bond aoi +1
+bond akari +1
+bond rei +1
+end
+
+@event study_1
+bg clubroom
+show suzu normal left
+show chihaya normal right
+narr: 相手のサーブ映像で、すずが再生を止める。
+suzu: この選手、前半六本はすべて奥を狙っています。
+chihaya: 後半は？　疲れて短くなっただけかも。
+suzu: 残り四本も見て、落下点を別の色にしますね。
+you: 夏目さん、サーブ順ごとに並べられますか。
+chihaya: それなら、狙ってる相手も見えるね。
+narr: ノートのコート図に、二色の点が増える。
+suzu(determined): 奥だけと決めず、短い球への一歩も準備します。
+you: 氷室さん、明日の確認練習にも使いましょう。
+chihaya(smile): 点の数だけ走らされるのは、勘弁だけど。
+scout +4
+end
+
+@event study_2
+bg classroom
+show suzu normal left
+show chihaya determined right
+narr: 机いっぱいに、相手セッターの連続写真が並ぶ。
+chihaya: 肩が向いた方に上げる。……と思わせるんだね。
+suzu: 写真だけだと、逆方向のトスを見落としますね。
+you: 氷室さん、レシーブが返る位置も見ましょう。
+chihaya: ネットから離れたときは、高いサイドが多い。
+suzu: 良い返球のときとは、表を分けます。
+narr: すずが見出しを二つ書き、映像を巻き戻す。
+you: 予測が外れた場面にも、印をつけてください。
+chihaya(smile): 当たりだけ数える占いには、しないよ。
+suzu(smile): 外れた三本から、もう一度確認ですね。
+scout +4
+end
+
+@event study_3
+bg clubroom
+show suzu worried left
+show chihaya normal right
+narr: 同じ一球を三度戻し、すずがペンを置く。
+suzu: フェイントの前に、何か合図があると思うのですが。
+chihaya: 手首だけ追うと、強打と区別つかないね。
+you: 夏目さん、相手だけでなく守備位置も見ましょう。
+suzu: ……前が空いたときに、落としているんですね。
+chihaya(determined): 私のブロック後方。空けっぱなしだった。
+narr: ちはやが守備の矢印を一本引き直す。
+you: 氷室さん、触ったあとの声も決めましょう。
+suzu(determined): 映像を見せて、前後の役割を相談します。
+chihaya: 見つけた穴、こっちでは塞いどこうか。
+scout +4
+end
+
+@event study_4
+bg gym_evening
+show suzu normal left
+show chihaya normal right
+narr: 相手の映像を閉じ、二人が小さな作戦板を出す。
+suzu: タイムアウトで伝えるなら、一つ目は何でしょう。
+chihaya: 注意点は四つ。でも一度に言うと溢れるね。
+you: 夏目さん、今いちばん失点につながる所は？
+suzu(determined): 短いサーブです。前の担当を確かめたいです。
+chihaya: じゃあ「前は一歩早く、声は名前で」。
+narr: すずが短い言葉を、カード一枚に書く。
+you: 氷室さん、その言葉で次の練習を試しましょう。
+chihaya(smile): 覚えたかのテストより、動けるかのテストね。
+suzu(smile): はい。伝えて終わりにはしません。
+scout +4
+end

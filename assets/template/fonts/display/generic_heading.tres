@@ -1,0 +1,13 @@
+[gd_resource type="FontVariation" load_steps=4 format=3]
+
+[ext_resource type="FontFile" path="res://assets/template/fonts/display/Sora-VF.subset.woff2" id="1_base"]
+[ext_resource type="FontVariation" path="res://assets/template/fonts/noto_sans_sc_bold.tres" id="2_cjk"]
+
+[ext_resource type="FontVariation" path="res://assets/fonts/noto_sans_jp_bold.tres" id="3_jp"]
+
+[resource]
+resource_name = "Generic heading/numerals: Sora SemiBold + Noto Sans SC Bold"
+base_font = ExtResource("1_base")
+fallbacks = Array[Font]([ExtResource("3_jp"), ExtResource("2_cjk")])
+variation_opentype = {2003265652: 600}
+spacing_glyph = 0

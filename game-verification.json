@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "checks": [
+    {
+      "kind": "script",
+      "path": "res://tools/smoke_match.gd",
+      "expect": "SMOKE_MATCH PASS",
+      "profile": "source"
+    },
+    {
+      "kind": "script",
+      "path": "res://tools/smoke_roster.gd",
+      "expect": "[PASS] all roster tests",
+      "profile": "source"
+    },
+    {
+      "kind": "script",
+      "path": "res://tools/test_online.gd",
+      "expect": "== 結果: OK",
+      "profile": "source"
+    },
+    {
+      "kind": "script",
+      "path": "res://tools/verify_exported_pack.gd",
+      "expect": "[exported-pack] PASS:",
+      "profile": "pack"
+    }
+  ]
+}

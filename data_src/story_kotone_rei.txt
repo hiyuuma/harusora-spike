@@ -1,0 +1,692 @@
+@event kotone_1
+title: 五月中旬　消さないしるし
+bg gym_day
+show kotone worried center
+show akari normal right
+narr: 開いた窓から潮風が入り、壁の測定用テープを揺らす。
+narr: ことねが、その一枚だけをそっと剥がしている。
+you: 七瀬さん。その印、貼り直しますか？
+kotone: せ、先生…。あの、私のだけ、上すぎて。
+akari: 指先が届く高さの印です！　ことねちゃん、すごいんです！
+kotone: あ、ありがとう。でも、あまり見られると…。
+narr: テープの端が、ことねの指に丸まってくっつく。
+kotone: す、すみません。壁も、汚しちゃって。
+you: 跳ぶ高さの目標に使う印ですよ。汚れではありません。
+choice
+> 「印を残す場所、一緒に決めませんか」 => bond kotone +6; goto MARK
+> 「名前を裏に書くのはどうですか」 => bond kotone +3; goto BACK
+> 「高い印は、目立っていいですね」 => bond kotone +1; goto HIGH
+:MARK
+kotone: ば、場所なら…。隅っこじゃなくても、いいんですか。
+you: 七瀬さんが練習で見やすい場所にしましょう。
+goto JOIN
+:BACK
+kotone: 裏なら、見えないですね…。でも、誰の印か分からなくて。
+you: では、名前の書き方も一緒に考えましょう。
+goto JOIN
+:HIGH
+kotone(worried): め、目立つのは、その…。まだ、苦手です。
+you: すみません。印の役目から確かめましょうか。
+:JOIN
+akari: 私のはここです！　毎日、一センチずつ上げたいです！
+you: 毎日上がらなくても大丈夫ですよ。
+akari(worried): そっか…。月末には天井に着いちゃいますね。
+kotone: そ、それは、たぶん…。足も、すごいことに。
+akari(smile): あっ、ことねちゃんが笑った！
+kotone(worried): わ、笑ってない、とは言えないです…。
+narr: あかりが笑いながら、測定用のボールを手渡す。
+you: 七瀬さん。まずは跳ばずに、両手を上げてみましょう。
+kotone: こ、こう、ですか。
+expr kotone normal
+narr: 伸びた指の向こうに、壁の青い印が並ぶ。
+you: 次は、ボールの向こうへ手のひらを向けるつもりで。
+akari: 私、打つふりをします！　えいっ！
+narr: あかりの手から、ボールが真上にすっぽ抜ける。
+wait 0.3
+narr: ことねの両手が、その下へ迷わず伸びる。
+kotone: あ、危な…。
+expr kotone determined
+narr: 落ちてくるボールが、手のひらでぴたりと止まる。
+akari: おおっ！　先生のところまで転がると思いました！
+kotone(worried): す、すみません。勝手に、手が。
+you: 助かりました。手を出す場所がよく見えていましたね。
+kotone: 私の手で、見えなくなったり、しませんでしたか。
+akari: ボールは見えなくなりました！　ちゃんと止まって！
+kotone: …そっちの、見えなくなる。
+narr: ことねが、自分の手のひらをゆっくり裏返す。
+you: ネットでも、今の向きを試してみますか。
+kotone: は、はい。一回だけなら。
+hide akari
+bg gym_evening
+show kotone normal center
+narr: 短いブロック練習のあと、壁に西日が差す。
+narr: 剥がれかけたテープを、ことねが指で押さえ直す。
+kotone: 名前…。表に、小さく書いてもいいですか。
+you: はい。ペンならここに。
+kotone: 七瀬…。これで、自分の場所、分かります。
+narr: 青い端切れに、細い字がひとつ収まる。
+kotone: せ、先生。明日も、その…ボールを。
+you: この印のところから始めましょう。
+kotone(smile): はい。…剥がさないで、おきます。
+stat kotone BLK +2
+stat kotone MEN +2
+hideall
+end
+
+@event kotone_2
+title: 七月下旬　影の向こうの声
+bg gym_day
+show kotone worried center
+show maya normal left
+show chihaya normal right
+narr: 扇風機が首を振る。ベンチに給水ボトルとタオルが並ぶ。
+chihaya: 七瀬、手の幅。さっきから、ずいぶん狭いけど。
+kotone: あ…。す、すみません。
+maya: ことねっちの後ろ、今日は球が忙しいのだ！
+you: 七瀬さん。一度、休みましょう。
+narr: ことねが両肘を体に寄せたまま、ネットを離れる。
+kotone: 手を、広げすぎると…。邪魔かなって。
+chihaya: 邪魔。誰の？
+kotone: う、後ろの、小鳥遊先輩の…。
+maya(worried): あたし？　見えないって言っちゃったから？
+narr: ことねが、濡れたタオルの端を四角く畳む。
+kotone: 中学で、前に立つと、黒板が見えないって。
+kotone: 体育でも、日陰になるって、笑われて。
+kotone: だ、だから、なるべく、小さく…。癖で。
+maya: あたしの言い方も、足りなかったよ。
+maya: 打つ瞬間の球が見えないから、声がほしかったの。
+choice
+> 「塞ぐコースを、声で知らせませんか」 => bond kotone +7; goto CALL
+> 「後ろからの見え方を確かめましょう」 => bond kotone +4; goto VIEW
+> 「高さがあれば、全部止められますよ」 => bond kotone +2; goto ALL
+:CALL
+kotone: ど、どこを守るか…。私が、言っていいんですか。
+you: 実際に手を出す七瀬さんの声がほしいです。
+goto JOIN
+:VIEW
+kotone: 私が、後ろに…。あ、手の横は、こんなに空くんですね。
+you: その空いた側を、味方と分けてみましょう。
+goto JOIN
+:ALL
+kotone(worried): 全部…。それは、まだ、分からなくて。
+chihaya: 全部止まるなら、私たち夏休みだけど。
+you: 言いすぎました。守る範囲を決めましょう。
+:JOIN
+maya(smile): クロスを締めてくれたら、ストレートはあたし！
+kotone: 私の横を、通った球でも…？
+maya: 通る場所が分かれば、先に待てるよ！
+chihaya: 向こうから軽く打つ。まずは跳ばずに、手の向きだけ。
+narr: ちはやがネットの向こうでボールを持つ。
+expr kotone determined
+kotone: ク、クロスを、塞ぎます。
+maya: 了解！　ストレート、待ってる！
+narr: ことねの腕の外を、ちはやの打球が抜ける。
+narr: まやの腕が、その落下点で球を迎える。
+maya: つながった！　ここ、涼しい待合所なのだ！
+chihaya: 床はだいぶ熱いけど。
+kotone(smile): そ、それは…。扇風機、遠いですもんね。
+you: 七瀬さん。今は、腕を縮めませんでしたね。
+kotone: はい。通っていいところが、あるなら…。
+kotone: 私が、ここを、広くしても。
+chihaya: 次は跳んで。着地まで気を抜かないでね。
+narr: ことねの手がネットの上へ出る。指の間に光が差す。
+kotone(determined): クロス、締めます！
+narr: 打球が手のひらをかすめ、高く後方へ浮く。
+maya: ワンタッチ、取るよ！
+narr: まやの返したボールを、ことねが両手で受け止める。
+kotone: 私の後ろ…。こんなに、声がするんですね。
+maya: 夏だからね！　鳴き声は増量中なのだ！
+chihaya: 蝉と張り合わないでくれる。
+narr: 給水の笛が鳴る。ことねの肩が、さっきより開いている。
+kotone: せ、先生。休んだら、もう一回、お願いします。
+you: はい。水も、忘れずに。
+kotone(smile): はい。小さくならない分、いっぱい飲みます。
+stat kotone BLK +3
+stat kotone MEN +3
+hideall
+end
+
+@event kotone_3
+title: 十月下旬　私から、クロス
+bg gym_evening
+show kotone normal center
+show chihaya normal right
+show maya normal left
+narr: 早い夕日が、ネットの影を床いっぱいに伸ばす。
+narr: ことねが、練習の配球表を裏返す。
+kotone: せ、先生。今日、試したいことが、あります。
+you: 七瀬さんの案ですか。聞かせてもらえますか。
+kotone: 高いトスと、クイックを、順番じゃなくして…。
+chihaya: 私が、どっちを打つか教えないやつ？
+kotone: はい。手じゃなくて、先に、足が出ちゃうので。
+maya: 昨日、速攻のあと一人だけ空中にいたもんね。
+kotone(worried): あ、あのときは…。先に、跳ばなきゃって。
+narr: 配球表には、消しゴムで薄くなった丸が並ぶ。
+kotone: 私が遅れたら、ネットの上が、空くから。
+kotone: でも、早く跳んでも、着地したところを打たれます。
+you: 両方を一人で埋めようとしていたんですね。
+kotone: はい…。だから、今日は、声も、私から。
+choice
+> 「守るコースも、自分で決めてみますか」 => bond kotone +7; goto DECIDE
+> 「まずは三本、映像を撮りましょう」 => bond kotone +4; goto RECORD
+> 「迷う前に、大きな声を出しましょう」 => bond kotone +2; goto LOUD
+:DECIDE
+kotone(determined): はい。止める場所を、先に、二人へ伝えます。
+you: 私は、その声と足の順番を見ますね。
+goto JOIN
+:RECORD
+kotone: はい。で、でも、撮る前に…。守る場所を、言っても？
+you: もちろんです。その声も残しましょう。
+goto JOIN
+:LOUD
+kotone(worried): 大きいだけだと、私も、何をするのか…。
+maya: 注文が全部「大盛り！」だと、困るやつだね！
+you: では、コースの名前を一言、お願いします。
+:JOIN
+kotone: 高いトスなら、クロス。速攻には、まず、目を。
+chihaya: 球が手を離れるまで見る。予想だけで飛び出さない。
+narr: 練習が始まる。最初の速攻に、ことねの足が動く。
+expr kotone worried
+narr: 手が届く前に、打球が床を叩く。
+kotone: す、すみ…。次、今の足、待ちます。
+chihaya: うん。謝られるより、そっちのほうが打ちにくい。
+maya: あたしも一歩前へ。今のは、取れる場所だった！
+narr: 次の球。高く上がるトスを、ことねが見届ける。
+kotone(determined): クロス、締めます！
+narr: 横移動の最後の一歩が止まり、両手がそろって上がる。
+narr: 弾かれた球が、まやの頭上へ浮く。
+maya: ワンタッチ、上げる！
+kotone: もう一回、来ます！
+wait 0.3
+narr: 着地した足が、次の踏み切りの位置へ戻る。
+chihaya(determined): じゃあ、もう一回。今度は、指先。
+narr: 高い球が手を越える。まやが滑り込み、床すれすれで拾う。
+maya: ことねっち、次も、そこ！
+kotone: はい！　クロスは、私が！
+narr: 三本目。押し出した手のひらが、球の上半分を捉える。
+shake
+narr: ボールがネットの向こうへ落ちる。
+chihaya(smile): …そのコース、もう通らないか。
+kotone: あ…。今、私、声が。
+maya(smile): 聞こえたよ。「私が」って！
+kotone: 出せました。止まる前に、言えました。
+you: 三本とも、次のプレーを選べていましたね。
+narr: ことねが配球表の余白に、太い丸を描く。
+kotone: 今日のは、止めた数じゃなくて。
+kotone(smile): 私から言えた数、書いておきます。
+stat kotone BLK +4
+stat kotone MEN +4
+flag deep_kotone
+hideall
+end
+
+@event kotone_4
+title: 十一月上旬　この高さに、名前がある
+bg gym_day
+show kotone normal center
+show maya smile left
+show hinata determined right
+narr: 春高県予選を前に、窓際の息が白くほどける。
+narr: 壁の青いテープを、ことねが新しい一枚に替える。
+hinata: ことね、その名前、遠くからでも読めるね！
+kotone: は、はい。前の、字が薄くなったので。
+maya: 「七瀬」！　看板が大きくなったのだ！
+kotone(smile): 看板…。本日は、クロスを、止めます。
+hinata(smile): おっ、営業開始！　じゃあ、指先を狙います！
+you: 朝霧さん、強度は上げすぎずに。最後の確認です。
+hinata: はい！　ブロックアウト、練習してきたから！
+narr: 一本目。ひなたの球が、ことねの指の先を弾く。
+narr: サイドラインの外で、ボールが大きく跳ねる。
+expr kotone worried
+kotone: 私が、触らなければ…。今の、外へ。
+maya(normal): 打つほうも、それを狙ってくるからね。
+hinata: 壁があるから考えるんだよ。あたしだって！
+narr: ことねの指が、無意識にユニフォームの裾をつかむ。
+kotone: 本番で、私の手が、失点の場所になったら…。
+choice
+> 「手の面と、後ろの守りを確かめましょう」 => bond kotone +8; goto FACE
+> 「一度離れて、打つ側から見ますか」 => bond kotone +4; goto OTHER
+> 「今だけは、絶対に止める気持ちで」 => bond kotone +2; goto NEVER
+:FACE
+kotone: はい。指先だけじゃなくて、手のひらを、前へ。
+maya: 後ろは、あたし。ワンタッチも待ってるよ！
+goto JOIN
+:OTHER
+kotone: …手が引けると、上が空くんですね。
+you: 七瀬さんの目で見えたところから、戻りましょう。
+goto JOIN
+:NEVER
+kotone(worried): 絶対…。そう思うと、また、先に跳びそうです。
+you: そうですね。球を見てから、今の一本を。
+goto JOIN
+:JOIN
+kotone: 小鳥遊先輩。手を出します。弾んだら、お願いします。
+maya(determined): 任された！
+hinata(determined): じゃあ、遠慮しないよ。もう一回！
+narr: 二本目。ことねの手に当たった球を、まやが拾う。
+kotone: ワンタッチ、あります！
+maya: はいよっ！　続いてるよ！
+narr: ひなたが球を受け取り、助走の位置へ戻る。
+hinata: くぅ〜、今の、落とせると思ったのに！
+kotone: 私も…。まだ、終わってないと思いました。
+narr: 三本目のトスが、冬に向かう光の中へ上がる。
+expr kotone determined
+kotone: クロス、私です！
+narr: ことねは球を見て踏み切る。背中がまっすぐ伸びる。
+narr: 打点の先へそろった両手が、屋根のようにかぶさる。
+flash
+shake
+narr: 球がひなたの足元へ落ち、体育館に乾いた音が走る。
+wait 0.7
+hinata(worried): …今の、上も、横も、なかった。
+maya(smile): 天蓋みたいだったよ！　コートに、どーんって！
+kotone: 天蓋…。中に、みんなが、いるんですね。
+hinata(smile): よし、天蓋ブロック！　次はあたしが攻略する！
+maya: 看板に、必殺技も増えました！
+narr: ことねは裾から手を離す。開いた指を、一度握る。
+kotone: せ、先生。私、百八十二センチです。
+you: はい。七瀬さんの高さですね。
+kotone: 小さく言わなくても…。ここでは、いいんですね。
+you: 今の声、ベンチの端まで届いていますよ。
+kotone(smile): はい。…予選のときも、届けます。
+narr: 壁の「七瀬」が、朝の光をまっすぐ受けている。
+kotone(determined): 私が、春空の壁になります。
+kotone: 抜けたら、教えてください。次の一本も、ここに立ちます。
+stat kotone BLK +5
+stat kotone MEN +5
+flag awaken_kotone
+hideall
+end
+
+@event rei_1
+title: 四月下旬　速さの置き場所
+bg gym_evening
+show rei normal right
+show tsubasa normal center
+show hinata normal left
+narr: 転校生のシューズが、右サイドで短く鳴る。
+narr: 左腕の振り抜いた球が、誰もいないコートへ刺さる。
+hinata: 速っ…。でも、今の、トス上がりきってた？
+rei: 待つ必要はないから。
+tsubasa(worried): ごめんなさい。もう少し、ネットから離しますね。
+rei: 先輩。次は、低くお願いします。
+narr: 次の一本は、レイの指先を外れて後ろへ落ちる。
+rei: …もう一本。
+you: 鷹宮さん。一度、ボールを置きましょう。
+rei: 私は、まだ打てます。
+you: 疲れではなくて、合図を確かめたいんです。
+rei: 合図なら、助走で。
+hinata(worried): その助走が、こっち見る前に始まってるの！
+rei: 朝霧には、関係ない。
+hinata(determined): 同じコートで打つんだから、あるよ！
+narr: レイが黒いリストバンドの縁を、きっちり折り直す。
+choice
+> 「欲しいトスを、一本だけ言葉にできますか」 => bond rei +6; goto WORD
+> 「横から、今の助走を見てみましょう」 => bond rei +3; goto SIDE
+> 「一番速いテンポを、続けましょう」 => bond rei +1; goto FAST
+:WORD
+rei: …アンテナの内側。今より、少し高く。
+tsubasa: はい。踏み切る場所も、教えてもらえますか。
+goto JOIN
+:SIDE
+rei: …先輩が触る前に、最後の二歩が終わってます。
+you: 今の距離なら、始める合図を変えられそうですね。
+goto JOIN
+:FAST
+rei: 打つだけなら、できます。でも、それだと。
+narr: レイの視線が、床に落ちた二本目の球へ動く。
+you: 続かない理由も、聞かせてもらえますか。
+:JOIN
+rei: 左で打つ分、ここから、球を見たいんです。
+narr: レイが床の線を指し、踏み切り位置を示す。
+tsubasa(normal): 分かりました。私の手を離れてからでも、届きますか。
+rei: …試します。
+hinata: あたし、向こうで球拾う！　逃げない球、お願いね！
+rei: 打った球に言って。
+hinata(smile): おっ、返した！
+narr: つばさが球を上げる。レイが、一瞬だけ助走を待つ。
+wait 0.3
+narr: 左腕の先で、ボールが鋭いクロスへ変わる。
+shake
+hinata(worried): うわっ！　…逃げたの、あたしだった。
+tsubasa(smile): 今の、手応えはどうでしたか。
+rei: さっきより、前で捉えられました。
+tsubasa: では、その高さを、もう一本ですね。
+rei: …はい。お願いします、先輩。
+narr: 同じ球が二本、同じコースへ飛ぶ。
+hinata(determined): よーし！　次、あたしもその高さで！
+rei: 朝霧は、右。
+hinata: 分かってるよ！　あたし用に変えるの！
+you: 次は朝霧さんの番ですね。鷹宮さんも、横から見ませんか。
+rei: 別に…。見るだけなら。
+narr: レイがボール籠を、ひなたの助走の外へ寄せる。
+rei: 先生。今の高さ、忘れないように、書いていいですか。
+you: はい。練習ノートをどうぞ。
+narr: レイはページの端に、踏み切り位置と小さな丸を描く。
+rei(normal): 次も、同じ場所から始めます。
+stat rei ATK +2
+stat rei SET +2
+hideall
+end
+
+@event rei_2
+title: 七月中旬　二打目の行き先
+bg gym_day
+show rei worried right
+show hinata determined left
+show tsubasa worried center
+narr: 期末試験の終わった体育館に、熱い風が吹き込む。
+narr: レイの二打目の返球を、ひなたがネット越しに見送る。
+hinata: 今、あたし、外で待ってた！
+rei: 見えてた。
+hinata: じゃあ、なんで自分で返したの！
+rei: あの位置からでも、空いている場所は狙える。
+tsubasa: 私が一打目を拾った時の約束、決めておきましょうか。
+rei: 次は、決めます。
+you: 鷹宮さん。今は決めるより、つなぐ選択もありますよ。
+rei: 一つ前も、私のミスです。取り返すのは、私です。
+narr: 練習ノートの同じ行に、レイが二つ目のバツを付ける。
+hinata(worried): あたしの助走、そんなに信用ない？
+rei: …そういう話じゃない。
+narr: 換気扇の音だけが、少し長く続く。
+rei: 前のクラブで。「合わせられない」って、言われました。
+rei: 要求を言うほど、空気が悪くなった。
+rei: だったら、自分で終わらせればいいと。
+choice
+> 「次の二打目は、誰に託したいですか」 => bond rei +7; goto TRUST
+> 「朝霧さんの欲しい高さも聞きましょう」 => bond rei +4; goto LISTEN
+> 「技術なら、鷹宮さんが上ですからね」 => bond rei +2; goto SKILL
+:TRUST
+rei: …外に、朝霧がいるなら。
+hinata: いる！　返ってくるまで、助走し直してでも！
+goto JOIN
+:LISTEN
+rei: 朝霧。ネットから、どのくらい離す？
+hinata: 腕一本くらい！　低さより、まず外まで届く球！
+goto JOIN
+:SKILL
+rei(worried): それで、終わるなら。ここで、止まってません。
+you: 比べる場面ではなかったですね。次の行き先を考えましょう。
+goto JOIN
+:JOIN
+tsubasa(normal): 私が拾ったら、レイさんに二打目をお願いします。
+rei: 低い位置からだと、速いトスにはできません。
+hinata(normal): 高くていいよ。ボールの下へ入る時間、作るから。
+rei: ブロック、二枚つく。
+hinata(determined): じゃあ、その二枚を見て打つ！　最初から諦めないで！
+narr: レイがノートを閉じ、右サイドへ戻る。
+you: 高く、外へ。球出しから、もう一度やりましょう。
+narr: あなたの打球を、つばさが低く拾う。
+tsubasa: レイさん、お願いします！
+rei(determined): 朝霧。高い。
+narr: レイの指を離れた球が、左サイドへ大きく弧を描く。
+hinata: はいっ、もらった！
+narr: ひなたが助走を取り直し、球を奥へ打ち込む。
+shake
+hinata(smile): ほら！　今の、ちゃんと打てた！
+rei: …次は、もう少しアンテナ寄りに出す。
+hinata: うん！　今のでも、あたしは打てるけどね！
+tsubasa(smile): 二打目の行き先があると、私も拾いに行けます。
+narr: レイは自分の指を見る。打ち抜かなかった左手を。
+rei: 決まるまで、ずいぶん、長く感じました。
+you: その間、朝霧さんは何をしていましたか。
+rei: …球を、待ってました。
+hinata: 待ちながら、どこ打つか考えてた！　忙しかった！
+rei(normal): そう。…なら、待たせた分は、働いて。
+hinata: うおー、言ったな！　レイも次、打つんだからね！
+narr: 休憩のあと、レイがバツの横へ、小さな矢印を足す。
+rei: 先生。失点の数だけだと、書けないことがありました。
+you: 矢印の先は、どこですか。
+rei: 左サイド。…次は、戻ってくるかもしれません。
+stat rei SET +3
+stat rei MEN +3
+hideall
+end
+
+@event rei_3
+title: 十月中旬　二本の助走
+bg gym_evening
+show rei normal right
+show hinata worried left
+show tsubasa normal center
+narr: 文化祭の片づけが済み、体育館に足音が戻る。
+narr: 床には前衛と後衛を分ける、三メートルの線が走る。
+hinata: あたしが左で、レイが後ろ…。今の、同じ間で跳んだ？
+rei: 私が、先に入りすぎた。
+tsubasa: お二人とも、私の手元より先を見ていましたね。
+rei: …私の助走を遅らせます。
+hinata: さっきもそう言って、打つのやめたでしょ。
+rei: 朝霧を通したほうが、確実だった。
+hinata(determined): それ、一人で決めないで！　あたしだけじゃないよ！
+narr: レイが、黒いリストバンドから指を離す。
+rei(worried): 競ったら、また、合わせられないって。
+you: 鷹宮さんは、何を合わせたいと思っていますか。
+rei: …球が出る瞬間を。朝霧の後ろで待つことじゃなく。
+choice
+> 「二人とも打てる形を、注文しませんか」 => bond rei +7; goto BOTH
+> 「一本ずつ、合図の間を測りましょう」 => bond rei +4; goto TIME
+> 「今日は朝霧さんに、譲ってみますか」 => bond rei +2; goto YIELD
+:BOTH
+rei(determined): はい。先輩。私にも、上げられる形にしてください。
+tsubasa(smile): はい。お二人の助走を残して、選びます。
+goto JOIN
+:TIME
+rei: 朝霧。私の踏み切りより先に、助走を始めて。
+hinata: 分かった。レイが後ろで止まらない間、探そう！
+goto JOIN
+:YIELD
+rei(worried): 譲れば、ぶつからないです。でも、それだけだと。
+hinata: あたしがほしいの、順番待ちじゃないよ。
+you: そうですね。両方の助走を残してみましょう。
+:JOIN
+narr: つばさが配球板に、左サイドと後方への矢印を引く。
+tsubasa: 一本目はひなたさん。レイさんも、最後まで入ってください。
+rei: はい。線の後ろから。
+hinata: あたし、ちゃんと打つからね。見せかけじゃなく！
+narr: 左の助走と、右後方の助走。違う場所で床が鳴る。
+narr: トスはひなたへ。レイも三メートル線の手前で踏み切る。
+hinata: はっ！
+narr: 打球がコートへ落ちる。レイは着地して振り返る。
+rei: 次。私にも、お願いします。
+tsubasa(determined): はい。今度は、最後まで言わずに選びますね。
+wait 0.3
+narr: 二本目。ひなたが左を走り、レイが右後方から入る。
+hinata(determined): こっち！
+rei(determined): こっちも。
+narr: トスが右後方へ伸びる。レイの左腕が、球を撃ち抜く。
+shake
+hinata(smile): やった！　…こっちも、って！
+rei(normal): 聞こえるように言ったから。
+hinata: あたし、打てなくて悔しいのに、今のはうれしい！
+rei: 器用だね、朝霧。
+hinata: そっちも、ちょっと笑ってる！
+tsubasa(smile): 今の二本、どちらも迷わず上げられました。
+rei: 先輩。もし、球が乱れたら、高くても構いません。
+rei: 走り直します。打つのは、やめません。
+you: 鷹宮さんから、その注文が聞けてよかったです。
+narr: レイがノートを開く。夏の矢印から、もう一本線を引く。
+hinata: それ、なに？
+rei: 行って、戻る。球の行き先。
+hinata: じゃあ、どっちが先に決めるか、競争もできるね！
+rei(smile): …別に、負けるつもりはない。
+narr: 二本の矢印が、同じページの中で向かい合う。
+stat rei ATK +4
+stat rei MEN +4
+flag deep_rei
+hideall
+end
+
+@event rei_4
+title: 十一月上旬　左腕の、その前に
+bg gym_evening
+show rei normal right
+show hinata determined left
+show tsubasa normal center
+narr: 春高県予選へ向けた確認練習。得点板は二十三対二十四。
+narr: 最後のラリーを想定した一本が、左サイドへ上がる。
+hinata: ここっ！
+narr: ひなたの打球がブロックに当たり、味方側へ落ちる。
+rei(determined): カバー！
+narr: レイが球を上げる。つばさが二打目へ走る。
+tsubasa: ひなたさん、もう一度！
+narr: 二度目の打球が、今度はコートの奥で弾む。
+shake
+hinata(smile): よしっ、追いついた！　レイ、助かった！
+rei: …もう一本、同じところからお願いします。
+you: 鷹宮さん。今の確認したいところは？
+rei: 拾ったあと、私は見ていました。朝霧だけを。
+rei: 返せたのに。打つ場所へ、戻っていなかった。
+hinata(normal): 次、あたしのところ塞がれたら、後ろ、ほしい。
+narr: レイが三メートル線を見る。つばさも、その視線を追う。
+choice
+> 「託したあと、何を任されたいですか」 => bond rei +8; goto RETURN
+> 「拾ってからの足運びを確かめましょう」 => bond rei +4; goto FEET
+> 「最後の一本は、自分で決めましょう」 => bond rei +2; goto ALONE
+:RETURN
+rei(determined): 次の攻撃を。先輩の手元に、二人、残します。
+hinata: それ！　左と後ろ、両方で待とう！
+goto JOIN
+:FEET
+rei: 最短で線の後ろへ。球を見ながら、入り直します。
+you: 接触しない帰り道も、白石さんと確認しましょう。
+goto JOIN
+:ALONE
+rei(worried): …決めたいです。でも、一人に戻るのは、違います。
+you: そうですね。球が来ても来なくても、準備を。
+goto JOIN
+:JOIN
+tsubasa: 私は前へ。レイさんは右後ろへ戻れますか。
+rei: はい。間に合わなければ、高くお願いします。
+hinata: あたしも外へ開き直す。レイ、どっちが選ばれても。
+rei: 打つ。…選ばれなくても、次を拾う。
+narr: 得点板を戻す。同じ二十三対二十四が、二人の前に立つ。
+you: では、もう一本。
+narr: ひなたの球がブロックに跳ね返る。
+rei(determined): 上げます！
+narr: 上がる球を見届け、レイが右後方へ下がる。
+narr: つばさの進路を空け、三メートル線の後ろで足を整える。
+hinata(determined): レイ！　後ろ、いる！
+rei: 朝霧も、いる。
+narr: 左の助走が相手を引きつける。つばさの手が球に触れる。
+tsubasa(determined): レイさん！
+narr: レイが線の後ろで踏み切る。左腕が、最短の弧を描く。
+flash
+shake
+narr: 白い球が、ブロックの閉じる直前を抜ける。
+wait 0.7
+hinata(smile): うおーっ！　左腕、光った！
+tsubasa(smile): 速い…。でも、上げる時間はちゃんとありました。
+rei: 先輩の手を、見ていましたから。
+you: 打ち急いだ速さではありませんでしたね。
+rei: はい。先に、みんなが、間に合わせてくれました。
+narr: レイが黒いリストバンドを直しかけ、その手を止める。
+rei(smile): 左腕の閃光、ですか。…記録するなら、三人分で。
+hinata: あたしの名前も？　よーし、横に星、描いて！
+rei: 自分で描いて。欄は、空けておく。
+hinata: 分かった！　予選でも、後ろにいてね。相棒！
+rei: 朝霧も、左にいて。…相棒。
+narr: ひなたの足が止まる。言い返すより先に、笑顔が広がる。
+rei: 先生。合わせられないって言われた日のこと、消えません。
+rei: でも、今日の一本も、消えません。
+you: はい。今の帰り道も、ノートに残しておきましょう。
+rei(determined): 予選で乱れても、託します。戻って、もう一度、呼びます。
+narr: 閉じたノートの角から、二本の矢印のページがのぞく。
+stat rei ATK +5
+stat rei MEN +5
+flag awaken_rei
+hideall
+end
+
+@event chat_kotone_1
+title: 雨の日の置き場所
+bg clubroom
+show kotone worried center
+narr: 梅雨の雨音。ことねが長い傘を立てる場所に迷う。
+kotone: せ、先生…。これ、倒れると、みんなの靴に。
+you: 七瀬さん。入口のフックは使えそうですか。
+kotone: あ…。はい。私なら、届きます。
+narr: 傘の紐が高いフックへ掛かる。床が一足分、空く。
+kotone(smile): 今日は、ここに、いてもらいます。
+you: 持ち主が来るまで、よい場所ですね。
+kotone: 私の傘ですけど…。なんだか、先輩みたいです。
+bond kotone +3
+hideall
+end
+
+@event chat_kotone_2
+title: 丸の用途
+bg classroom
+show kotone normal center
+narr: ことねのノートに、同じ大きさの丸が並ぶ。
+you: 七瀬さん。ブロックの記録ですか。
+kotone: あ、いえ…。お弁当の、ミニトマトです。
+kotone(worried): 丸く描いたら、いくつ食べたか分からなくなって。
+you: 食べた丸には、葉っぱを付けてみますか。
+kotone: そ、そうすると、元気に育ったみたいで…。
+narr: ことねがひとつに葉を描き、小さく笑う。
+kotone(smile): 今日は、五個、収穫しました。
+bond kotone +3
+hideall
+end
+
+@event chat_kotone_3
+title: 声の持ち帰り方
+bg gym_evening
+show kotone normal center
+narr: 掃除の終わった体育館で、ことねが出口を振り返る。
+kotone: クロス、締めます…。ここ、声が、返ってくるので。
+you: 七瀬さん。よい確認場所ですね。
+kotone: はい。でも、家でやったら、母が、窓を閉めました。
+you: 外のコースまで、守りそうでしたか。
+kotone(smile): お隣の犬が、返事をして…。ストレート、任せました。
+narr: ことねは口元を押さえ、もう一度、空のネットを見る。
+kotone(determined): 本番は、人に、聞いてもらいます。
+bond kotone +4
+hideall
+end
+
+@event chat_rei_1
+title: 左側の席
+bg classroom
+show rei normal center
+narr: レイが机の左端に筆箱を置き、すぐ右へ移す。
+you: 鷹宮さん。今日は右側なんですね。
+rei: 左にあると、書く手が当たるので。
+you: なるほど。置き場所にも、利き手が出ますね。
+rei: …朝霧には、攻撃コースを隠してると言われました。
+you: 筆箱のコースまで、警戒されていますか。
+rei(smile): 警戒するなら、消しゴムの落下点です。よく落とすので。
+bond rei +3
+hideall
+end
+
+@event chat_rei_2
+title: 結び目の予備
+bg clubroom
+show rei normal center
+narr: レイの鞄から、黒い髪ゴムの小袋が出てくる。
+you: 鷹宮さん。予備がたくさんありますね。
+rei: 切れる時は、続くので。…二本だけですが。
+you: 一袋あるように見えました。用意がいいですね。
+rei: 朝霧は、予備を持つより、切れない気合いだと。
+you: ゴムには、少し難しい注文ですね。
+rei(smile): はい。だから、一本は渡しました。気合いの予備として。
+bond rei +3
+hideall
+end
+
+@event chat_rei_3
+title: 矢印の行き先
+bg gym_evening
+show rei normal center
+narr: レイが得点板の脇で、練習ノートを開いている。
+you: 鷹宮さん。今日も、配球の記録ですか。
+rei: いえ。購買のパンを買う順番です。
+rei: 朝霧に任せたら、両方カレーパンになったので。
+you: 役割分担が、次は生きそうですね。
+rei: はい。朝霧はカレー。私は、あんパン。
+narr: 二本の矢印に、違う丸が付く。
+rei(smile): 交換する分も。…あの人、結局、欲しがるので。
+bond rei +4
+hideall
+end

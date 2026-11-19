@@ -1,0 +1,8 @@
+.godot/
+dist/
+build/
+site/
+node_modules/
+.manus*/
+.env*
+*.log
